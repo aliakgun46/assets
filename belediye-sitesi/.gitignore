@@ -1,0 +1,5 @@
+inc/config.php
+install/install.lock
+logs/*.log
+uploads/*.jpg
+uploads/k/*.jpg

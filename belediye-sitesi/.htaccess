@@ -1,0 +1,19 @@
+DirectoryIndex index.php index.html
+Options -Indexes
+<FilesMatch "(?i)(^\.|\.(sql|md|lock|log|bak)$)">
+  Require all denied
+</FilesMatch>
+# Canlı sitede index.php kullanılır; örnek içerikli index.html dışarıya kapalıdır
+<Files "index.html">
+  Require all denied
+</Files>
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

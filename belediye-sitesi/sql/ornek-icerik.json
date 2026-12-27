@@ -1,0 +1,616 @@
+{
+ "slider": [
+  {
+   "kalin": "Şehri",
+   "ince": "yeniden keşfet!",
+   "href": "#/projeler",
+   "img": "img/hero-gece.jpg"
+  },
+  {
+   "kalin": "Maviyle",
+   "ince": "nefes al!",
+   "href": "#/kent-rehberi/gumus-golu",
+   "img": "img/hero-gol.jpg"
+  },
+  {
+   "kalin": "Tarihe",
+   "ince": "dokun!",
+   "href": "#/kent-rehberi/yukari-kale",
+   "img": "img/hero-kale.jpg"
+  },
+  {
+   "kalin": "Yeşili",
+   "ince": "birlikte büyüt!",
+   "href": "#/kent-rehberi/mesire-yerleri",
+   "img": "img/hero-park.jpg"
+  }
+ ],
+ "haber": [
+  {
+   "slug": "genc-sesler-yari-final",
+   "b": "“Genç Sesler” Yarışmasında Yarı Final Heyecanı",
+   "tarih": "2026-12-25",
+   "img": "img/sahne-1.jpg",
+   "m": "Kültür Müdürlüğü tarafından düzenlenen “Genç Sesler” yarışmasında yarı final gecesi, Çınar Kültür Merkezi’nde yoğun katılımla gerçekleşti.\n\nOn iki yarışmacının sahne aldığı gecede jüri, altı ismi finale taşıdı. Dinleyici oylarının da hesaba katıldığı değerlendirme salonda heyecanla takip edildi.\n\nBüyük final 16 Ocak’ta aynı salonda yapılacak. Katılım ücretsiz, yer sayısı 600 kişiyle sınırlı."
+  },
+  {
+   "slug": "halk-muzigi-geceleri",
+   "b": "Halk Müziği Geceleri Yeniden Başladı",
+   "tarih": "2026-12-24",
+   "img": "img/sahne-2.jpg",
+   "m": "Kış sezonunun sevilen etkinliği Halk Müziği Geceleri, ilk konseriyle kapılarını açtı.\n\nBelediye konservatuvarı topluluğu iki saat boyunca yöresel ezgiler seslendirdi. Konserler mart sonuna kadar her perşembe akşamı sürecek."
+  },
+  {
+   "slug": "yol-yenileme",
+   "b": "Çınar Caddesi’nde Yol Yenileme Çalışmaları Sürüyor",
+   "tarih": "2026-12-23",
+   "img": "img/yol-1.jpg",
+   "m": "Fen İşleri ekipleri, Çınar Caddesi’nin 3,2 kilometrelik bölümünde altyapı ve asfalt yenileme çalışmalarına devam ediyor.\n\nÇalışmanın ilk etabı tamamlandı. İkinci etap boyunca trafik, Göl Bulvarı üzerinden yönlendirilecek."
+  },
+  {
+   "slug": "ogrencilere-rehberlik",
+   "b": "Sınava Hazırlanan Öğrencilere Birebir Rehberlik",
+   "tarih": "2026-12-22",
+   "img": "img/sinif-3.jpg",
+   "m": "Gençlik Merkezi, üniversite sınavına hazırlanan öğrenciler için ücretsiz birebir rehberlik programını başlattı.\n\nProgram kapsamında her öğrenciye kişisel çalışma planı hazırlanıyor ve iki haftada bir değerlendirme görüşmesi yapılıyor."
+  },
+  {
+   "slug": "ailece-okuyoruz",
+   "b": "“Ailece Okuyoruz” Atölyesi Devam Ediyor",
+   "tarih": "2026-12-21",
+   "img": "img/sinif-1.jpg",
+   "m": "Şehir Kütüphanesi’nde düzenlenen okuma atölyesinde aileler ve çocuklar aynı kitabı birlikte okuyup tartışıyor.\n\nAtölyeye katılmak isteyenler kütüphane danışmasından kayıt yaptırabilir."
+  },
+  {
+   "slug": "vezneler-ek-mesai",
+   "b": "Veznelerde Yıl Sonu Ek Mesai Uygulaması Başladı",
+   "tarih": "2026-12-20",
+   "img": "img/bina-1.jpg",
+   "m": "Yıl sonu yoğunluğu nedeniyle tahsilat vezneleri 31 Aralık’a kadar hafta içi 20.00’ye, cumartesi günleri 16.00’ya kadar açık olacak.\n\nVatandaşlarımız işlemlerini e-belediye üzerinden de sıra beklemeden yapabilir."
+  },
+  {
+   "slug": "gunes-santrali",
+   "b": "Güneş Enerjisi Santralinde İlk Üretim",
+   "tarih": "2026-12-18",
+   "img": "img/gunes-1.jpg",
+   "m": "Belediyenin yenilenebilir enerji yatırımı olan güneş santrali deneme üretimine başladı.\n\nSantral tam kapasiteye ulaştığında hizmet binalarının elektrik ihtiyacının önemli bir bölümünü karşılayacak."
+  },
+  {
+   "slug": "yeni-otobusler",
+   "b": "Toplu Taşımaya 20 Yeni Otobüs Katıldı",
+   "tarih": "2026-12-16",
+   "img": "img/otobus-1.jpg",
+   "m": "Alçak tabanlı, klimalı ve engelli erişimine uygun yirmi yeni otobüs hizmete girdi.\n\nYeni araçlar ilk olarak üniversite ve hastane hatlarında çalışacak."
+  },
+  {
+   "slug": "kis-hazirligi",
+   "b": "Kış Hazırlıkları Tamamlandı",
+   "tarih": "2026-12-14",
+   "img": "img/kayak-2.jpg",
+   "m": "Karla mücadele için 45 araç ve 120 personel 24 saat esasıyla görev yapacak.\n\nVatandaşlar kapanan yolları 153 Beyaz Masa hattından bildirebilir."
+  },
+  {
+   "slug": "park-acilisi",
+   "b": "Çocuklar İçin Yeni Park Açıldı",
+   "tarih": "2026-12-12",
+   "img": "img/cocuk-1.jpg",
+   "m": "Bahçelievler Mahallesi’nde 14 bin metrekarelik yeni park hizmete açıldı.\n\nParkta engelsiz oyun alanı, yürüyüş yolu ve küçük bir gölet bulunuyor."
+  }
+ ],
+ "duyuru": [
+  {
+   "slug": "tarife-2027",
+   "b": "2027 Yılı Evsel Atık Tarife Raporu",
+   "tarih": "2026-12-26",
+   "m": "2027 yılı evsel katı atık toplama tarifesi belediye meclisince kabul edilmiştir. Rapor, bir ay süreyle ilan panosunda askıda kalacaktır."
+  },
+  {
+   "slug": "rehberlik-kursu",
+   "b": "Danışmanlık ve Rehberlik Sertifika Programı",
+   "tarih": "2026-12-24",
+   "m": "Sertifika programı kayıtları 15 Ocak’a kadar Gençlik Merkezi’nde yapılacaktır. Kontenjan 40 kişidir."
+  },
+  {
+   "slug": "sinav-sonuc",
+   "b": "Unvan Değişikliği Sınavı Sonuç Duyurusu",
+   "tarih": "2026-12-22",
+   "m": "Sınav sonuçları adaylara kurumsal e-posta ile bildirilmiştir. İtirazlar beş iş günü içinde yazılı olarak yapılabilir."
+  },
+  {
+   "slug": "metruk-bina",
+   "b": "Metruk Binalar Hakkında Duyuru",
+   "tarih": "2026-12-19",
+   "m": "Tehlike oluşturan metruk yapıların tespiti yapılmıştır. Mal sahiplerinin Yapı Kontrol Müdürlüğü’ne başvurması gerekmektedir."
+  },
+  {
+   "slug": "diksiyon",
+   "b": "Hitabet ve Diksiyon Kursu Başlıyor",
+   "tarih": "2026-12-17",
+   "m": "Sekiz haftalık ücretsiz kurs 11 Ocak’ta başlıyor. Başvurular Kültür Merkezi danışmasından alınır."
+  },
+  {
+   "slug": "isaret-dili",
+   "b": "İşaret Dili Kursu Başlıyor",
+   "tarih": "2026-12-15",
+   "m": "Temel düzey işaret dili kursu hafta sonu grupları için kayıtlar açılmıştır."
+  },
+  {
+   "slug": "su-kesintisi",
+   "b": "Planlı Su Kesintisi: Göl Mahallesi",
+   "tarih": "2026-12-13",
+   "m": "Şebeke bakım çalışması nedeniyle Göl Mahallesi’nde 09.00-15.00 saatleri arasında su verilemeyecektir."
+  },
+  {
+   "slug": "ced-duyurusu",
+   "b": "Çevresel Etki Değerlendirme Süreci Duyurusu",
+   "tarih": "2026-12-10",
+   "m": "Geri kazanım tesisi projesi için halkın katılımı toplantısı Belediye Meclis Salonu’nda yapılacaktır."
+  },
+  {
+   "slug": "otobus-saat",
+   "b": "Kış Tarifesi Otobüs Saatleri",
+   "tarih": "2026-12-08",
+   "m": "Kış tarifesine geçilmiştir. İlk seferler 06.15, son seferler 23.30’dadır."
+  },
+  {
+   "slug": "ihale-sonuc",
+   "b": "Güneş Santrali İhale Sonuç Bilgi Formu",
+   "tarih": "2026-12-05",
+   "m": "İhale sonuç bilgi formu ilgililerin bilgisine sunulmuştur."
+  }
+ ],
+ "etkinlik": [
+  {
+   "slug": "enstruman-kurslari",
+   "b": "Enstrüman Kursları",
+   "tarih": "2027-01-09",
+   "saat": "10:00",
+   "yer": "Çınar Kültür Merkezi",
+   "img": "img/sahne-4.jpg",
+   "m": "Bağlama, gitar, keman ve ritim kursları bahar dönemi için başlıyor. Kayıt ücretsizdir."
+  },
+  {
+   "slug": "saglikli-yaslanma",
+   "b": "Sağlıklı Yaşlanma Semineri",
+   "tarih": "2027-01-13",
+   "saat": "14:00",
+   "yer": "Meclis Salonu, Kat 2",
+   "img": "img/sinif-4.jpg",
+   "m": "Uzman konuşmacılarla hafıza sağlığı, beslenme ve hareket üzerine söyleşi."
+  },
+  {
+   "slug": "genc-sesler-final",
+   "b": "“Genç Sesler” Büyük Final",
+   "tarih": "2027-01-16",
+   "saat": "19:00",
+   "yer": "Çınar Kültür Merkezi",
+   "img": "img/sahne-5.jpg",
+   "m": "Altı finalistin sahne alacağı büyük final gecesi. Giriş ücretsizdir."
+  },
+  {
+   "slug": "gezici-tiyatro",
+   "b": "Gezici Tiyatro Her Mahallede",
+   "tarih": "2027-01-23",
+   "saat": "15:00",
+   "yer": "Bahçelievler Mahalle Konağı",
+   "img": "img/sahne-3.jpg",
+   "m": "Çocuk oyunu “Rüzgârın Sakladığı Harita” mahalle mahalle geziyor."
+  },
+  {
+   "slug": "kis-senligi",
+   "b": "Kar Tepesi Kış Şenliği",
+   "tarih": "2027-01-30",
+   "saat": "11:00",
+   "yer": "Kar Tepesi Kayak Merkezi",
+   "img": "img/kayak-3.jpg",
+   "m": "Kızak yarışları, kardan heykel atölyesi ve sıcak içecek ikramı."
+  },
+  {
+   "slug": "kitap-gunleri",
+   "b": "Harputova Kitap Günleri",
+   "tarih": "2027-02-12",
+   "saat": "10:00",
+   "yer": "Şehir Kütüphanesi",
+   "img": "img/sinif-2.jpg",
+   "m": "Otuz yayınevi, imza günleri ve çocuk atölyeleri."
+  }
+ ],
+ "proje": [
+  {
+   "slug": "cinar-kavsak",
+   "b": "Çınar Kavşağı Projesi",
+   "kat": "ulasim",
+   "durum": "tamamlanan",
+   "tarih": "2025-08-05",
+   "img": "img/yol-2.jpg",
+   "m": "Şehrin en yoğun kavşağında alt geçit ve kesintisiz akış düzeni."
+  },
+  {
+   "slug": "ulasim-ana-plani",
+   "b": "Ulaşım Ana Planı",
+   "kat": "ulasim",
+   "durum": "planlanan",
+   "tarih": "2027-03-01",
+   "img": "img/otobus-3.jpg",
+   "m": "Gelecek yirmi yılın toplu taşıma, bisiklet ve yaya ağını kurgulayan plan."
+  },
+  {
+   "slug": "gol-seyir-yolu",
+   "b": "Göl Seyir Yolu",
+   "kat": "ulasim",
+   "durum": "devam-eden",
+   "tarih": "2024-05-10",
+   "img": "img/gol-2.jpg",
+   "m": "Göl kıyısı boyunca 11 kilometrelik seyir, yürüyüş ve bisiklet yolu."
+  },
+  {
+   "slug": "iklim-eylem",
+   "b": "İklim Değişikliği Eylem Planı",
+   "kat": "cevre",
+   "durum": "planlanan",
+   "tarih": "2027-02-15",
+   "img": "img/gunes-2.jpg",
+   "m": "Karbon salımını azaltma hedefleri ve uyum çalışmaları."
+  },
+  {
+   "slug": "yerinde-donusum",
+   "b": "Yerinde Dönüşüm: İstasyon Mahallesi",
+   "kat": "cevre",
+   "durum": "devam-eden",
+   "tarih": "2024-05-13",
+   "img": "img/santiye-1.jpg",
+   "m": "Riskli yapıların mahalle dokusunu koruyarak yenilenmesi."
+  },
+  {
+   "slug": "millet-parki",
+   "b": "Kent Ormanı ve Büyük Park",
+   "kat": "cevre",
+   "durum": "tamamlanan",
+   "tarih": "2023-09-20",
+   "img": "img/park-4.jpg",
+   "m": "240 bin metrekarelik yeşil alan, spor sahaları ve gölet."
+  },
+  {
+   "slug": "bilim-merkezi",
+   "b": "Bilim Merkezi ve Gözlemevi",
+   "kat": "teknoloji",
+   "durum": "planlanan",
+   "tarih": "2027-06-01",
+   "img": "img/bina-2.jpg",
+   "m": "Planetaryum, deney atölyeleri ve halka açık gözlem geceleri."
+  },
+  {
+   "slug": "cocuk-akademisi",
+   "b": "Çocuk Akademisi",
+   "kat": "teknoloji",
+   "durum": "devam-eden",
+   "tarih": "2025-09-09",
+   "img": "img/cocuk-2.jpg",
+   "m": "Kodlama, robotik ve doğa bilimleri atölyeleri."
+  },
+  {
+   "slug": "teleferik",
+   "b": "Yukarı Kale Teleferik Hattı",
+   "kat": "turizm",
+   "durum": "planlanan",
+   "tarih": "2027-04-15",
+   "img": "img/teleferik-1.jpg",
+   "m": "Şehir merkezini Yukarı Kale’ye bağlayacak 1,8 kilometrelik hat."
+  },
+  {
+   "slug": "antik-bahceler",
+   "b": "Antik Bahçeler",
+   "kat": "turizm",
+   "durum": "tamamlanan",
+   "tarih": "2022-10-03",
+   "img": "img/cicek-1.jpg",
+   "m": "Bölgenin eski tarım geleneğini yaşatan tematik bahçeler."
+  },
+  {
+   "slug": "mahalle-mutfagi",
+   "b": "Mahalle Mutfağı",
+   "kat": "sosyal",
+   "durum": "tamamlanan",
+   "tarih": "2023-11-11",
+   "img": "img/carsi-3.jpg",
+   "m": "Günlük iki bin kişilik sıcak yemek kapasitesi."
+  },
+  {
+   "slug": "kadin-emegi",
+   "b": "Kadın Emeği Pazarı",
+   "kat": "sosyal",
+   "durum": "devam-eden",
+   "tarih": "2025-03-08",
+   "img": "img/carsi-2.jpg",
+   "m": "Ev üreticilerinin ürünlerini doğrudan sattığı kapalı pazar."
+  },
+  {
+   "slug": "kultur-merkezi",
+   "b": "Çınar Kültür Merkezi",
+   "kat": "kultur",
+   "durum": "tamamlanan",
+   "tarih": "2023-10-29",
+   "img": "img/bina-3.jpg",
+   "m": "600 kişilik salon, sergi alanı ve prova odaları."
+  },
+  {
+   "slug": "acik-hava-sahnesi",
+   "b": "Göl Kıyısı Açık Hava Sahnesi",
+   "kat": "kultur",
+   "durum": "devam-eden",
+   "tarih": "2025-05-19",
+   "img": "img/gol-3.jpg",
+   "m": "Üç bin kişilik yaz konserleri alanı."
+  }
+ ],
+ "ihale": [
+  {
+   "b": "Asfalt Malzemesi Alımı",
+   "turu": "Açık İhale",
+   "tarih": "2027-01-12",
+   "durum": "Açık"
+  },
+  {
+   "b": "Park Oyun Grupları Yapımı",
+   "turu": "Açık İhale",
+   "tarih": "2027-01-18",
+   "durum": "Açık"
+  },
+  {
+   "b": "Kırtasiye Malzemesi Alımı",
+   "turu": "Doğrudan Temin",
+   "tarih": "2027-01-05",
+   "durum": "Açık"
+  },
+  {
+   "b": "Hizmet Binası Çatı Onarımı",
+   "turu": "Açık İhale",
+   "tarih": "2026-12-15",
+   "durum": "Sonuçlandı"
+  },
+  {
+   "b": "Araç Lastiği Alımı",
+   "turu": "Doğrudan Temin",
+   "tarih": "2026-12-08",
+   "durum": "Sonuçlandı"
+  },
+  {
+   "b": "Fidan ve Çim Tohumu Alımı",
+   "turu": "Açık İhale",
+   "tarih": "2026-12-01",
+   "durum": "Sonuçlandı"
+  }
+ ],
+ "hal": [
+  {
+   "b": "Domates",
+   "turu": "Sebze",
+   "enaz": 32,
+   "encok": 45
+  },
+  {
+   "b": "Salatalık",
+   "turu": "Sebze",
+   "enaz": 28,
+   "encok": 38
+  },
+  {
+   "b": "Patates",
+   "turu": "Sebze",
+   "enaz": 14,
+   "encok": 19
+  },
+  {
+   "b": "Kuru Soğan",
+   "turu": "Sebze",
+   "enaz": 11,
+   "encok": 16
+  },
+  {
+   "b": "Biber (Sivri)",
+   "turu": "Sebze",
+   "enaz": 48,
+   "encok": 65
+  },
+  {
+   "b": "Patlıcan",
+   "turu": "Sebze",
+   "enaz": 40,
+   "encok": 55
+  },
+  {
+   "b": "Ispanak",
+   "turu": "Sebze",
+   "enaz": 22,
+   "encok": 30
+  },
+  {
+   "b": "Havuç",
+   "turu": "Sebze",
+   "enaz": 15,
+   "encok": 22
+  },
+  {
+   "b": "Elma",
+   "turu": "Meyve",
+   "enaz": 24,
+   "encok": 40
+  },
+  {
+   "b": "Portakal",
+   "turu": "Meyve",
+   "enaz": 18,
+   "encok": 28
+  },
+  {
+   "b": "Mandalina",
+   "turu": "Meyve",
+   "enaz": 20,
+   "encok": 32
+  },
+  {
+   "b": "Muz",
+   "turu": "Meyve",
+   "enaz": 55,
+   "encok": 72
+  },
+  {
+   "b": "Nar",
+   "turu": "Meyve",
+   "enaz": 26,
+   "encok": 38
+  },
+  {
+   "b": "Limon",
+   "turu": "Meyve",
+   "enaz": 22,
+   "encok": 34
+  }
+ ],
+ "eczane": [
+  {
+   "b": "Çınar Eczanesi",
+   "adres": "Merkez Mah. Çınar Cad. No: 14 (Meydan karşısı)",
+   "tel": "0000 000 00 05"
+  },
+  {
+   "b": "Göl Eczanesi",
+   "adres": "Göl Mah. Sahil Cad. No: 82",
+   "tel": "0000 000 00 03"
+  },
+  {
+   "b": "İstasyon Eczanesi",
+   "adres": "İstasyon Mah. Gar Sok. No: 5",
+   "tel": "0000 000 00 08"
+  },
+  {
+   "b": "Şifa Pınarı Eczanesi",
+   "adres": "Kaplıca Mah. Hastane Cad. No: 31",
+   "tel": "0000 000 00 02"
+  }
+ ],
+ "vefat": [
+  {
+   "b": "Doruk SANALOĞLU",
+   "tarih": "2026-12-26",
+   "yakin": "Aylin MİSALCİ (Oğlu)",
+   "yer": "Merkez Mezarlığı",
+   "taziye": "Merkez Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Lale KURGUÇ",
+   "tarih": "2026-12-26",
+   "yakin": "Hakan ÖRNEKTAŞ (Kızı)",
+   "yer": "Yukarı Kale Mezarlığı",
+   "taziye": "Yukarı Kale Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Tuna TASLAKOĞLU",
+   "tarih": "2026-12-26",
+   "yakin": "Pelin DENEMECİ (Eşi)",
+   "yer": "Göl Mezarlığı",
+   "taziye": "Sanayi Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Elif TEMSİLCİ",
+   "tarih": "2026-12-26",
+   "yakin": "Barış KURMACA (Yeğeni)",
+   "yer": "Merkez Mezarlığı",
+   "taziye": "Göl Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Mert ÖRNEKER",
+   "tarih": "2026-12-26",
+   "yakin": "Irmak DEMOĞLU (Oğlu)",
+   "yer": "Yukarı Kale Mezarlığı",
+   "taziye": "Kaplıca Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Umut MİSALCİ",
+   "tarih": "2026-12-25",
+   "yakin": "Rıza ÖRNEKSOY (Kızı)",
+   "yer": "Göl Mezarlığı",
+   "taziye": "Çınar Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Ferit ÖRNEKTAŞ",
+   "tarih": "2026-12-25",
+   "yakin": "Ceren NUMUNE (Eşi)",
+   "yer": "Merkez Mezarlığı",
+   "taziye": "Çarşı Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Nihan DENEMECİ",
+   "tarih": "2026-12-25",
+   "yakin": "Kaan KURGUSOY (Yeğeni)",
+   "yer": "Yukarı Kale Mezarlığı",
+   "taziye": "Tepebaşı Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Yasemin KURMACA",
+   "tarih": "2026-12-25",
+   "yakin": "Selin SANALOĞLU (Oğlu)",
+   "yer": "Göl Mezarlığı",
+   "taziye": "İstasyon Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Gizem DEMOĞLU",
+   "tarih": "2026-12-25",
+   "yakin": "Doruk KURGUÇ (Kızı)",
+   "yer": "Merkez Mezarlığı",
+   "taziye": "Yeni Mahalle Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Onur ÖRNEKSOY",
+   "tarih": "2026-12-24",
+   "yakin": "Lale TASLAKOĞLU (Eşi)",
+   "yer": "Yukarı Kale Mezarlığı",
+   "taziye": "Bahçelievler Mahallesi Taziye Evi"
+  },
+  {
+   "b": "Aylin NUMUNE",
+   "tarih": "2026-12-24",
+   "yakin": "Tuna TEMSİLCİ (Yeğeni)",
+   "yer": "Göl Mezarlığı",
+   "taziye": "Üniversite Mahallesi Taziye Evi"
+  }
+ ],
+ "hayvan": [
+  {
+   "b": "Karamel",
+   "turu": "Köpek",
+   "bilgi": "Dişi, 2 yaş",
+   "img": "img/kopek-1.jpg"
+  },
+  {
+   "b": "Duman",
+   "turu": "Kedi",
+   "bilgi": "Erkek, 1 yaş",
+   "img": "img/kedi-1.jpg"
+  },
+  {
+   "b": "Zeytin",
+   "turu": "Kedi",
+   "bilgi": "Dişi, 8 ay",
+   "img": "img/kedi-2.jpg"
+  },
+  {
+   "b": "Paşa",
+   "turu": "Kedi",
+   "bilgi": "Erkek, 4 yaş",
+   "img": "img/kedi-3.jpg"
+  },
+  {
+   "b": "Limon",
+   "turu": "Kedi",
+   "bilgi": "Erkek, 3 yaş",
+   "img": "img/kedi-4.jpg"
+  },
+  {
+   "b": "Fındık",
+   "turu": "Kedi",
+   "bilgi": "Dişi, 1 yaş",
+   "img": "img/kedi-5.jpg"
+  }
+ ]
+}
