@@ -52,6 +52,30 @@ function fotoYukle(array $d): string
     return "uploads/$ad";
 }
 
+function pdfYukle(array $d): string
+{
+    if ($d['error'] === UPLOAD_ERR_INI_SIZE) {
+        throw new RuntimeException('Dosya sunucunun izin verdiği boyuttan büyük.');
+    }
+    if ($d['error'] !== UPLOAD_ERR_OK || !is_uploaded_file($d['tmp_name'])) {
+        throw new RuntimeException('Dosya yüklenemedi, tekrar deneyin.');
+    }
+    if ($d['size'] > 15 * 1024 * 1024) {
+        throw new RuntimeException('Dosya en fazla 15 MB olabilir.');
+    }
+    if (strtolower(pathinfo((string) $d['name'], PATHINFO_EXTENSION)) !== 'pdf' || (new finfo(FILEINFO_MIME_TYPE))->file($d['tmp_name']) !== 'application/pdf') {
+        throw new RuntimeException('Yalnızca PDF dosyası yükleyin.');
+    }
+    if (!is_dir(KOK . '/uploads/belge')) {
+        @mkdir(KOK . '/uploads/belge', 0755);
+    }
+    $y = 'uploads/belge/' . slugYap(pathinfo((string) $d['name'], PATHINFO_FILENAME)) . '-' . bin2hex(random_bytes(6)) . '.pdf';
+    if (!@move_uploaded_file($d['tmp_name'], KOK . '/' . $y)) {
+        throw new RuntimeException('Dosya kaydedilemedi. uploads klasörünün yazma iznini kontrol edin.');
+    }
+    return $y;
+}
+
 function fotoKaydet(GdImage $r, int $x, int $y, int $w, int $h, int $yw, int $yh, string $yol): bool
 {
     $t = imagecreatetruecolor($yw, $yh);

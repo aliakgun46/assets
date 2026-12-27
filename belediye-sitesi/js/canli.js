@@ -12,10 +12,9 @@
   const eskiAd = SITE.ad;
   Object.assign(SITE, c.SITE);
   SITE.kisa = SITE.ad.toLocaleUpperCase('tr'); SITE.tam = SITE.ad + ' Belediyesi';
-  const hedef = { HERO, HABERLER, DUYURULAR, ETKINLIKLER, PROJELER, IHALELER, HAL, ECZANELER, VEFAT, HAYVANLAR };
-  for (const k in hedef) hedef[k].splice(0, Infinity, ...c[k]);
-  if (SITE.ad !== eskiAd) {
-    Object.values(MENU).forEach(m => m.items.forEach(x => x[1] = x[1].replaceAll(eskiAd, SITE.ad)));
-    Object.values(KENT).forEach(k => k[2] = k[2].map(p => p.replaceAll(eskiAd, SITE.ad)));
-  }
+  const hedef = { HERO, HABERLER, DUYURULAR, ETKINLIKLER, PROJELER, IHALELER, HAL, ECZANELER, VEFAT, HAYVANLAR, KOMISYON, MUDURLUK, MUHTARLAR, TAHSILAT, MECLIS, YAYINLAR, KESFET, MUZELER, ILCELER, KARDES, HATLAR, HAVA };
+  for (const k in hedef) if (c[k]) hedef[k].splice(0, Infinity, ...c[k]);
+  for (const [k, n] of Object.entries({ MEDYA, KADRO, BELGELER, SAYFA })) if (c[k]) Object.assign(n, c[k]);
+  if ('ANKET' in c) ANKET = c.ANKET;
+  if (SITE.ad !== eskiAd) Object.values(MENU).forEach(m => m.items.forEach(x => x[1] = x[1].replaceAll(eskiAd, SITE.ad)));
 })();

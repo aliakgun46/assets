@@ -55,6 +55,7 @@ function oturumIzi(string $hash): string
 }
 
 /** Her panel sayfasının başında çağrılır. */
+/** 'editor' sayfalarına yönetici de girer; 'admin' sayfalarına yalnızca yönetici. */
 function yetki(string $rol = 'admin', string $giris = 'giris.php'): array
 {
     $u = isset($_SESSION['uid']) ? sorgu('SELECT * FROM kullanici WHERE id=?', [$_SESSION['uid']])->fetch() : null;
@@ -63,11 +64,12 @@ function yetki(string $rol = 'admin', string $giris = 'giris.php'): array
         unset($_SESSION['uid'], $_SESSION['iz'], $_SESSION['kadi']);
         yonlendir($giris);
     }
-    if ($u['rol'] !== $rol) {
+    if ($u['rol'] !== $rol && $u['rol'] !== 'admin') {
         guvenlikLog('yetki reddi', $_SERVER['SCRIPT_NAME'] ?? '');
         http_response_code(403);
         exit('Bu sayfa için yetkiniz yok.');
     }
+    $_SESSION['rol'] = $u['rol'];
     $_SESSION['son'] = time();
     return $u;
 }
@@ -85,21 +87,46 @@ function yonlendir(string $y): never
 
 function panelUst(string $baslik, string $secili = ''): void
 {
-    $menu = ['index' => ['index.php', 'Özet']];
+    $admin = ($_SESSION['rol'] ?? '') === 'admin';
+    $yeniSay = $admin && dbSurum() >= 3 ? (int) sorgu("SELECT COUNT(*) FROM basvuru WHERE durum='yeni'")->fetchColumn() : 0;
+    $link = fn (string $k, string $h, string $ad, int $n = 0) => '<a href="' . e($h) . '"' . ($k === $secili ? ' aria-current="page"' : '') . '>' . e($ad) . ($n ? ' <b class="sayi">' . $n . '</b>' : '') . '</a>';
+    $gruplar = [];
     foreach (TURLER as $k => $t) {
-        $menu[$k] = ["icerik.php?tur=$k", $t['ad']];
+        $gruplar[$t['grup']][$k] = $t['ad'];
     }
-    $menu += ['ayarlar' => ['ayarlar.php', 'Site Bilgileri'], 'hesap' => ['hesap.php', 'Şifre Değiştir'], 'kayitlar' => ['kayitlar.php', 'İşlem Kayıtları']];
     echo '<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>' . e($baslik) . ' - Yönetim Paneli</title><link rel="icon" href="../img/logo.svg"><link rel="stylesheet" href="panel.css?v=' . SURUM . '"></head><body>'
-        . '<header><button type="button" id="menu-ac" aria-label="Menü" aria-expanded="false">☰</button><a href="index.php"><img src="../img/logo.svg" alt="">Yönetim Paneli</a><span></span><a class="site" href="../" target="_blank" rel="noopener">Siteyi aç</a><form method="post" action="cikis.php">' . csrfAlani() . '<button>Çıkış</button></form></header><nav id="menu">';
-    foreach ($menu as $k => [$h, $ad]) {
-        echo '<a href="' . e($h) . '"' . ($k === $secili ? ' aria-current="page"' : '') . '>' . e($ad) . '</a>';
+        . '<header><button type="button" id="menu-ac" aria-label="Menü" aria-expanded="false">☰</button><a href="index.php"><img src="../img/logo.svg" alt="">Yönetim Paneli</a><span></span><a class="site" href="../" target="_blank" rel="noopener">Siteyi aç</a><form method="post" action="cikis.php">' . csrfAlani() . '<button>Çıkış</button></form></header><nav id="menu">'
+        . $link('index', 'index.php', 'Özet') . ($admin ? $link('basvurular', 'basvurular.php', 'Başvurular', $yeniSay) : '');
+    foreach ($gruplar as $g => $l) {
+        echo '<details' . (isset($l[$secili]) || ($g === 'Güncel' && !isset(TURLER[$secili])) ? ' open' : '') . '><summary>' . e($g) . '</summary>';
+        foreach ($l as $k => $ad) {
+            echo $link($k, "icerik.php?tur=$k", $ad);
+        }
+        echo '</details>';
     }
+    echo '<hr>' . ($admin ? $link('ayarlar', 'ayarlar.php', 'Site Bilgileri') . $link('kullanicilar', 'kullanicilar.php', 'Kullanıcılar') . $link('kayitlar', 'kayitlar.php', 'İşlem Kayıtları') : '') . $link('hesap', 'hesap.php', 'Hesabım');
     echo '</nav><main>';
     if (isset($_SESSION['mesaj'])) {
         echo '<p class="mesaj" role="status">' . e($_SESSION['mesaj']) . '</p>';
         unset($_SESSION['mesaj']);
     }
+}
+
+function sayfalar(int $toplam, int $adet, int $sayfa, string $adres): string
+{
+    $son = (int) ceil($toplam / $adet);
+    if ($son < 2) {
+        return '';
+    }
+    $h = '<nav class="sayfalar" aria-label="Sayfalar">';
+    for ($i = 1; $i <= $son; $i++) {
+        if ($i === 1 || $i === $son || abs($i - $sayfa) <= 3) {
+            $h .= '<a' . ($i === $sayfa ? ' aria-current="page"' : '') . ' href="' . e($adres . '&s=' . $i) . '">' . $i . '</a>';
+        } elseif (abs($i - $sayfa) === 4) {
+            $h .= '<span>…</span>';
+        }
+    }
+    return $h . '</nav>';
 }
 
 function panelAlt(): void

@@ -10,7 +10,9 @@ const SITE = {
   eposta: 'bilgi@harputova.example', kep: 'harputova@kep.example',
   adres: 'Merkez Mah. Çınar Caddesi No: 1, Harputova',
   baskan: 'Deniz ÖRNEKOĞLU',
-  baskanSozu: 'Bu şehrin her sokağında emeğimiz, her çocuğunun gülüşünde sorumluluğumuz var.'
+  baskanSozu: 'Bu şehrin her sokağında emeğimiz, her çocuğunun gülüşünde sorumluluğumuz var.',
+  altbilgi: 'Kurgusal tanıtım sitesi, gerçek bir kurumla ilgisi yoktur.',
+  facebook: '', twitter: '', youtube: '', instagram: '', gplay: '', appstore: '', harita: '', borc: '', imar: '', su: 14.5, atiksu: 7.25
 };
 
 const HERO = [
@@ -162,4 +164,45 @@ const AYLAR = ['Aralık', 'Kasım', 'Ekim', 'Eylül', 'Ağustos', 'Temmuz', 'Haz
 const YAYINLAR = [['2025 Yılı Faaliyet Raporu', 'faaliyet', '#0f766e'], ['2024 Yılı Faaliyet Raporu', 'faaliyet', '#8a1538'], ['2025-2029 Stratejik Planı', 'plan', '#1d3f78'], ['Ücret Tarifesi Yönetmeliği', 'yonetmelik', '#64748b'], ['Yenilenebilir Enerji Kitapçığı', 'dergi', '#c2761b'], ['İç Kontrol Değerlendirme Raporu', 'faaliyet', '#16243f'], ['Zabıta Yönetmeliği', 'yonetmelik', '#475569'], ['Ova Dergisi, Kış Sayısı', 'dergi', '#6b3fa0']];
 const YONETMELIK = ['Zabıta Müdürlüğü Yönetmeliği', 'Tahsilat Yönetmeliği', 'Kurum Arşiv Yönetmeliği', 'Otopark Yönetmeliği', 'Mezarlıklar Hizmet Yönetmeliği', 'Kent Konseyi Çalışma Yönergesi', 'Pazar Yerleri Yönetmeliği', 'Reklam ve Tabela Yönetmeliği'];
 const HATLAR = [['1', 'Üniversite', 'Üniversite - Meydan - Hastane', '#ff7a59'], ['2', 'Göl Sahili', 'Meydan - Göl Bulvarı - Sahil', '#35c4e8'], ['3', 'Çevre Yolu', 'İstasyon - Çevre Yolu - Sanayi', '#8ddc4a'], ['4', 'Bahçelievler', 'Bahçelievler - Çarşı - Meydan', '#ffd23f'], ['5', 'Yukarı Kale', 'Meydan - Tepebaşı - Yukarı Kale', '#c77dff'], ['6', 'Kaplıca', 'Hastane - Kaplıca - Akpınar', '#ff5fa2'], ['7', 'Gece Hattı', 'İstasyon - Meydan - Üniversite', '#7c9cff']];
-const ANKET = { soru: 'Şehrimizde önce hangi alana yatırım yapılmalı?', sik: [['Toplu taşıma', 412], ['Park ve yeşil alan', 358], ['Kültür ve sanat', 171], ['Altyapı ve yollar', 509]] };
+let ANKET = { soru: 'Şehrimizde önce hangi alana yatırım yapılmalı?', sik: [['Toplu taşıma', 412], ['Park ve yeşil alan', 358], ['Kültür ve sanat', 171], ['Altyapı ve yollar', 509]] };
+
+/* Aşağıdakiler de panelden yönetilir */
+const MEDYA = {
+  canli: [['Yukarı Kale Seyir Kamerası', ['kale', 2]], ['Meydan Kamerası', ['gece', 1]], ['Göl Sahili Kamerası', ['gol', 1]], ['Kar Tepesi Kamerası', ['kayak', 1]]],
+  video: [['Şehrimizden Kareler', ['sehir', 2]], ['Yeni Otobüsler Yola Çıktı', ['otobus', 1]], ['Güneş Santrali Tanıtımı', ['gunes', 1]], ['Halk Müziği Gecesi', ['sahne', 2]]],
+  foto: [['Kış Manzaraları', ['kayak', 3]], ['Parklarımız', ['park', 1]], ['Kapalı Çarşı', ['carsi', 1]], ['Bahar Çiçekleri', ['cicek', 2]], ['Göl Kıyısı', ['gol', 2]], ['Gece Işıkları', ['gece', 1]], ['Kış Sporları', ['kayak', 1]], ['Lale Zamanı', ['cicek', 1]]],
+  baskan: [['Park açılışı', ['cocuk', 1]], ['Kültür merkezi', ['bina', 3]], ['Şantiye ziyareti', ['santiye', 1]], ['Kütüphane ziyareti', ['sinif', 1]], ['Yeni otobüsler', ['otobus', 1]], ['Çarşı buluşması', ['carsi', 1]]]
+};
+/* [ad, görev, foto] */
+const KADRO = {
+  yardimci: [1, 2, 3].map(g => [kisi(100 + g), 'Başkan Yardımcısı']),
+  meclis: [...Array(18)].map((_, i) => [kisi(i + 120), 'Meclis Üyesi']),
+  encumen: [...Array(5)].map((_, i) => [kisi(i + 120), 'Encümen Üyesi']),
+  eski: ['2014 - 2024', '2004 - 2014', '1994 - 2004', '1984 - 1994', '1973 - 1984'].map((d, i) => [kisi(i + 200), d])
+};
+const KOMISYON = KOMISYONLAR.map((k, i) => [k, [0, 1, 2, 3, 4].map(n => kisi(120 + (i * 5 + n) % 18) + (n ? '' : ' (Başkan)'))]);
+/* bagli: 0 başkana, 1-3 başkan yardımcılarına bağlı */
+const MUDURLUK = Object.entries(MUDURLUKLER).flatMap(([g, l]) => l.map(m => ({ b: m + ' Müdürlüğü', bagli: +g }))).map((m, i) => ({ ...m, mudur: kisi(i + 1), dahili: String(100 + i), eposta: `birim${i + 1}@harputova.example`, m: `${m.b}, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder.` }));
+/* [mahalle, muhtar, telefon, afet toplanma alanı] */
+const MUHTARLAR = MAHALLELER.map((m, i) => [m, kisi(i + 160), '0000 000 01 ' + (i + 10), i < 8 ? m + [' Parkı', ' İlkokulu Bahçesi', ' Spor Sahası'][i % 3] : '']);
+const TAHSILAT = [['Merkez Vezne', 'Hizmet Binası, Giriş Katı', '08.00 - 20.00'], ['Göl Tahsilat', 'Göl Mah. Sahil Cad. No: 12', '08.00 - 17.00'], ['Üniversite Tahsilat', 'Kampüs Kapısı Yanı', '09.00 - 17.00'], ['İstasyon Tahsilat', 'Gar Meydanı No: 3', '08.00 - 17.00']];
+/* [ad, dosya] */
+const BELGELER = {
+  yonetmelik: YONETMELIK.map(x => [x, '']),
+  form: ['Emlak Vergisi Bildirimi (Bina)', 'Emlak Vergisi Bildirimi (Arsa)', 'Çevre Temizlik Vergisi Bildirimi', 'İlan ve Reklam Vergisi Beyannamesi', 'Su Aboneliği Başvuru Formu'].map(x => [x, '']),
+  plan: ['İstasyon Mahallesi 1/1000 Uygulama Planı', 'Göl Bulvarı Revizyon Planı', 'Kaplıca Turizm Alanı Planı'].map(x => [x, ''])
+};
+/* [ad, gündem dosyası, karar dosyası] */
+const MECLIS = AYLAR.map(a => [`${a} 2026 Meclis Toplantısı`, '', '']);
+/* Metin sayfaları: adres => { img, m: paragraflar, l: maddeler } */
+const SAYFA = {
+  ...Object.fromEntries(Object.entries(KENT).map(([k, x]) => [k, { img: x.slice(0, 2), m: x[2], l: [] }])),
+  ...Object.fromEntries(Object.entries(REHBER).map(([k, x]) => [k, { m: [x[0]], l: x[1] }])),
+  kalite: { m: ['Hizmet kalitesini ölçmek ve sürekli iyileştirmek için vatandaş memnuniyeti, işlem süresi ve şikâyet çözüm oranı düzenli olarak izlenir.'], l: ['Açık, anlaşılır ve erişilebilir hizmet', 'Başvurulara en geç 15 gün içinde yanıt', 'Çevreye duyarlı çalışma', 'Sürekli eğitim ve gelişim'] },
+  kvkk: { m: ['Bu sayfa örnek bir aydınlatma metnidir.', 'Siteyi gerçek bir kurum için kullanacaksanız bu metnin bir hukukçu tarafından hazırlanması gerekir.'], l: [] },
+  ozgecmis: { m: ['Kurgusal bir karakterdir. Bu şehirde doğdu, ilk ve orta öğrenimini burada tamamladı. Şehir planlama eğitimi aldı.', 'Uzun yıllar yerel yönetimlerde proje yöneticisi olarak çalıştı. 2024 yılında belediye başkanlığına seçildi.', 'Evli ve iki çocuk sahibidir.'], l: [] },
+  mesaj: { m: ['Değerli hemşehrilerim,', 'Göreve geldiğimiz ilk günden bu yana tek bir ölçümüz var: Yaptığımız iş günlük hayatınızı kolaylaştırıyor mu? Yolları, parkları, kütüphaneleri ve dijital hizmetleri bu soruyla planlıyoruz.', 'Öneri ve eleştirileriniz bize yol gösteriyor. Beyaz Masa’dan ve bu siteden bize her zaman ulaşabilirsiniz.', 'Sevgi ve saygılarımla,'], l: [] },
+  'e-devlet': { m: ['Kurumsal entegrasyon tamamlandığında aşağıdaki hizmetler e-Devlet Kapısı üzerinden sunulabilir.'], l: ['Arsa rayiç değeri sorgulama', 'Sicil bilgileri sorgulama', 'Tahakkuk ve tahsilat bilgileri', 'Beyan bilgileri', 'İmar durumu başvurusu'] },
+  'afet-yonetimi': { m: ['Acil durumda 112 Acil Çağrı Merkezi’ni arayın. Afet çantanızda bulunması gerekenler:'], l: ['Kişi başı günlük 4 litre su', 'Dayanıklı yiyecek', 'İlk yardım malzemesi ve düzenli ilaçlar', 'El feneri, pilli radyo ve yedek pil', 'Önemli evrakların kopyası', 'Düdük, battaniye ve yedek kıyafet'] },
+  'dijital-kutuphane': { img: ['sinif', 2], m: ['Şehir Kütüphanesi’nde 85 bin basılı, 12 bin dijital eser bulunur. Üyelik ücretsizdir.'], l: [] }
+};

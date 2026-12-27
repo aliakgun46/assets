@@ -3,3 +3,4 @@ install/install.lock
 logs/*.log
 uploads/*.jpg
 uploads/k/*.jpg
+uploads/belge/*.pdf

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 const KOK = __DIR__ . '/..';
-const SURUM = 2;
+const SURUM = 3;
 
 ini_set('display_errors', '0');
 ini_set('log_errors', '1');
@@ -88,6 +88,49 @@ function guvenlikLog(string $olay, string $detay = '', ?string $kadi = null): vo
     ]);
 }
 
+/** Veritabanının sürümü; dosyalar yeni, veritabanı eski olabilir. */
+function dbSurum(): int
+{
+    return (int) sorgu('SELECT MAX(no) FROM surum')->fetchColumn();
+}
+
+/** Anahtarlı özet: veritabanında IP adresi yerine bu tutulur. */
+function ozet(string $x): string
+{
+    $k = sorgu("SELECT deger FROM ayar WHERE anahtar='gizli_anahtar'")->fetchColumn();
+    if (!$k) {
+        sorgu("INSERT IGNORE INTO ayar (anahtar, deger) VALUES ('gizli_anahtar', ?)", [bin2hex(random_bytes(32))]);
+        $k = sorgu("SELECT deger FROM ayar WHERE anahtar='gizli_anahtar'")->fetchColumn();
+    }
+    return hash_hmac('sha256', $x, (string) $k);
+}
+
+/** Son $dakika içinde $en kadar istek yapıldıysa false; değilse isteği sayar. */
+function sinirUygun(string $is, string $kim, int $en, int $dakika): bool
+{
+    $a = ozet($is . '|' . $kim);
+    sorgu('DELETE FROM istek WHERE zaman < NOW() - INTERVAL 1 DAY');
+    if ((int) sorgu('SELECT COUNT(*) FROM istek WHERE anahtar=? AND zaman > NOW() - INTERVAL ? MINUTE', [$a, $dakika])->fetchColumn() >= $en) {
+        return false;
+    }
+    sorgu('INSERT INTO istek (anahtar) VALUES (?)', [$a]);
+    return true;
+}
+
+function epostaGonder(string $kime, string $konu, string $metin): bool
+{
+    if (!filter_var($kime, FILTER_VALIDATE_EMAIL) || !function_exists('mail')) {
+        return false;
+    }
+    $host = parse_url(ayarlar()['url'] ?? '', PHP_URL_HOST);
+    $kimden = 'bilgi@' . preg_replace('/^www\./', '', is_string($host) && $host !== '' ? $host : 'localhost');
+    $ok = @mail($kime, mb_encode_mimeheader($konu, 'UTF-8', 'B'), chunk_split(base64_encode($metin)), "From: $kimden\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64");
+    if (!$ok) {
+        error_log('E-posta gönderilemedi: ' . $konu);
+    }
+    return $ok;
+}
+
 function slugYap(string $x): string
 {
     $x = strtr($x, ['ç' => 'c', 'Ç' => 'c', 'ğ' => 'g', 'Ğ' => 'g', 'ı' => 'i', 'I' => 'i', 'İ' => 'i', 'ö' => 'o', 'Ö' => 'o', 'ş' => 's', 'Ş' => 's', 'ü' => 'u', 'Ü' => 'u', 'â' => 'a', 'î' => 'i', 'û' => 'u']);
@@ -124,7 +167,7 @@ function tarihYaz(?string $t): string
 
 function ayarlar(): array
 {
-    return sorgu('SELECT anahtar, deger FROM ayar')->fetchAll(PDO::FETCH_KEY_PAIR);
+    return sorgu('SELECT anahtar, deger FROM ayar')->fetchAll(PDO::FETCH_KEY_PAIR) + AYAR_VARSAYILAN;
 }
 
 function ayarYaz(array $a): void

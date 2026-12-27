@@ -46,11 +46,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <img src="../img/logo.svg" alt="" width="64" height="64">
   <h1>Yönetim Paneli</h1>
   <?php if ($hata): ?><p class="hata" role="alert"><?= e($hata) ?></p><?php endif ?>
+  <?php if (isset($_SESSION['giris_bilgi'])): ?><p class="mesaj" role="status"><?= e($_SESSION['giris_bilgi']) ?></p><?php unset($_SESSION['giris_bilgi']); endif ?>
   <?= csrfAlani() ?>
   <label for="kadi">Kullanıcı adı</label><input id="kadi" name="kadi" maxlength="60" autocomplete="username" required autofocus>
   <label for="sifre">Şifre</label><input id="sifre" name="sifre" type="password" autocomplete="current-password" required>
   <button class="ana">Giriş yap</button>
-  <a href="../">Siteye dön</a>
+  <a href="sifre.php">Şifremi unuttum</a> · <a href="../">Siteye dön</a>
 </form>
 </body>
 </html>

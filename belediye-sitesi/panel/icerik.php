@@ -2,7 +2,7 @@
 declare(strict_types=1);
 require __DIR__ . '/../inc/auth.php';
 require __DIR__ . '/../inc/foto.php';
-yetki('admin');
+yetki('editor');
 
 $tur = girdi('tur', $_GET);
 if (!isset(TURLER[$tur])) {
@@ -10,6 +10,7 @@ if (!isset(TURLER[$tur])) {
 }
 $T = TURLER[$tur];
 $sirali = !empty($T['sirali']);
+$sabit = !empty($T['sabit']);
 $liste = "icerik.php?tur=$tur";
 
 function kayitBul(string $tur, string $id): array
@@ -22,13 +23,14 @@ function kayitBul(string $tur, string $id): array
     return $r;
 }
 
-/** Ana sayfa slaytsız kalmasın. */
-function sonSlaytMi(string $tur, array $r): bool
+/** Sitenin düzeni için bu türden en az birkaç kayıt yayında kalmalı (slayt, gezilecek yer). */
+function enAzMi(string $tur, array $r): bool
 {
-    return $tur === 'slider' && $r['yayinda']
-        && (int) sorgu("SELECT COUNT(*) FROM icerik WHERE tur='slider' AND yayinda=1")->fetchColumn() <= 1;
+    $en = TURLER[$tur]['enaz'] ?? 0;
+    return $en && $r['yayinda'] && (int) sorgu('SELECT COUNT(*) FROM icerik WHERE tur=? AND yayinda=1', [$tur])->fetchColumn() <= $en;
 }
 
+$enAzMesaj = 'Bu bölümde en az ' . ($T['enaz'] ?? 0) . ' kayıt yayında kalmalı. Önce yenisini ekleyin.';
 $hata = [];
 $v = [];
 $duzenle = girdi('duzenle', $_GET);
@@ -39,12 +41,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     csrfKontrol();
     $islem = girdi('islem');
 
-    if ($islem === 'sil' || $islem === 'yayin') {
+    if (!$sabit && ($islem === 'sil' || $islem === 'yayin')) {
         $r = kayitBul($tur, girdi('id'));
-        if (sonSlaytMi($tur, $r)) {
-            mesaj('Ana sayfada en az bir slayt yayında kalmalı. Önce yeni bir slayt ekleyin.');
+        if (enAzMi($tur, $r)) {
+            mesaj($enAzMesaj);
         } elseif ($islem === 'sil') {
             sorgu('DELETE FROM icerik WHERE id=? AND tur=?', [$r['id'], $tur]);
+            if ($tur === 'anket') {
+                sorgu('DELETE FROM anket_oy WHERE anket_id=?', [$r['id']]);
+            }
             guvenlikLog('silindi', $T['tek'] . ': ' . $r['baslik']);
             mesaj('“' . $r['baslik'] . '” silindi.');
         } else {
@@ -79,7 +84,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($islem === 'kaydet') {
         $duzenle = girdi('id') ?: 'yeni';
         $kayit = $duzenle === 'yeni' ? null : kayitBul($tur, $duzenle);
-        $yayinda = girdi('yayinda') === '1' ? 1 : 0;
+        $yayinda = $sabit || girdi('yayinda') === '1' ? 1 : 0;
+        if ($sabit && !$kayit) {
+            yonlendir($liste);
+        }
         if (isset($T['alan']['img'], $_FILES['yukle']) && $_FILES['yukle']['error'] !== UPLOAD_ERR_NO_FILE) {
             try {
                 $_POST['img'] = fotoYukle($_FILES['yukle']);
@@ -87,10 +95,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $hata['img'] = $h->getMessage();
             }
         }
+        foreach ($T['alan'] as $k => $a) {
+            if ($a[1] === 'pdf' && isset($_FILES["yukle_$k"]) && $_FILES["yukle_$k"]['error'] !== UPLOAD_ERR_NO_FILE) {
+                try {
+                    $_POST[$k] = pdfYukle($_FILES["yukle_$k"]);
+                } catch (RuntimeException $h) {
+                    $hata[$k] = $h->getMessage();
+                }
+            }
+        }
         [$v, $h] = alanlariOku($tur);
         $hata += $h;
-        if (!$yayinda && $kayit && sonSlaytMi($tur, $kayit)) {
-            $hata['yayinda'] = 'Ana sayfada en az bir slayt yayında kalmalı.';
+        if (!$yayinda && $kayit && enAzMi($tur, $kayit)) {
+            $hata['yayinda'] = $enAzMesaj;
         }
         if (!$hata) {
             if ($kayit) {
@@ -112,6 +129,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 /* ---------- Form ---------- */
 if ($duzenle !== '') {
+    if ($sabit && $duzenle === 'yeni') {
+        yonlendir($liste);
+    }
     if (!$v) {
         if ($duzenle === 'yeni') {
             $v = isset($T['alan']['tarih']) ? ['tarih' => date('Y-m-d')] : [];
@@ -137,7 +157,7 @@ if ($duzenle !== '') {
         $ozel = 'id="f-' . $k . '" name="' . $k . '"' . ($zorunlu && $tip !== 'foto' ? ' required' : '') . (isset($hata[$k]) ? ' aria-invalid="true" aria-describedby="h-' . $k . '"' : '');
         echo '<div class="alan"><label for="f-' . $k . '">' . e($et) . ($zorunlu ? '' : ' <small>(isteğe bağlı)</small>') . '</label>';
         if ($tip === 'uzun') {
-            echo "<textarea $ozel rows=\"9\" maxlength=\"20000\" data-kodla>" . e($x) . '</textarea>';
+            echo "<textarea $ozel rows=\"" . ($k === 'l' ? 6 : 9) . "\" maxlength=\"20000\" data-kodla>" . e($x) . '</textarea>';
         } elseif ($tip === 'secim') {
             echo "<select $ozel>";
             foreach ($a[3] as $d => $ad) {
@@ -156,9 +176,16 @@ if ($duzenle !== '') {
             foreach ($l as $f) {
                 echo '<label><input type="radio" name="img" value="' . e($f) . '"' . ($f === $x ? ' checked' : '') . '><img loading="lazy" width="120" height="75" src="../' . e(kucukFoto($f)) . '" alt="' . e(basename($f, '.jpg')) . '"></label>';
             }
-            echo '</div></details>';
+            echo '</div>' . ($zorunlu ? '' : '<label class="onay"><input type="radio" name="img" value=""' . ($x ? '' : ' checked') . '> Fotoğraf kullanma</label>') . '</details>';
+        } elseif ($tip === 'pdf') {
+            $x = is_string($x) && pdfGecerli($x) ? $x : '';
+            echo '<input type="file" id="f-' . $k . '" name="yukle_' . $k . '" accept="application/pdf"><small>PDF, en fazla 15 MB.</small>';
+            if ($x) {
+                echo '<p class="dosya"><a href="../' . e($x) . '" target="_blank" rel="noopener">Yüklü dosyayı aç</a> <label><input type="radio" name="' . $k . '" value="' . e($x) . '" checked> Dursun</label> <label><input type="radio" name="' . $k . '" value=""> Kaldır</label></p>';
+            }
         } else {
-            $tipler = ['tarih' => 'type="date"', 'saat' => 'type="time"', 'sayi' => 'inputmode="decimal"'];
+            $tipler = ['tarih' => 'type="date"', 'saat' => 'type="time"', 'sayi' => 'inputmode="decimal"', 'tam' => 'inputmode="numeric"', 'renk' => 'type="color"', 'youtube' => 'type="url" maxlength="180"', 'derece' => 'type="number" min="-60" max="60"'];
+            $x = $tip === 'renk' && $x === '' ? '#1d4a94' : $x;
             $g = $tip === 'sayi' && is_numeric($x) && !is_string($x) ? rtrim(rtrim(number_format((float) $x, 2, ',', ''), '0'), ',') : $x;
             echo "<input $ozel " . ($tipler[$tip] ?? 'maxlength="180"') . ' value="' . e($g) . '">';
         }
@@ -170,7 +197,10 @@ if ($duzenle !== '') {
         }
         echo '</div>';
     }
-    echo '<label class="onay"><input type="checkbox" name="yayinda" value="1"' . ($yayinda ? ' checked' : '') . '> Sitede yayınla</label>'
+    if ($tur === 'anket' && $kayit) {
+        echo '<p>Şu ana kadar ' . (int) sorgu('SELECT COUNT(*) FROM anket_oy WHERE anket_id=?', [$kayit['id']])->fetchColumn() . ' oy verildi. Sonuçlar, sitede oy verince görünür.</p>';
+    }
+    echo ($sabit ? '' : '<label class="onay"><input type="checkbox" name="yayinda" value="1"' . ($yayinda ? ' checked' : '') . '> Sitede yayınla</label>')
         . (isset($hata['yayinda']) ? '<p class="alan-hata">' . e($hata['yayinda']) . '</p>' : '')
         . '<div class="dugmeler"><button class="ana">Kaydet</button><a class="dugme" href="' . e($liste) . '">Vazgeç</a></div></form>';
     panelAlt();
@@ -188,11 +218,11 @@ if ($ara !== '') {
 }
 $toplam = (int) sorgu("SELECT COUNT(*) FROM icerik WHERE $kosul", $p)->fetchColumn();
 $adet = 25;
-$sirala = $sirali ? 'sira, id' : 'tarih DESC, id DESC';
+$sirala = $sirali ? 'sira, id' : ($sabit ? 'baslik' : 'tarih DESC, id DESC');
 $kayitlar = sorgu("SELECT * FROM icerik WHERE $kosul ORDER BY $sirala LIMIT $adet OFFSET " . ($sayfa - 1) * $adet, $p)->fetchAll();
 
 panelUst($T['ad'], $tur);
-echo '<div class="ust-satir"><h1>' . e($T['ad']) . '</h1><a class="ana dugme" href="' . e($liste) . '&amp;duzenle=yeni">+ ' . e($T['tek']) . ' ekle</a></div>'
+echo '<div class="ust-satir"><h1>' . e($T['ad']) . '</h1>' . ($sabit ? '' : '<a class="ana dugme" href="' . e($liste) . '&amp;duzenle=yeni">+ ' . e($T['tek']) . ' ekle</a>') . '</div>'
     . '<form class="ara"><input type="hidden" name="tur" value="' . e($tur) . '"><input type="search" name="ara" value="' . e($ara) . '" placeholder="Listede ara" aria-label="Listede ara"><button>Ara</button></form>';
 if (!$kayitlar) {
     echo '<p class="kart">' . ($ara !== '' ? 'Aramanıza uyan kayıt yok.' : 'Henüz kayıt yok. Sağ üstteki düğmeyle ekleyin.') . '</p>';
@@ -207,19 +237,12 @@ if (!$kayitlar) {
             . (isset($T['alan']['tarih']) ? '<td>' . e($r['tarih'] ? date('d.m.Y', strtotime($r['tarih'])) : '-') . '</td>' : '')
             . '<td><span class="durum' . ($r['yayinda'] ? ' acik' : '') . '">' . ($r['yayinda'] ? 'Yayında' : 'Gizli') . '</span></td><td class="islem">'
             . '<a class="dugme" href="' . e($liste) . '&amp;duzenle=' . (int) $r['id'] . '">Düzenle</a>'
-            . $form('yayin', $r['yayinda'] ? 'Gizle' : 'Yayınla')
+            . ($sabit ? '' : $form('yayin', $r['yayinda'] ? 'Gizle' : 'Yayınla'))
             . ($sirali && $ara === '' ? $form('yukari', '<span aria-label="Yukarı taşı">↑</span>') . $form('asagi', '<span aria-label="Aşağı taşı">↓</span>') : '')
             . (isset($T['link']) && $r['yayinda'] ? '<a class="dugme" target="_blank" rel="noopener" href="../#/' . e($T['link'] . $r['slug']) . '">Sitede gör</a>' : '')
-            . $form('sil', 'Sil', ' class="sil" data-onay="' . e('“' . $r['baslik'] . '” kalıcı olarak silinsin mi?') . '"') . '</td></tr>';
+            . ($sabit ? '' : $form('sil', 'Sil', ' class="sil" data-onay="' . e('“' . $r['baslik'] . '” kalıcı olarak silinsin mi?') . '"')) . '</td></tr>';
     }
     echo '</tbody></table></div>';
-    $son = (int) ceil($toplam / $adet);
-    if ($son > 1) {
-        echo '<nav class="sayfalar" aria-label="Sayfalar">';
-        for ($i = 1; $i <= $son; $i++) {
-            echo '<a' . ($i === $sayfa ? ' aria-current="page"' : '') . ' href="' . e($liste . '&ara=' . rawurlencode($ara) . '&s=' . $i) . '">' . $i . '</a>';
-        }
-        echo '</nav>';
-    }
+    echo sayfalar($toplam, $adet, $sayfa, $liste . '&ara=' . rawurlencode($ara));
 }
 panelAlt();

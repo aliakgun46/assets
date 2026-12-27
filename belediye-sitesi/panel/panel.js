@@ -12,7 +12,8 @@ dosya?.addEventListener('change', () => {
   if (d.size > 8 * 1024 * 1024) { alert('Fotoğraf en fazla 8 MB olabilir.'); dosya.value = ''; return; }
   goster(URL.createObjectURL(d));
 });
-document.querySelectorAll('.fotolar input').forEach(r => r.addEventListener('change', () => { dosya.value = ''; goster('../' + r.value); }));
+document.querySelectorAll('input[name=img]').forEach(r => r.addEventListener('change', () => { dosya.value = ''; if (r.value) goster('../' + r.value); else on.hidden = true; }));
+document.querySelectorAll('input[type=file][name^=yukle_]').forEach(d => d.addEventListener('change', () => { if (d.files[0]?.size > 15 * 1024 * 1024) { alert('Dosya en fazla 15 MB olabilir.'); d.value = ''; } }));
 
 document.querySelectorAll('form').forEach(f => f.addEventListener('submit', e => {
   if (f.dataset.onay && !confirm(f.dataset.onay)) { e.preventDefault(); return; }
@@ -23,6 +24,7 @@ document.querySelectorAll('form').forEach(f => f.addEventListener('submit', e =>
     g.value = btoa(Array.from(new TextEncoder().encode(t.value), b => String.fromCharCode(b)).join(''));
     f.append(g); t.removeAttribute('name');
   });
+  if ('indir' in f.dataset) return;
   setTimeout(() => f.querySelectorAll('button').forEach(b => { b.disabled = true; }));
 }));
 // Geri tuşuyla dönülünce form yeniden kullanılabilsin

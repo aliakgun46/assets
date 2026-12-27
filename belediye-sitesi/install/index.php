@@ -2,6 +2,7 @@
 declare(strict_types=1);
 require __DIR__ . '/../inc/fonksiyonlar.php';
 require __DIR__ . '/../inc/turler.php';
+require __DIR__ . '/../inc/guncelleme.php';
 
 header("Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'");
 header('X-Content-Type-Options: nosniff');
@@ -28,7 +29,8 @@ $gerekler = [
 ];
 $uygun = !in_array(false, $gerekler, true);
 
-$v = ['host' => 'localhost', 'db' => '', 'dbk' => '', 'ad' => 'Harputova', 'kadi' => '', 'ornek' => '1'];
+$v = ['host' => 'localhost', 'db' => '', 'dbk' => '', 'ad' => 'Harputova', 'kadi' => '', 'eposta' => '', 'ornek' => '1',
+    'url' => (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https' ? 'https' : 'http') . '://' . ($_SERVER['HTTP_HOST'] ?? '') . rtrim(dirname(dirname($_SERVER['SCRIPT_NAME'])), '/')];
 $hata = '';
 
 if (!$bitti && $uygun && $_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -49,6 +51,12 @@ if (!$bitti && $uygun && $_SERVER['REQUEST_METHOD'] === 'POST') {
         if (!preg_match('/^[A-Za-z0-9._-]{3,60}$/D', $v['kadi'])) {
             throw new RuntimeException('Yönetici adı en az 3 karakter olmalı; harf, rakam, nokta ve tire kullanılabilir (Türkçe harf olmadan).');
         }
+        if ($v['eposta'] !== '' && !filter_var($v['eposta'], FILTER_VALIDATE_EMAIL)) {
+            throw new RuntimeException('Geçerli bir e-posta adresi yazın ya da boş bırakın.');
+        }
+        if (!preg_match('~^https?://~i', $v['url']) || !filter_var($v['url'], FILTER_VALIDATE_URL)) {
+            throw new RuntimeException('Site adresi https:// ile başlamalı.');
+        }
         if ($h = sifreHatasi($al('sifre'))) {
             throw new RuntimeException($h);
         }
@@ -64,14 +72,11 @@ if (!$bitti && $uygun && $_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         db($pdo);
 
-        foreach (preg_split('/;\s*(\n|$)/', (string) file_get_contents(KOK . '/sql/kurulum.sql')) ?: [] as $s) {
-            if (trim($s) !== '') {
-                try {
-                    $pdo->exec($s);
-                } catch (PDOException $h) {
-                    throw new RuntimeException('Tablo oluşturulamadı: ' . $h->getMessage());
-                }
-            }
+        try {
+            sqlCalistir(KOK . '/sql/kurulum.sql');
+            sqlCalistir(KOK . '/sql/kurulum-3.sql');
+        } catch (PDOException $h) {
+            throw new RuntimeException('Tablo oluşturulamadı: ' . $h->getMessage());
         }
         if (sorgu('SELECT COUNT(*) FROM kullanici')->fetchColumn()) {
             throw new RuntimeException('Bu veritabanında zaten bir kurulum var. Boş bir veritabanı kullanın.');
@@ -79,34 +84,9 @@ if (!$bitti && $uygun && $_SERVER['REQUEST_METHOD'] === 'POST') {
 
         $pdo->beginTransaction();
         try {
-            sorgu('INSERT INTO kullanici (kadi, sifre) VALUES (?,?)', [$v['kadi'], password_hash($al('sifre'), PASSWORD_DEFAULT)]);
-            ayarYaz([
-                'ad' => $v['ad'], 'tel' => '0000 000 00 00', 'whatsapp' => '0000 000 00 01', 'masa' => '153',
-                'eposta' => 'bilgi@belediye.example', 'kep' => 'belediye@kep.example',
-                'adres' => 'Merkez Mah. Çınar Caddesi No: 1, ' . $v['ad'], 'baskan' => 'Deniz ÖRNEKOĞLU',
-                'baskanSozu' => 'Bu şehrin her sokağında emeğimiz, her çocuğunun gülüşünde sorumluluğumuz var.',
-            ]);
-            $ornek = json_decode((string) file_get_contents(KOK . '/sql/ornek-icerik.json'), true, 16, JSON_THROW_ON_ERROR);
-            array_walk_recursive($ornek, function (&$x) use ($v): void {
-                $x = is_string($x) ? str_replace('Harputova', $v['ad'], $x) : $x;
-            });
-            foreach ($ornek as $tur => $liste) {
-                if ($v['ornek'] !== '1' && $tur !== 'slider') {
-                    continue; // slaytlar her durumda gelir, ana sayfa boş açılmasın
-                }
-                $n = count($liste);
-                foreach ($liste as $i => $x) {
-                    $slug = $x['slug'] ?? null;
-                    unset($x['slug']);
-                    // Tarihi aynı olanlar listedeki sırayla görünsün diye sondan başa eklenir
-                    if (empty(TURLER[$tur]['sirali'])) {
-                        $x = $liste[$n - 1 - $i];
-                        $slug = $x['slug'] ?? null;
-                        unset($x['slug']);
-                    }
-                    icerikEkle($tur, $x, 1, empty(TURLER[$tur]['sirali']) ? 0 : $i, $slug);
-                }
-            }
+            sorgu('INSERT INTO kullanici (kadi, sifre, eposta) VALUES (?,?,?)', [$v['kadi'], password_hash($al('sifre'), PASSWORD_DEFAULT), $v['eposta']]);
+            ayarYaz(['ad' => $v['ad'], 'adres' => 'Merkez Mah. Çınar Caddesi No: 1, ' . $v['ad'], 'url' => rtrim($v['url'], '/')]);
+            ornekYukle($v['ad'], [], $v['ornek'] === '1');
             $pdo->commit();
         } catch (Throwable $h) {
             $pdo->rollBack();
@@ -166,6 +146,10 @@ if (!$bitti && $uygun && $_SERVER['REQUEST_METHOD'] === 'POST') {
       <div><label for="kadi">Yönetici adı</label><input id="kadi" name="kadi" value="<?= e($v['kadi']) ?>" required autocomplete="username"></div>
       <div><label for="sifre">Yönetici şifresi (en az 10 karakter)</label><input id="sifre" name="sifre" type="password" required autocomplete="new-password"></div>
       <div><label for="sifre2">Şifre (tekrar)</label><input id="sifre2" name="sifre2" type="password" required autocomplete="new-password"></div>
+    </div>
+    <div class="iki">
+      <div><label for="url">Site adresi</label><input id="url" name="url" type="url" value="<?= e($v['url']) ?>" required></div>
+      <div><label for="eposta">E-postanız (şifre sıfırlama için)</label><input id="eposta" name="eposta" type="email" maxlength="100" value="<?= e($v['eposta']) ?>"></div>
     </div>
     <label class="onay"><input type="checkbox" name="ornek" value="1"<?= $v['ornek'] === '1' ? ' checked' : '' ?>> Örnek haber, duyuru ve projeleri yükle</label>
     <p class="dugmeler"><button class="ana">Kur</button></p>

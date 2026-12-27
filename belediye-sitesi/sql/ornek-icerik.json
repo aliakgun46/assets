@@ -612,5 +612,1149 @@
    "bilgi": "Dişi, 1 yaş",
    "img": "img/kedi-5.jpg"
   }
- ]
+ ],
+ "galeri": [
+  {
+   "b": "Kış Manzaraları",
+   "yer": "foto",
+   "img": "img/kayak-3.jpg"
+  },
+  {
+   "b": "Parklarımız",
+   "yer": "foto",
+   "img": "img/park-1.jpg"
+  },
+  {
+   "b": "Kapalı Çarşı",
+   "yer": "foto",
+   "img": "img/carsi-1.jpg"
+  },
+  {
+   "b": "Bahar Çiçekleri",
+   "yer": "foto",
+   "img": "img/cicek-2.jpg"
+  },
+  {
+   "b": "Göl Kıyısı",
+   "yer": "foto",
+   "img": "img/gol-2.jpg"
+  },
+  {
+   "b": "Gece Işıkları",
+   "yer": "foto",
+   "img": "img/gece-1.jpg"
+  },
+  {
+   "b": "Kış Sporları",
+   "yer": "foto",
+   "img": "img/kayak-1.jpg"
+  },
+  {
+   "b": "Lale Zamanı",
+   "yer": "foto",
+   "img": "img/cicek-1.jpg"
+  },
+  {
+   "b": "Park açılışı",
+   "yer": "baskan",
+   "img": "img/cocuk-1.jpg"
+  },
+  {
+   "b": "Kültür merkezi",
+   "yer": "baskan",
+   "img": "img/bina-3.jpg"
+  },
+  {
+   "b": "Şantiye ziyareti",
+   "yer": "baskan",
+   "img": "img/santiye-1.jpg"
+  },
+  {
+   "b": "Kütüphane ziyareti",
+   "yer": "baskan",
+   "img": "img/sinif-1.jpg"
+  },
+  {
+   "b": "Yeni otobüsler",
+   "yer": "baskan",
+   "img": "img/otobus-1.jpg"
+  },
+  {
+   "b": "Çarşı buluşması",
+   "yer": "baskan",
+   "img": "img/carsi-1.jpg"
+  }
+ ],
+ "video": [
+  {
+   "b": "Şehrimizden Kareler",
+   "img": "img/sehir-2.jpg",
+   "youtube": ""
+  },
+  {
+   "b": "Yeni Otobüsler Yola Çıktı",
+   "img": "img/otobus-1.jpg",
+   "youtube": ""
+  },
+  {
+   "b": "Güneş Santrali Tanıtımı",
+   "img": "img/gunes-1.jpg",
+   "youtube": ""
+  },
+  {
+   "b": "Halk Müziği Gecesi",
+   "img": "img/sahne-2.jpg",
+   "youtube": ""
+  }
+ ],
+ "kamera": [
+  {
+   "b": "Yukarı Kale Seyir Kamerası",
+   "img": "img/kale-2.jpg",
+   "youtube": ""
+  },
+  {
+   "b": "Meydan Kamerası",
+   "img": "img/gece-1.jpg",
+   "youtube": ""
+  },
+  {
+   "b": "Göl Sahili Kamerası",
+   "img": "img/gol-1.jpg",
+   "youtube": ""
+  },
+  {
+   "b": "Kar Tepesi Kamerası",
+   "img": "img/kayak-1.jpg",
+   "youtube": ""
+  }
+ ],
+ "kisi": [
+  {
+   "b": "Lale DEMOĞLU",
+   "grup": "yardimci",
+   "gorev": "Başkan Yardımcısı",
+   "img": ""
+  },
+  {
+   "b": "Tuna ÖRNEKSOY",
+   "grup": "yardimci",
+   "gorev": "Başkan Yardımcısı",
+   "img": ""
+  },
+  {
+   "b": "Elif NUMUNE",
+   "grup": "yardimci",
+   "gorev": "Başkan Yardımcısı",
+   "img": ""
+  },
+  {
+   "b": "Doruk TASLAKOĞLU",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Lale TEMSİLCİ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Tuna ÖRNEKER",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Elif MİSALCİ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Mert ÖRNEKTAŞ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Umut DENEMECİ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Ferit KURMACA",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Nihan DEMOĞLU",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Yasemin ÖRNEKSOY",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Gizem NUMUNE",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Onur KURGUSOY",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Aylin SANALOĞLU",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Hakan KURGUÇ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Pelin TASLAKOĞLU",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Barış TEMSİLCİ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Irmak ÖRNEKER",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Rıza MİSALCİ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Ceren ÖRNEKTAŞ",
+   "grup": "meclis",
+   "gorev": "Meclis Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Doruk TASLAKOĞLU",
+   "grup": "encumen",
+   "gorev": "Encümen Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Lale TEMSİLCİ",
+   "grup": "encumen",
+   "gorev": "Encümen Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Tuna ÖRNEKER",
+   "grup": "encumen",
+   "gorev": "Encümen Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Elif MİSALCİ",
+   "grup": "encumen",
+   "gorev": "Encümen Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Mert ÖRNEKTAŞ",
+   "grup": "encumen",
+   "gorev": "Encümen Üyesi",
+   "img": ""
+  },
+  {
+   "b": "Doruk ÖRNEKER",
+   "grup": "eski",
+   "gorev": "2014 - 2024",
+   "img": ""
+  },
+  {
+   "b": "Lale MİSALCİ",
+   "grup": "eski",
+   "gorev": "2004 - 2014",
+   "img": ""
+  },
+  {
+   "b": "Tuna ÖRNEKTAŞ",
+   "grup": "eski",
+   "gorev": "1994 - 2004",
+   "img": ""
+  },
+  {
+   "b": "Elif DENEMECİ",
+   "grup": "eski",
+   "gorev": "1984 - 1994",
+   "img": ""
+  },
+  {
+   "b": "Mert KURMACA",
+   "grup": "eski",
+   "gorev": "1973 - 1984",
+   "img": ""
+  }
+ ],
+ "komisyon": [
+  {
+   "b": "Plan ve Bütçe Komisyonu",
+   "m": "Doruk TASLAKOĞLU (Başkan)\nLale TEMSİLCİ\nTuna ÖRNEKER\nElif MİSALCİ\nMert ÖRNEKTAŞ"
+  },
+  {
+   "b": "İmar Komisyonu",
+   "m": "Umut DENEMECİ (Başkan)\nFerit KURMACA\nNihan DEMOĞLU\nYasemin ÖRNEKSOY\nGizem NUMUNE"
+  },
+  {
+   "b": "Çevre ve Sağlık Komisyonu",
+   "m": "Onur KURGUSOY (Başkan)\nAylin SANALOĞLU\nHakan KURGUÇ\nPelin TASLAKOĞLU\nBarış TEMSİLCİ"
+  },
+  {
+   "b": "Eğitim, Kültür, Gençlik ve Spor Komisyonu",
+   "m": "Irmak ÖRNEKER (Başkan)\nRıza MİSALCİ\nCeren ÖRNEKTAŞ\nDoruk TASLAKOĞLU\nLale TEMSİLCİ"
+  },
+  {
+   "b": "Ulaşım Komisyonu",
+   "m": "Tuna ÖRNEKER (Başkan)\nElif MİSALCİ\nMert ÖRNEKTAŞ\nUmut DENEMECİ\nFerit KURMACA"
+  },
+  {
+   "b": "Engelliler Komisyonu",
+   "m": "Nihan DEMOĞLU (Başkan)\nYasemin ÖRNEKSOY\nGizem NUMUNE\nOnur KURGUSOY\nAylin SANALOĞLU"
+  }
+ ],
+ "mudurluk": [
+  {
+   "b": "Basın Yayın ve Halkla İlişkiler Müdürlüğü",
+   "bagli": "1",
+   "mudur": "Lale SANALOĞLU",
+   "dahili": "100",
+   "eposta": "birim1@harputova.example",
+   "m": "Basın Yayın ve Halkla İlişkiler Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Afet İşleri ve Risk Yönetimi Müdürlüğü",
+   "bagli": "1",
+   "mudur": "Tuna KURGUÇ",
+   "dahili": "101",
+   "eposta": "birim2@harputova.example",
+   "m": "Afet İşleri ve Risk Yönetimi Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Kültür Sanat ve Sosyal İşler Müdürlüğü",
+   "bagli": "1",
+   "mudur": "Elif TASLAKOĞLU",
+   "dahili": "102",
+   "eposta": "birim3@harputova.example",
+   "m": "Kültür Sanat ve Sosyal İşler Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Kütüphane Müdürlüğü",
+   "bagli": "1",
+   "mudur": "Mert TEMSİLCİ",
+   "dahili": "103",
+   "eposta": "birim4@harputova.example",
+   "m": "Kütüphane Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Gençlik ve Spor Müdürlüğü",
+   "bagli": "1",
+   "mudur": "Umut ÖRNEKER",
+   "dahili": "104",
+   "eposta": "birim5@harputova.example",
+   "m": "Gençlik ve Spor Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "İklim Değişikliği ve Sıfır Atık Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Ferit MİSALCİ",
+   "dahili": "105",
+   "eposta": "birim6@harputova.example",
+   "m": "İklim Değişikliği ve Sıfır Atık Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Etüd Proje Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Nihan ÖRNEKTAŞ",
+   "dahili": "106",
+   "eposta": "birim7@harputova.example",
+   "m": "Etüd Proje Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Kentsel Dönüşüm Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Yasemin DENEMECİ",
+   "dahili": "107",
+   "eposta": "birim8@harputova.example",
+   "m": "Kentsel Dönüşüm Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Fen İşleri Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Gizem KURMACA",
+   "dahili": "108",
+   "eposta": "birim9@harputova.example",
+   "m": "Fen İşleri Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "İmar ve Şehircilik Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Onur DEMOĞLU",
+   "dahili": "109",
+   "eposta": "birim10@harputova.example",
+   "m": "İmar ve Şehircilik Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "İtfaiye Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Aylin ÖRNEKSOY",
+   "dahili": "110",
+   "eposta": "birim11@harputova.example",
+   "m": "İtfaiye Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Su ve Kanalizasyon Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Hakan NUMUNE",
+   "dahili": "111",
+   "eposta": "birim12@harputova.example",
+   "m": "Su ve Kanalizasyon Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Yapı Kontrol Müdürlüğü",
+   "bagli": "2",
+   "mudur": "Pelin KURGUSOY",
+   "dahili": "112",
+   "eposta": "birim13@harputova.example",
+   "m": "Yapı Kontrol Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Mali Hizmetler Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Barış SANALOĞLU",
+   "dahili": "113",
+   "eposta": "birim14@harputova.example",
+   "m": "Mali Hizmetler Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Emlak ve İstimlak Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Irmak KURGUÇ",
+   "dahili": "114",
+   "eposta": "birim15@harputova.example",
+   "m": "Emlak ve İstimlak Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Bilgi İşlem Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Rıza TASLAKOĞLU",
+   "dahili": "115",
+   "eposta": "birim16@harputova.example",
+   "m": "Bilgi İşlem Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Ruhsat ve Denetim Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Ceren TEMSİLCİ",
+   "dahili": "116",
+   "eposta": "birim17@harputova.example",
+   "m": "Ruhsat ve Denetim Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Ulaşım Hizmetleri Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Kaan ÖRNEKER",
+   "dahili": "117",
+   "eposta": "birim18@harputova.example",
+   "m": "Ulaşım Hizmetleri Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Park ve Bahçeler Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Selin MİSALCİ",
+   "dahili": "118",
+   "eposta": "birim19@harputova.example",
+   "m": "Park ve Bahçeler Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Veteriner İşleri Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Doruk ÖRNEKTAŞ",
+   "dahili": "119",
+   "eposta": "birim20@harputova.example",
+   "m": "Veteriner İşleri Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Mezarlıklar Müdürlüğü",
+   "bagli": "3",
+   "mudur": "Lale DENEMECİ",
+   "dahili": "120",
+   "eposta": "birim21@harputova.example",
+   "m": "Mezarlıklar Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Özel Kalem Müdürlüğü",
+   "bagli": "0",
+   "mudur": "Tuna KURMACA",
+   "dahili": "121",
+   "eposta": "birim22@harputova.example",
+   "m": "Özel Kalem Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Hukuk İşleri Müdürlüğü",
+   "bagli": "0",
+   "mudur": "Elif DEMOĞLU",
+   "dahili": "122",
+   "eposta": "birim23@harputova.example",
+   "m": "Hukuk İşleri Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Rehberlik ve Teftiş Kurulu Müdürlüğü",
+   "bagli": "0",
+   "mudur": "Mert ÖRNEKSOY",
+   "dahili": "123",
+   "eposta": "birim24@harputova.example",
+   "m": "Rehberlik ve Teftiş Kurulu Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "İnsan Kaynakları ve Eğitim Müdürlüğü",
+   "bagli": "0",
+   "mudur": "Umut NUMUNE",
+   "dahili": "124",
+   "eposta": "birim25@harputova.example",
+   "m": "İnsan Kaynakları ve Eğitim Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  },
+  {
+   "b": "Zabıta Müdürlüğü",
+   "bagli": "0",
+   "mudur": "Ferit KURGUSOY",
+   "dahili": "125",
+   "eposta": "birim26@harputova.example",
+   "m": "Zabıta Müdürlüğü, ilgili mevzuat ve stratejik plan doğrultusunda kendi görev alanındaki hizmetleri planlar, yürütür ve denetler. Vatandaş başvurularını Beyaz Masa üzerinden takip eder."
+  }
+ ],
+ "mahalle": [
+  {
+   "b": "Merkez",
+   "muhtar": "Doruk TEMSİLCİ",
+   "tel": "0000 000 01 10",
+   "toplanma": "Merkez Parkı"
+  },
+  {
+   "b": "Çınar",
+   "muhtar": "Lale ÖRNEKER",
+   "tel": "0000 000 01 11",
+   "toplanma": "Çınar İlkokulu Bahçesi"
+  },
+  {
+   "b": "Bahçelievler",
+   "muhtar": "Tuna MİSALCİ",
+   "tel": "0000 000 01 12",
+   "toplanma": "Bahçelievler Spor Sahası"
+  },
+  {
+   "b": "Göl",
+   "muhtar": "Elif ÖRNEKTAŞ",
+   "tel": "0000 000 01 13",
+   "toplanma": "Göl Parkı"
+  },
+  {
+   "b": "İstasyon",
+   "muhtar": "Mert DENEMECİ",
+   "tel": "0000 000 01 14",
+   "toplanma": "İstasyon İlkokulu Bahçesi"
+  },
+  {
+   "b": "Yukarı Kale",
+   "muhtar": "Umut KURMACA",
+   "tel": "0000 000 01 15",
+   "toplanma": "Yukarı Kale Spor Sahası"
+  },
+  {
+   "b": "Çarşı",
+   "muhtar": "Ferit DEMOĞLU",
+   "tel": "0000 000 01 16",
+   "toplanma": "Çarşı Parkı"
+  },
+  {
+   "b": "Üniversite",
+   "muhtar": "Nihan ÖRNEKSOY",
+   "tel": "0000 000 01 17",
+   "toplanma": "Üniversite İlkokulu Bahçesi"
+  },
+  {
+   "b": "Kaplıca",
+   "muhtar": "Yasemin NUMUNE",
+   "tel": "0000 000 01 18",
+   "toplanma": ""
+  },
+  {
+   "b": "Yeni Mahalle",
+   "muhtar": "Gizem KURGUSOY",
+   "tel": "0000 000 01 19",
+   "toplanma": ""
+  },
+  {
+   "b": "Sanayi",
+   "muhtar": "Onur SANALOĞLU",
+   "tel": "0000 000 01 20",
+   "toplanma": ""
+  },
+  {
+   "b": "Tepebaşı",
+   "muhtar": "Aylin KURGUÇ",
+   "tel": "0000 000 01 21",
+   "toplanma": ""
+  }
+ ],
+ "meclis": [
+  {
+   "b": "Aralık 2026 Meclis Toplantısı",
+   "tarih": "2026-12-01",
+   "gundem": "",
+   "karar": ""
+  },
+  {
+   "b": "Kasım 2026 Meclis Toplantısı",
+   "tarih": "2026-11-01",
+   "gundem": "",
+   "karar": ""
+  },
+  {
+   "b": "Ekim 2026 Meclis Toplantısı",
+   "tarih": "2026-10-01",
+   "gundem": "",
+   "karar": ""
+  },
+  {
+   "b": "Eylül 2026 Meclis Toplantısı",
+   "tarih": "2026-09-01",
+   "gundem": "",
+   "karar": ""
+  },
+  {
+   "b": "Ağustos 2026 Meclis Toplantısı",
+   "tarih": "2026-08-01",
+   "gundem": "",
+   "karar": ""
+  },
+  {
+   "b": "Temmuz 2026 Meclis Toplantısı",
+   "tarih": "2026-07-01",
+   "gundem": "",
+   "karar": ""
+  },
+  {
+   "b": "Haziran 2026 Meclis Toplantısı",
+   "tarih": "2026-06-01",
+   "gundem": "",
+   "karar": ""
+  },
+  {
+   "b": "Mayıs 2026 Meclis Toplantısı",
+   "tarih": "2026-05-01",
+   "gundem": "",
+   "karar": ""
+  }
+ ],
+ "yayin": [
+  {
+   "b": "2025 Yılı Faaliyet Raporu",
+   "kat": "faaliyet",
+   "renk": "#0f766e",
+   "img": "",
+   "dosya": ""
+  },
+  {
+   "b": "2024 Yılı Faaliyet Raporu",
+   "kat": "faaliyet",
+   "renk": "#8a1538",
+   "img": "",
+   "dosya": ""
+  },
+  {
+   "b": "2025-2029 Stratejik Planı",
+   "kat": "plan",
+   "renk": "#1d3f78",
+   "img": "",
+   "dosya": ""
+  },
+  {
+   "b": "Ücret Tarifesi Yönetmeliği",
+   "kat": "yonetmelik",
+   "renk": "#64748b",
+   "img": "",
+   "dosya": ""
+  },
+  {
+   "b": "Yenilenebilir Enerji Kitapçığı",
+   "kat": "dergi",
+   "renk": "#c2761b",
+   "img": "",
+   "dosya": ""
+  },
+  {
+   "b": "İç Kontrol Değerlendirme Raporu",
+   "kat": "faaliyet",
+   "renk": "#16243f",
+   "img": "",
+   "dosya": ""
+  },
+  {
+   "b": "Zabıta Yönetmeliği",
+   "kat": "yonetmelik",
+   "renk": "#475569",
+   "img": "",
+   "dosya": ""
+  },
+  {
+   "b": "Ova Dergisi, Kış Sayısı",
+   "kat": "dergi",
+   "renk": "#6b3fa0",
+   "img": "",
+   "dosya": ""
+  }
+ ],
+ "belge": [
+  {
+   "b": "Zabıta Müdürlüğü Yönetmeliği",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Tahsilat Yönetmeliği",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Kurum Arşiv Yönetmeliği",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Otopark Yönetmeliği",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Mezarlıklar Hizmet Yönetmeliği",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Kent Konseyi Çalışma Yönergesi",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Pazar Yerleri Yönetmeliği",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Reklam ve Tabela Yönetmeliği",
+   "yer": "yonetmelik",
+   "dosya": ""
+  },
+  {
+   "b": "Emlak Vergisi Bildirimi (Bina)",
+   "yer": "form",
+   "dosya": ""
+  },
+  {
+   "b": "Emlak Vergisi Bildirimi (Arsa)",
+   "yer": "form",
+   "dosya": ""
+  },
+  {
+   "b": "Çevre Temizlik Vergisi Bildirimi",
+   "yer": "form",
+   "dosya": ""
+  },
+  {
+   "b": "İlan ve Reklam Vergisi Beyannamesi",
+   "yer": "form",
+   "dosya": ""
+  },
+  {
+   "b": "Su Aboneliği Başvuru Formu",
+   "yer": "form",
+   "dosya": ""
+  },
+  {
+   "b": "İstasyon Mahallesi 1/1000 Uygulama Planı",
+   "yer": "plan",
+   "dosya": ""
+  },
+  {
+   "b": "Göl Bulvarı Revizyon Planı",
+   "yer": "plan",
+   "dosya": ""
+  },
+  {
+   "b": "Kaplıca Turizm Alanı Planı",
+   "yer": "plan",
+   "dosya": ""
+  }
+ ],
+ "sayfa": [
+  {
+   "slug": "tarih",
+   "b": "Tarih",
+   "img": "img/sehir-2.jpg",
+   "m": "Harputova, dağ geçitleri ile ovanın buluştuğu noktada kurulmuş kurgusal bir şehirdir. İlk yerleşimin Yukarı Kale çevresinde başladığı anlatılır.\n\nTicaret yolları geliştikçe şehir ovaya doğru büyümüş, bugünkü meydan ve çarşı bu dönemde şekillenmiştir. İstasyonun açılmasıyla birlikte yeni mahalleler kurulmuştur.",
+   "l": ""
+  },
+  {
+   "slug": "kultur",
+   "b": "Kültür",
+   "img": "img/muze-4.jpg",
+   "m": "Şehrin kültür hayatı kış aylarında halk müziği geceleri, yaz aylarında göl kıyısı konserleriyle sürer.\n\nBakır işçiliği, dokuma ve ahşap oymacılığı Kapalı Çarşı’daki atölyelerde yaşatılır.",
+   "l": ""
+  },
+  {
+   "slug": "turizm",
+   "b": "Turizm",
+   "img": "img/kaplica-2.jpg",
+   "m": "Göl, kale, kayak merkezi ve kaplıcalar aynı gün içinde gezilebilecek mesafededir.\n\nZiyaretçiler meydandaki danışma noktasından ücretsiz harita alabilir.",
+   "l": ""
+  },
+  {
+   "slug": "cografi-yapi",
+   "b": "Coğrafi Yapı",
+   "img": "img/gol-4.jpg",
+   "m": "Şehir merkezi 1.050 metre yükseklikte geniş bir ovada yer alır. Kuzeyinde Kar Tepesi, güneyinde Gümüş Gölü bulunur.\n\nYazlar sıcak ve kuru, kışlar soğuk ve kar yağışlıdır.",
+   "l": ""
+  },
+  {
+   "slug": "ekonomi",
+   "b": "Ekonomi",
+   "img": "img/carsi-4.jpg",
+   "m": "Ekonomi tarım, gıda işleme, enerji ve turizme dayanır.\n\nOrganize sanayi bölgesinde 180 işletme faaliyet göstermektedir.",
+   "l": ""
+  },
+  {
+   "slug": "su-kanalizasyon",
+   "b": "Su ve Kanalizasyon",
+   "img": "",
+   "m": "Yeni abonelik, abone devri ve arıza bildirimi işlemleri Su ve Kanalizasyon Müdürlüğü tarafından yürütülür.",
+   "l": "Kimlik belgesi\nTapu veya kira sözleşmesi\nDASK poliçesi\nSon sayaç endeksi"
+  },
+  {
+   "slug": "emlak-islemleri",
+   "b": "Emlak İşlemleri",
+   "img": "",
+   "m": "Emlak ve çevre temizlik vergisi bildirimleri mülkün edinildiği yılın sonuna kadar yapılmalıdır.",
+   "l": "Emlak vergisi bildirimi\nTapu fotokopisi\nKimlik belgesi\nVekâleten başvurularda vekâletname"
+  },
+  {
+   "slug": "cenaze-islemleri",
+   "b": "Cenaze İşlemleri",
+   "img": "",
+   "m": "Defin işlemleri 7 gün 24 saat ücretsizdir. 153 hattını aramanız yeterlidir; araç, defin yeri ve taziye çadırı ekiplerimizce sağlanır.",
+   "l": "Ölüm belgesi\nYakının kimlik belgesi\nDefin yeri tercihi"
+  },
+  {
+   "slug": "evlendirme-islemleri",
+   "b": "Evlendirme İşlemleri",
+   "img": "",
+   "m": "Nikâh başvurusu çiftin birlikte gelmesiyle yapılır. Salon tarihleri iki ay öncesinden ayrılabilir.",
+   "l": "Kimlik belgeleri\nEvlenme ehliyet belgesi\nSağlık raporu\nDörder adet vesikalık fotoğraf"
+  },
+  {
+   "slug": "imar-ruhsat",
+   "b": "İmar-Ruhsat İşlemleri",
+   "img": "",
+   "m": "İmar durumu, yapı ruhsatı ve yapı kullanma izin belgesi başvuruları randevuyla alınır.",
+   "l": "Başvuru dilekçesi\nTapu senedi\nAplikasyon krokisi\nMimari ve statik projeler"
+  },
+  {
+   "slug": "isyeri-ruhsati",
+   "b": "İşyeri Açma-Çalışma Ruhsatı",
+   "img": "",
+   "m": "İşyeri açma ve çalışma ruhsatı, evrakların tamamlanmasından sonra ortalama beş iş günü içinde verilir.",
+   "l": "Başvuru formu\nVergi levhası\nKira sözleşmesi veya tapu\nYangın yeterlilik raporu\nUstalık belgesi (gerekiyorsa)"
+  },
+  {
+   "slug": "altyapi-koordinasyon",
+   "b": "Altyapı Koordinasyon Merkezi",
+   "img": "",
+   "m": "Kazı izinleri ve kurumlar arası altyapı programı bu merkezden yönetilir.",
+   "l": "Kazı izin dilekçesi\nGüzergâh krokisi\nTrafik düzeni planı\nTeminat dekontu"
+  },
+  {
+   "slug": "kalite",
+   "b": "Kalite",
+   "img": "",
+   "m": "Hizmet kalitesini ölçmek ve sürekli iyileştirmek için vatandaş memnuniyeti, işlem süresi ve şikâyet çözüm oranı düzenli olarak izlenir.",
+   "l": "Açık, anlaşılır ve erişilebilir hizmet\nBaşvurulara en geç 15 gün içinde yanıt\nÇevreye duyarlı çalışma\nSürekli eğitim ve gelişim"
+  },
+  {
+   "slug": "kvkk",
+   "b": "KVKK Aydınlatma Metni",
+   "img": "",
+   "m": "Bu sayfa örnek bir aydınlatma metnidir.\n\nSiteyi gerçek bir kurum için kullanacaksanız bu metnin bir hukukçu tarafından hazırlanması gerekir.",
+   "l": ""
+  },
+  {
+   "slug": "ozgecmis",
+   "b": "Başkanın Özgeçmişi",
+   "img": "",
+   "m": "Kurgusal bir karakterdir. Bu şehirde doğdu, ilk ve orta öğrenimini burada tamamladı. Şehir planlama eğitimi aldı.\n\nUzun yıllar yerel yönetimlerde proje yöneticisi olarak çalıştı. 2024 yılında belediye başkanlığına seçildi.\n\nEvli ve iki çocuk sahibidir.",
+   "l": ""
+  },
+  {
+   "slug": "mesaj",
+   "b": "Başkanın Mesajı",
+   "img": "",
+   "m": "Değerli hemşehrilerim,\n\nGöreve geldiğimiz ilk günden bu yana tek bir ölçümüz var: Yaptığımız iş günlük hayatınızı kolaylaştırıyor mu? Yolları, parkları, kütüphaneleri ve dijital hizmetleri bu soruyla planlıyoruz.\n\nÖneri ve eleştirileriniz bize yol gösteriyor. Beyaz Masa’dan ve bu siteden bize her zaman ulaşabilirsiniz.\n\nSevgi ve saygılarımla,",
+   "l": ""
+  },
+  {
+   "slug": "e-devlet",
+   "b": "e-Devlet Hizmetleri",
+   "img": "",
+   "m": "Kurumsal entegrasyon tamamlandığında aşağıdaki hizmetler e-Devlet Kapısı üzerinden sunulabilir.",
+   "l": "Arsa rayiç değeri sorgulama\nSicil bilgileri sorgulama\nTahakkuk ve tahsilat bilgileri\nBeyan bilgileri\nİmar durumu başvurusu"
+  },
+  {
+   "slug": "afet-yonetimi",
+   "b": "Afet Yönetimi",
+   "img": "",
+   "m": "Acil durumda 112 Acil Çağrı Merkezi’ni arayın. Afet çantanızda bulunması gerekenler:",
+   "l": "Kişi başı günlük 4 litre su\nDayanıklı yiyecek\nİlk yardım malzemesi ve düzenli ilaçlar\nEl feneri, pilli radyo ve yedek pil\nÖnemli evrakların kopyası\nDüdük, battaniye ve yedek kıyafet"
+  },
+  {
+   "slug": "dijital-kutuphane",
+   "b": "Dijital Kütüphane",
+   "img": "img/sinif-2.jpg",
+   "m": "Şehir Kütüphanesi’nde 85 bin basılı, 12 bin dijital eser bulunur. Üyelik ücretsizdir.",
+   "l": ""
+  }
+ ],
+ "kesfet": [
+  {
+   "slug": "sanal-tur",
+   "b": "Sanal 360 Tur",
+   "slogan": "Kısa bir şehir turuna çıkmak ister misiniz?",
+   "img": "img/sehir-1.jpg",
+   "m": "Şehrin meydanlarını ve seyir noktalarını bulunduğunuz yerden gezin."
+  },
+  {
+   "slug": "yukari-kale",
+   "b": "Yukarı Kale",
+   "slogan": "Taşlara kazınmış bir şehir hikâyesi",
+   "img": "img/kale-2.jpg",
+   "m": "Kayalık tepenin üzerindeki kale, şehrin ilk yerleşim noktası kabul edilir. Surların üzerinden ovanın tamamı görülür; gün batımı için en sevilen yerdir."
+  },
+  {
+   "slug": "gumus-golu",
+   "b": "Gümüş Gölü",
+   "slogan": "Dağların arasında saklı mavi",
+   "img": "img/gol-1.jpg",
+   "m": "Berrak suyu ve uzun kumsalıyla yaz aylarının gözdesi. Yelken, kano ve kıyı yürüyüşleri için hazır parkurlar bulunur."
+  },
+  {
+   "slug": "ata-baraji",
+   "b": "Ata Barajı",
+   "slogan": "Bölgenin enerji kaynağı",
+   "img": "img/baraj-1.jpg",
+   "m": "Dar bir vadiye kurulan baraj, seyir terasından izlenebilen dolusavaklarıyla ünlüdür."
+  },
+  {
+   "slug": "mesire-yerleri",
+   "b": "Mesire Yerleri",
+   "slogan": "Yeşiliyle nefes aldıran duraklar",
+   "img": "img/park-2.jpg",
+   "m": "Şehir içinde ve çevresinde on iki mesire alanı var. Hepsinde piknik masası, çeşme ve oyun alanı bulunur."
+  },
+  {
+   "slug": "kar-tepesi",
+   "b": "Kayak Merkezi",
+   "slogan": "Göl manzarasına karşı kar keyfi",
+   "img": "img/kayak-1.jpg",
+   "m": "Kar Tepesi, aralık ortasından mart sonuna kadar altı pistiyle hizmet verir. Şehir merkezinden servis kalkar."
+  },
+  {
+   "slug": "saglik-turizmi",
+   "b": "Sağlık Turizmi",
+   "slogan": "Şifalı sular, doğal kaplıcalar",
+   "img": "img/kaplica-1.jpg",
+   "m": "Vadideki doğal kaynaklar yıl boyunca 38-42 derece sıcaklıktadır."
+  },
+  {
+   "slug": "alisveris",
+   "b": "Alışveriş",
+   "slogan": "Kahvesiyle, tatlısıyla yöresel lezzetler",
+   "img": "img/carsi-1.jpg",
+   "m": "Eski Kapalı Çarşı’da bakırcılar, kuru yemişçiler ve yöresel tatlılar yan yana."
+  }
+ ],
+ "muze": [
+  {
+   "b": "Şehir Müzesi",
+   "img": "img/muze-1.jpg",
+   "m": "Şehrin gündelik hayatını anlatan 1.200 parçalık koleksiyon.",
+   "saat": "Salı - Pazar, 09.00 - 17.00"
+  },
+  {
+   "b": "Taş Eserler Müzesi",
+   "img": "img/muze-2.jpg",
+   "m": "Kale kazılarından çıkan taş ve seramik eserler.",
+   "saat": "Salı - Pazar, 09.00 - 17.00"
+  },
+  {
+   "b": "Basın ve Ses Müzesi",
+   "img": "img/muze-4.jpg",
+   "m": "Eski matbaa makineleri, plaklar ve radyo kayıtları.",
+   "saat": "Salı - Pazar, 09.00 - 17.00"
+  },
+  {
+   "b": "Göl ve Doğa Müzesi",
+   "img": "img/muze-3.jpg",
+   "m": "Göl ekosistemi, kuş türleri ve jeoloji salonu.",
+   "saat": "Salı - Pazar, 09.00 - 17.00"
+  }
+ ],
+ "ilce": [
+  {
+   "b": "Merkez",
+   "nufus": 214300
+  },
+  {
+   "b": "Gümüşgöl",
+   "nufus": 48200
+  },
+  {
+   "b": "Yukarıkale",
+   "nufus": 26750
+  },
+  {
+   "b": "Karatepe",
+   "nufus": 19400
+  },
+  {
+   "b": "Çınarlı",
+   "nufus": 15900
+  },
+  {
+   "b": "Akpınar",
+   "nufus": 12350
+  }
+ ],
+ "kardes": [
+  {
+   "b": "Mavikent",
+   "konu": "Deniz ve balıkçılık",
+   "yil": 2014
+  },
+  {
+   "b": "Taşköprülü",
+   "konu": "Tarihi yapı koruma",
+   "yil": 2016
+  },
+  {
+   "b": "Yeşilova Nehri",
+   "konu": "Çevre ve tarım",
+   "yil": 2019
+  },
+  {
+   "b": "Kuzey Liman",
+   "konu": "Kültür ve gençlik",
+   "yil": 2023
+  }
+ ],
+ "tahsilat": [
+  {
+   "b": "Merkez Vezne",
+   "adres": "Hizmet Binası, Giriş Katı",
+   "saat": "08.00 - 20.00"
+  },
+  {
+   "b": "Göl Tahsilat",
+   "adres": "Göl Mah. Sahil Cad. No: 12",
+   "saat": "08.00 - 17.00"
+  },
+  {
+   "b": "Üniversite Tahsilat",
+   "adres": "Kampüs Kapısı Yanı",
+   "saat": "09.00 - 17.00"
+  },
+  {
+   "b": "İstasyon Tahsilat",
+   "adres": "Gar Meydanı No: 3",
+   "saat": "08.00 - 17.00"
+  }
+ ],
+ "hat": [
+  {
+   "b": "Üniversite",
+   "no": "1",
+   "guzergah": "Üniversite - Meydan - Hastane",
+   "renk": "#ff7a59"
+  },
+  {
+   "b": "Göl Sahili",
+   "no": "2",
+   "guzergah": "Meydan - Göl Bulvarı - Sahil",
+   "renk": "#35c4e8"
+  },
+  {
+   "b": "Çevre Yolu",
+   "no": "3",
+   "guzergah": "İstasyon - Çevre Yolu - Sanayi",
+   "renk": "#8ddc4a"
+  },
+  {
+   "b": "Bahçelievler",
+   "no": "4",
+   "guzergah": "Bahçelievler - Çarşı - Meydan",
+   "renk": "#ffd23f"
+  },
+  {
+   "b": "Yukarı Kale",
+   "no": "5",
+   "guzergah": "Meydan - Tepebaşı - Yukarı Kale",
+   "renk": "#c77dff"
+  },
+  {
+   "b": "Kaplıca",
+   "no": "6",
+   "guzergah": "Hastane - Kaplıca - Akpınar",
+   "renk": "#ff5fa2"
+  },
+  {
+   "b": "Gece Hattı",
+   "no": "7",
+   "guzergah": "İstasyon - Meydan - Üniversite",
+   "renk": "#7c9cff"
+  }
+ ],
+ "anket": [
+  {
+   "b": "Şehrimizde önce hangi alana yatırım yapılmalı?",
+   "m": "Toplu taşıma\nPark ve yeşil alan\nKültür ve sanat\nAltyapı ve yollar"
+  }
+ ],
+ "hava": []
 }
