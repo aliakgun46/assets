@@ -58,8 +58,9 @@ fun gorselSahne(
     parcalar: Map<String, (OyunDurumu?) -> Boolean> = emptyMap(), oynak: Set<String> = emptySet(),
     ustune: DrawScope.(OyunDurumu?, Map<String, Rect>) -> Unit = { _, _ -> },
 ): Sahne {
-    val alanlar = g.kareler.getValue(ilk).bolgeler.mapValues { (_, r) -> Rect(r[0], r[1], r[2], r[3]) }
-    var simdi = ilk; var onceki: String? = null; var degisim = 0f
+    val bolgeler = g.kareler.mapValues { (_, k) -> k.bolgeler.map { (b, r) -> Bolge(b, adlar[b] ?: b, Rect(r[0], r[1], r[2], r[3])) } }
+    val alanlar = bolgeler.getValue(ilk).associate { it.id to it.alan }
+    var simdi = ilk; var onceki: String? = null; var degisim = 0L
     fun DrawScope.ciz(ad: String, d: OyunDurumu?, z: Float, a: Float, kucult: Int) {
         resimCiz("$id-$ad", saydamlik = a, kucult = kucult)
         g.kareler.getValue(ad).parcalar.sortedBy { p -> parcalar.keys.indexOf(p.ad) }.forEach { p ->
@@ -69,10 +70,11 @@ fun gorselSahne(
             }
         }
     }
-    return Sahne(SAHNE_EN, SAHNE_BOY, alanlar.map { (b, r) -> Bolge(b, adlar[b] ?: b, r) }, kucuk = { ciz(ilk, null, 0f, 1f, 2); ustune(null, alanlar) }) { d, z ->
+    return Sahne(SAHNE_EN, SAHNE_BOY, bolgeler.getValue(ilk), kucuk = { ciz(ilk, null, 0f, 1f, 2); ustune(null, alanlar) }, simdikiBolgeler = { bolgeler.getValue(kare(it)) }) { d, z ->
         val yeni = d?.let(kare) ?: ilk
-        if (d == null) { onceki = null; simdi = ilk } else if (yeni != simdi) { onceki = simdi.takeIf { d.sure > 0 }; simdi = yeni; degisim = z }
-        val a = if (onceki == null) 1f else ((z - degisim) / .7f).coerceIn(0f, 1f)
+        if (d == null) { onceki = null; simdi = ilk } else if (yeni != simdi) { onceki = simdi.takeIf { d.sure > 0 }; simdi = yeni; degisim = System.nanoTime() }
+        // Gerçek saat: telefonda animasyonlar kapalıysa z ilerlemez ama görüntü yine değişmelidir.
+        val a = if (onceki == null) 1f else ((System.nanoTime() - degisim) / 7e8f).coerceIn(0f, 1f)
         if (a < 1f) ciz(onceki!!, d, z, 1f, 1) else onceki = null
         ciz(simdi, d, z, a, 1)
         ustune(d, alanlar)

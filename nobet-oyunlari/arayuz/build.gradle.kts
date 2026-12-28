@@ -1,4 +1,4 @@
-plugins { alias(libs.plugins.lib); alias(libs.plugins.kotlin.android); alias(libs.plugins.compose) }
+plugins { alias(libs.plugins.lib); alias(libs.plugins.kotlin.android); alias(libs.plugins.compose); alias(libs.plugins.serialization) }
 android {
     namespace = "com.nobet.arayuz"
     compileSdk = 36

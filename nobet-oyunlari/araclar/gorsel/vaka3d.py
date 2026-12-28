@@ -137,7 +137,7 @@ def kahvalti_inme(f):
     return k,dict(maske=lambda:maske(k),damar=lambda:damaryolu(k,'R'),monitor=lambda:parmak(k,'R'))
 def minibus_triyaj(f):
     asfalt(); zemin('forrest_ground_03_2k_jpg',1.8,boy=8,yer=(-5.6,2),z=.01); zemin('forrest_ground_03_2k_jpg',1.8,boy=8,yer=(0,8.1),z=.012); cimen([(-3.2,-1.7,-3,4),(-3,3,4.15,5)],14000,boy=(.05,.18)); kutu((.12,14,.004),(-1.45,0,.002),sade('serit',(.72,.72,.70),.85),pah=0)
-    G=[('young_caucasian_male',[g('male_casualsuit05',carp=(.35,.12,.08),alt=(.12,.16,.25))],'short01',KOYU,'otur',(.95,-1.35),-25),('young_caucasian_female',[g('female_casualsuit01',carp=(.12,.28,.42),alt=(.1,.1,.12))],'ponytail01',KUMRAL,'yat',(1.05,.25),-38),('old_caucasian_male',[g('male_casualsuit03',carp=(.5,.5,.46),alt=(.13,.12,.1))],'short04',GRI,'yat',(-.75,-.15),25),('middleage_caucasian_male',[g('male_casualsuit03',carp=(.16,.2,.3),alt=(.18,.15,.12))],'short02',KOYU,'yat0',(-.85,1.75),70),('young_caucasian_male2',[g('male_casualsuit04',carp=(.5,.36,.12),alt=(.16,.18,.26))],'culturalibre_hair_02',KOYU,'yat0',(.75,2.0),-15)]
+    G=[('young_caucasian_male',[g('male_casualsuit05',carp=(.35,.12,.08),alt=(.12,.16,.25))],'short01',KOYU,'otur',(.10,-1.55),-12),('young_caucasian_female',[g('female_casualsuit01',carp=(.12,.28,.42),alt=(.1,.1,.12))],'ponytail01',KUMRAL,'yat',(.62,.35),-10),('old_caucasian_male',[g('male_casualsuit03',carp=(.5,.5,.46),alt=(.13,.12,.1))],'short04',GRI,'yat',(-.62,.25),8),('middleage_caucasian_male',[g('male_casualsuit03',carp=(.16,.2,.3),alt=(.18,.15,.12))],'short02',KOYU,'yat0',(-.60,2.25),12),('young_caucasian_male2',[g('male_casualsuit04',carp=(.5,.36,.12),alt=(.16,.18,.26))],'culturalibre_hair_02',KOYU,'yat0',(.62,2.35),-6)]
     K=[]
     for c,kk,s,r,po,yer,don in G:
         p=dict(OTUR) if po=='otur' else dict(YAT)
@@ -147,7 +147,7 @@ def minibus_triyaj(f):
         else: yatir(k,yer,don)
         K.append(k)
     # yan yatmış minibüs
-    B=sade('boya',(.72,.73,.74),.22); B.node_tree.nodes['Principled BSDF'].inputs['Coat Weight'].default_value=1; CM=sade('cam',(.015,.02,.025),.05); LS=sade('lastik',(.018,.018,.02),.85); J_=mat('jant',renk=(.55,.56,.58),puruz=.3,metal=1); A_=sade('alt',(.05,.05,.052),.8); x,y=.35,3.55
+    B=sade('boya',(.72,.73,.74),.22); B.node_tree.nodes['Principled BSDF'].inputs['Coat Weight'].default_value=1; CM=sade('cam',(.015,.02,.025),.05); LS=sade('lastik',(.018,.018,.02),.85); J_=mat('jant',renk=(.55,.56,.58),puruz=.3,metal=1); A_=sade('alt',(.05,.05,.052),.8); x,y=.25,4.35
     kutu((4.4,1.5,1.7),(x,y,.87),B,don=(0,0,4),pah=.16); q=kutu((4.2,.1,1.5),(x+.05,y-.75,.86),A_,don=(0,0,4),pah=.02)
     def yk(a,b,c): t=math.radians(4); return (x+a*math.cos(t)-b*math.sin(t),y+a*math.sin(t)+b*math.cos(t),c)
     for a in(-1.35,1.35):
@@ -155,12 +155,12 @@ def minibus_triyaj(f):
         arasi(yk(a,-.88,.2),yk(a,-.88,1.52),.05,J_)
     for a in(-1.1,0,1.1): kutu((.9,.62,.02),yk(a,.3,1.725),CM,don=(0,0,4),pah=.05)
     arasi(yk(-2,-.86,.5),yk(1.2,-.86,.55),.05,J_); random.seed(2)
-    for i in range(160): r=random.uniform(0,1); a=random.uniform(-1,1); s=random.uniform(.008,.03); kutu((s,s*.8,.004),(x+a*2.2,2.6-r*1.6,.006),CM if i%3 else B,don=(random.uniform(-20,20),0,random.uniform(0,90)),pah=0)
-    dunya('sunrise.exr',.9,150); gunes((44,0,48),4.4,(1,.93,.84),4); kamera((.05,-3.1,5.0),(.05,.62,0),44)
+    for i in range(160): r=random.uniform(0,1); a=random.uniform(-1,1); s=random.uniform(.008,.03); kutu((s,s*.8,.004),(x+a*2.2,3.5-r*1.4,.006),CM if i%3 else B,don=(random.uniform(-20,20),0,random.uniform(0,90)),pah=0)
+    dunya('sunrise.exr',.9,150); gunes((44,0,48),4.4,(1,.93,.84),4); kamera((.02,-3.4,6.6),(.02,.95,0),42)
     k=K[0]; k['kisiler']=[o.name for o in K]; return k,{}
 KARE=dict(ari_sokmasi=['kotu','kapali','iyi'],halisaha_arrest=['kotu','ped','iyi'],spor_hipoglisemi=['kotu','iyi'],otobus_nobet=['kotu','iyi'],motosiklet_kanama=['kotu','iyi'],soba_zehirlenmesi=['kotu','disari','iyi'],gogus_agrisi=['kotu','iyi'],astim_atagi=['kotu','iyi'],kahvalti_inme=['kotu'],minibus_triyaj=['kotu'])
 def alan2(k,ps,en,boy):
-    q=[olcu(p) for p in ps]; cx=sum(a for a,_ in q)/len(q)*360; cy=sum(b for _,b in q)/len(q)*560; w=max((max(a for a,_ in q)-min(a for a,_ in q))*360,en); h=max((max(b for _,b in q)-min(b for _,b in q))*560,boy); return [round(x,1) for x in(max(0,cx-w/2),max(0,cy-h/2),min(360,cx+w/2),min(560,cy+h/2))]
+    q=[olcu(p) for p in ps]; cx=sum(a for a,_ in q)/len(q)*360; cy=sum(b for _,b in q)/len(q)*560; w=max((max(a for a,_ in q)-min(a for a,_ in q))*360,en); h=max((max(b for _,b in q)-min(b for _,b in q))*560,boy); cy=min(max(cy,h/2),560-h/2); return [round(x,1) for x in(max(0,cx-w/2),max(0,cy-h/2),min(360,cx+w/2),min(560,cy+h/2))]
 def bolgeler(k):
     e=lambda b,u='head':nokta(k,b,ek(k,f'{b}____{u}'))
     if 'kisiler' in k: 
@@ -168,11 +168,13 @@ def bolgeler(k):
         for i,n in enumerate(k['kisiler']): o=bpy.data.objects[n]; r[f'y{i+1}']=alan2(o,[nokta(o,b,ek(o,b+'____head')) for b in('head','spine03','pelvis.L','lowerleg01.L','lowerleg01.R')],66,66)
         return r
     bas=(e('eye.L')+e('eye.R'))/2
-    return dict(yuz=alan2(k,[bas],76,92),gogus=alan2(k,[e('spine01'),e('spine03')],84,80),kol=alan2(k,[e('lowerarm01.L'),e('wrist.L')],56,90),uyluk=alan2(k,[e('upperleg02.L'),e('upperleg02.R')],110,70),bacak=alan2(k,[e('lowerleg01.L'),e('lowerleg01.R')],110,90))
+    return dict(yuz=alan2(k,[bas],76,92),gogus=alan2(k,[e('spine01'),e('spine03')],84,80),kol=alan2(k,[e('lowerarm01.L'),e('wrist.L')],56,90),uyluk=alan2(k,[e('upperleg02.L').lerp(e('lowerleg01.L'),.5),e('upperleg02.R').lerp(e('lowerleg01.R'),.5)],110,70),bacak=alan2(k,[e('lowerleg01.L').lerp(e('foot.L'),.35),e('lowerleg01.R').lerp(e('foot.R'),.35)],120,80))
 def calistir(G,KARE,bolgeler):
     ad=sys.argv[1]; KR=[a for a in sys.argv[2:] if a in KARE[ad]] or KARE[ad]
     for f in KR:
-        t=time.time(); temizle(); k,parc=G[ad](f); bpy.context.view_layer.update(); y=C+f'{ad}-{f}'; yalniz=next((a[3:].split(',') for a in sys.argv if a.startswith('-s=')),None); yalniz or json.dump(bolgeler(k),open(y+'.json','w')); yalniz or cek(y+'.png',EN,BOY,ORN); print('KARE',ad,f,round(time.time()-t),flush=True)
+        t=time.time(); temizle(); k,parc=G[ad](f); r=bpy.context.scene.render; r.resolution_x,r.resolution_y=EN,BOY; bpy.context.view_layer.update(); y=C+f'{ad}-{f}'; yalniz=next((a[3:].split(',') for a in sys.argv if a.startswith('-s=')),None); yalniz or json.dump(bolgeler(k),open(y+'.json','w'))
+        if '-j' in sys.argv: continue  # yalnız dokunma bölgeleri
+        yalniz or cek(y+'.png',EN,BOY,ORN); print('KARE',ad,f,round(time.time()-t),flush=True)
         if HIZLI and '-p' not in sys.argv: continue
         for p,yap in parc.items():
             if (HIZLI and p!=sys.argv[-1]) or (yalniz and p not in yalniz): continue

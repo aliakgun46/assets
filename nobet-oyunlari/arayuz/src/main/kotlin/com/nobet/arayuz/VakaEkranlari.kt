@@ -23,6 +23,8 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.nobet.motor.*
 import com.nobet.veri.VakaGirdisi
@@ -198,10 +200,14 @@ internal fun YolEkrani(t: UygulamaTanimi, vm: OyunVM) {
     LaunchedEffect(Unit) { delay(3500); vm.ulastin() }
     val z by zaman()
     Box(Modifier.fillMaxSize().clickable(onClickLabel = "Atla", onClick = vm::ulastin)) {
-        Canvas(Modifier.fillMaxSize()) { t.yolSahnesi(this, z) }
+        Canvas(Modifier.fillMaxSize()) {
+            t.yolSahnesi(this, z)
+            // Yazılar her görselin üstünde okunsun.
+            drawRect(Brush.verticalGradient(0f to t.renkler.zemin.copy(alpha = .88f), .34f to Color.Transparent, .8f to Color.Transparent, 1f to t.renkler.zemin.copy(alpha = .85f)))
+        }
         Column(Modifier.align(Alignment.TopCenter).padding(top = 72.dp, start = 24.dp, end = 24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Metin(t.yolMetni, Yazi.dev)
-            Metin(vm.oyun?.vaka?.yer.orEmpty(), Yazi.alt, r = renk.soluk)
+            Metin(vm.oyun?.vaka?.yer.orEmpty(), Yazi.alt)
         }
         Metin("Atlamak için dokun", Yazi.govde, Modifier.align(Alignment.BottomCenter).padding(32.dp))
     }

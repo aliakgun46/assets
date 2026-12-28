@@ -216,7 +216,7 @@ private fun SahneAlani(s: Sahne?, v: Vaka, d: OyunDurumu, z: Float, modifier: Mo
     val sola = (g - s.en * k) / 2; val yukari = (y - s.boy * k) / 2
     Canvas(Modifier.fillMaxSize().clipToBounds()) { translate(sola, yukari) { scale(k, k, Offset.Zero) { s.ciz(this, d, z) } } }
     val yogunluk = LocalDensity.current
-    s.bolgeler.filter { b -> v.islemler.any { it.bolge == b.id } }.forEach { b ->
+    s.simdikiBolgeler(d).filter { b -> v.islemler.any { it.bolge == b.id } }.forEach { b ->
         with(yogunluk) {
             Box(Modifier.offset((sola + b.alan.left * k).toDp(), (yukari + b.alan.top * k).toDp())
                 .size(max(b.alan.width * k, 48.dp.toPx()).toDp(), max(b.alan.height * k, 48.dp.toPx()).toDp())

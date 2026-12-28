@@ -97,9 +97,23 @@ class EkranTest {
                 else if (s == null && o.durum.surenler.isEmpty() && !o.bekleyenAdim) return@repeat
                 else if (o.durum.sure < 330) r.runOnUiThread { vm.tik() }
             }
-            cek("s-${v.id}-2")
+            cek("s-${v.id}-2"); Thread.sleep(750); ilerle(1); cek("s-${v.id}-2") // kare geçişi bitsin; test ortamında animasyon saati durur
             r.runOnUiThread { vm.anaya() }
         }
+    }
+
+    @Test fun `animasyon saati dursa da hastanin goruntusu degisir`() {
+        val s = Sahneler.getValue("spor_hipoglisemi")
+        val ilk = OyunDurumu(bar = 40.0, ekip = 2)
+        fun piksel(d: OyunDurumu): IntArray {
+            val b = androidx.compose.ui.graphics.ImageBitmap(360, 560)
+            androidx.compose.ui.graphics.drawscope.CanvasDrawScope().draw(androidx.compose.ui.unit.Density(1f), androidx.compose.ui.unit.LayoutDirection.Ltr, androidx.compose.ui.graphics.Canvas(b), androidx.compose.ui.geometry.Size(360f, 560f)) { s.ciz(this, d, 0f) }
+            return IntArray(360 * 560).also { b.readPixels(it) }
+        }
+        val once = piksel(ilk)
+        val sonra = ilk.copy(sure = 5, olgular = mapOf("bilinc_acildi" to 5))
+        piksel(sonra); Thread.sleep(750)
+        assertFalse(once.contentEquals(piksel(sonra)))
     }
 
     @Test fun `soru bankasi turu`() {

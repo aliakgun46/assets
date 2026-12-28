@@ -51,7 +51,7 @@ class EkranTest {
                 else if (s == null && o.durum.surenler.isEmpty() && !o.bekleyenAdim) return@repeat
                 else if (o.durum.sure < 330) r.runOnUiThread { vm.tik() }
             }
-            cek("s-${v.id}-2")
+            cek("s-${v.id}-2"); Thread.sleep(750); ilerle(1); cek("s-${v.id}-2") // kare geçişi bitsin; test ortamında animasyon saati durur
             r.runOnUiThread { vm.anaya() }
         }
     }

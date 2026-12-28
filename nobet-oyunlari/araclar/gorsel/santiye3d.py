@@ -77,8 +77,8 @@ def kazi_gocmesi(f):
     else: k=isci(poz={**AYAKTA,'el.L':'sark','upperarm01.L':[('z',-20),('x',-30)],'upperarm01.R':[('z',22),('x',-26)],'lowerarm01.L':[('x',-52),('y',-18)],'lowerarm01.R':[('x',-46),('y',22)],'head':(-20,-6,0),'neck01':(-8,0,0)},ciltcarp=(.92,.84,.78),leke=((.5,.38,.28),.45),bar=SARI); dik(k,.03,.62,0,z=-DER+.02)
     ekskavator(3.1,7.6,-42 if f=='kotu' else -8)
     if f=='kotu':
-        a=isci('middleage_caucasian_male',gom=(.35,.12,.08),poz={**AYAKTA,'spine05':(24,0,0),'spine03':(10,0,0),'upperarm01.R':[('z',20),('x',-46)],'head':(10,0,0)},bar=(.75,.76,.76),goz=.8); dik(a,-1.25,2.35,55)
-        b=isci('young_caucasian_male2',gom=(.10,.22,.16),poz={**AYAKTA,'spine05':(16,0,0),'upperarm01.L':[('z',-30),('x',-52)],'head':(14,0,0)},goz=.8); dik(b,1.0,2.0,-60)
+        a=isci('middleage_caucasian_male',gom=(.35,.12,.08),poz={**AYAKTA,'spine05':(24,0,0),'spine03':(10,0,0),'upperarm01.R':[('z',20),('x',-46)],'head':(10,0,0)},bar=(.75,.76,.76),goz=.8); dik(a,-1.0,2.3,60)
+        b=isci('young_caucasian_male2',gom=(.10,.22,.16),poz={**AYAKTA,'spine05':(16,0,0),'upperarm01.L':[('z',-30),('x',-52)],'head':(14,0,0)},goz=.8); dik(b,.92,1.9,-62)
     else: serit([(-2.0,-.6),(-2.05,2.2),(-2.1,5.2)]); serit([(1.35,5.6),(-2.1,5.2)])
     if f in('destek','cikti'):
         W=mat('kalas',P+'brown_planks_04/brown_planks_04_diff_2k.jpg' if os.path.exists(P+'brown_planks_04/brown_planks_04_diff_2k.jpg') else P+'Wood027_2K-JPG/Wood027_2K_Color.jpg',puruz=.8,carp=(.9,.75,.55)); C_=mat('celik',renk=(.55,.56,.58),puruz=.35,metal=1)
@@ -90,14 +90,14 @@ def kazi_gocmesi(f):
         for i in range(11): t=i/10.5; arasi((.02,y0-.45+.6*t,.85-2.85*t),(.42,y0-.45+.6*t,.85-2.85*t),.015,al)
     if f=='destek':
         for x,y,d,c in((-1.15,1.15,75,'middleage_caucasian_male'),(1.05,1.0,-80,'young_caucasian_male2')): a=isci(c,gom=(.09,.09,.10),pan=(.09,.09,.10),yel=(.70,.62,.03),bar=(.75,.03,.02),poz={**AYAKTA,'spine05':(26,0,0),'upperarm01.L':[('z',-22),('x',-50)],'upperarm01.R':[('z',22),('x',-50)],'head':(12,0,0)},goz=.8); dik(a,x,y,d)
-    dunya('sunrise.exr',.85,200); gunes((48,0,-28),3.6,(1,.95,.87),4); kamera((.10,-2.55,2.75),(-.02,1.25,-.55),38)
-    k['yer']=json.dumps(dict(kanal=[0,-.55,-1.4],kenar=[-1.25,2.3,.8],makine=[2.6,5.2,1.6])); return k,{}
+    dunya('sunrise.exr',.85,200); gunes((48,0,-28),3.6,(1,.95,.87),4); kamera((.10,-2.55,2.75),(-.02,1.15,-.60),29)
+    k['yer']=json.dumps(dict(kanal=[0,2.3,-1.2],kenar=[-1.0,2.3,.85],makine=[.6,4.1,1.15])); return k,{}
 def delikli(w,h,kal,mt,boy=9):
     for x,y,a,b in((-(boy+w)/4-0,0,(boy-w)/2,boy),((boy+w)/4,0,(boy-w)/2,boy),(0,(boy+h)/4,w,(boy-h)/2),(0,-(boy+h)/4,w,(boy-h)/2)): kutu((a,b,kal),(x,y,-kal/2),mt,pah=0)
 def kapali_alan_gaz(f):
     B=islem_doku('beton',(.26,.255,.24),(.42,.41,.385),.85,45,.35); W,H,D=1.25,1.65,2.5; delikli(W,H,.25,B); SU=islem_doku('icbeton',(.12,.13,.13),(.25,.26,.25),.7,20,.3)
     kutu((6,6,.1),(0,0,-D-.05),SU,pah=0)
-    for x,y,a,b in((-2.6,0,.1,6),(2.6,0,.1,6),(0,2.8,6,.1),(0,-2.8,6,.1)): kutu((a,b,D),(x,y,-D/2),SU,pah=0)
+    for x,y,a,b in((-2.6,0,.1,6),(2.6,0,.1,6),(0,2.8,6,.1),(0,-2.8,6,.1)): kutu((a,b,D-.3),(x,y,-D/2-.15),SU,pah=0)
     birikinti((.25,-.5),(.45,.3),(.02,.05,.10),4,z=-D+.004); silindir(.14,.26,(-.45,.55,-D+.13),sade('kova',(.55,.56,.58),.3,metal=1)); silindir(.12,.004,(-.45,.55,-D+.262),sade('astar',(.02,.05,.10),.12))
     C_=sade('cerceve',(.62,.38,.02),.5,metal=.3)
     for a,b,c,d in((0,H/2+.03,W+.12,.06),(0,-H/2-.03,W+.12,.06),(-W/2-.03,0,.06,H),(W/2+.03,0,.06,H)): kutu((c,d,.03),(a,b,.012),C_,pah=.004)
@@ -111,8 +111,8 @@ def kapali_alan_gaz(f):
         k=isci('middleage_caucasian_male',gom=(.30,.34,.38),pan=(.18,.18,.17),poz=YAT,goz=0 if f=='cikti' else 1,ciltcarp=(.92,.88,.90) if f=='cikti' else (1,.95,.92),bar=None); ortu(.8,2.1,(-1.13,-.15),sade('batt',(.45,.08,.06),.95,kabar=.8,kabar_olcek=500),z=.008,kirisik=.006); bas(k,-1.13,-.2,3,.01)
     if f=='kotu': a=isci('young_caucasian_male2',gom=(.12,.2,.14),poz={**AYAKTA,'spine05':(30,0,0),'spine03':(10,0,0),'upperleg01.L':[('x',-38)],'lowerleg01.L':[('x',52)],'upperarm01.L':[('z',-22),('x',-55)],'upperarm01.R':[('z',22),('x',-48)],'head':(16,0,0)},goz=.8); dik(a,-1.02,.72,88)
     else: serit([(-1.75,1.55),(0,1.62),(1.75,1.5)])
-    dunya('courtyard.exr',.9,80); gunes((24,0,-35),2.6,(1,.96,.9),4); alan((0,-.4,-.35),(0,.1,-D),26,.7,(.9,.95,1)); c=kamera((.05,-2.0,3.35) if f in('kotu','dur') else (-.55,-2.0,3.55),(.02,.12,-.75) if f in('kotu','dur') else (-.62,.0,-.1),43 if f in('kotu','dur') else 40)
-    k['yer']=json.dumps(dict(aciklik=[.25,.5,-.4],fan=[1.05,-.75,.15]))
+    dunya('courtyard.exr',.9,80); gunes((24,0,-35),2.6,(1,.96,.9),4); alan((0,-.4,-.35),(0,.1,-D),26,.7,(.9,.95,1)); c=kamera((.0,-2.0,3.45) if f in('kotu','dur') else (-.92,-2.0,3.45),(-.05,.10,-.75) if f in('kotu','dur') else (-.95,-.10,-.1),33 if f in('kotu','dur') else 34)
+    k['yer']=json.dumps(dict(aciklik=[-.25,.75,-.1],fan=[.95,-.75,.15]))
     def fan():
         o=[]; S=sade('fan',(.85,.30,.02),.4); K=sade('siyah',(.02,.02,.02),.5); once=set(bpy.data.objects); silindir(.21,.32,(.98,-.62,.24),S,don=(90,0,40)); halka(.2,.018,(1.08,-.74,.24),K,(90,0,40)); 
         for i in range(4): arasi((1.08-.13*math.cos(i*.8),-.74-.15*math.cos(i*.8),.24+.19*math.sin(i*.8)),(1.08+.13*math.cos(i*.8),-.74+.15*math.cos(i*.8),.24-.19*math.sin(i*.8)),.006,K)
@@ -150,8 +150,8 @@ def kaynak_yangini(f):
         for i in range(12): kutu((.285,.18,.185),(-3.3+i*.3+(r%2)*.15,6.4,.1+r*.2),mat('tugla%d'%(i%3),renk=[(.42,.15,.07),(.48,.19,.09),(.36,.12,.06)][i%3],puruz=.9),pah=.004)
     # merdiven sağda: iniş boşluğu ve yeşil çıkış levhası
     for i in range(7): kutu((1.2,.28,.17),(3.05,3.0+i*.28,.08+i*.17),T_,pah=.004)
-    lv=sade('cikis',(.0,.30,.10),.4); lv.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value=(0,.5,.15,1); lv.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=1.2; kutu((.5,.03,.24),(1.35,1.42,2.45),lv,pah=.01); 
-    w=sade('beyaz',(.9,.9,.88),.5); arasi((1.22,1.40,2.45),(1.45,1.40,2.45),.016,w); arasi((1.45,1.40,2.45),(1.38,1.40,2.51),.016,w); arasi((1.45,1.40,2.45),(1.38,1.40,2.39),.016,w); arasi((1.35,1.42,2.57),(1.35,1.42,3.0),.008,w)
+    lv=sade('cikis',(.0,.30,.10),.4); lv.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value=(0,.5,.15,1); lv.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=1.2; kutu((.5,.03,.24),(.62,1.42,2.45),lv,pah=.01); 
+    w=sade('beyaz',(.9,.9,.88),.5); arasi((0.49,1.40,2.45),(0.72,1.40,2.45),.016,w); arasi((0.72,1.40,2.45),(0.65,1.40,2.51),.016,w); arasi((0.72,1.40,2.45),(0.65,1.40,2.39),.016,w); arasi((0.62,1.42,2.57),(0.62,1.42,3.0),.008,w)
     KP=sade('kopuk',(.62,.70,.74),.85,kabar=.7,kabar_olcek=180); YK=islem_doku('yanik',(.008,.008,.008),(.06,.05,.045),.95,18,1.)
     random.seed(5); yan=(f=='sondu')
     for i in range(9): kutu((1.15,.62,.07),(-.62+random.uniform(-.05,.05),1.05+random.uniform(-.05,.05),.05+i*.075),YK if (yan and i>2) else KP,don=(0,0,random.uniform(-5,5)),pah=.008)
@@ -165,15 +165,15 @@ def kaynak_yangini(f):
         duman((-.4,1.6,2.3),(5,6,1.4),.35); TZ=sade('toz',(.72,.72,.66),.95)
         random.seed(9)
         for i in range(520): t=random.random()<.6; q=kure(random.uniform(.004,.016) if not t else random.uniform(.012,.05),(-.62+random.gauss(0,.25 if t else .6),1.0+random.gauss(0,.16 if t else .55),.685 if t else .004),TZ,(1.3,1.2,.45))
-    if f=='kotu': k=isci('young_caucasian_male2',gom=(.17,.17,.18),pan=(.12,.14,.18),poz={**AYAKTA,'spine05':(-6,0,0),'upperarm01.L':[('z',-26),('x',-42)],'upperarm01.R':[('z',28),('x',-50)],'lowerarm01.L':[('x',-62),('y',-15)],'lowerarm01.R':[('x',-70),('y',20)],'head':(2,-14,0)},yel=None,bar=(.75,.76,.76)); dik(k,.70,1.55,-38)
+    if f=='kotu': k=isci('young_caucasian_male2',gom=(.17,.17,.18),pan=(.12,.14,.18),poz={**AYAKTA,'spine05':(-6,0,0),'upperarm01.L':[('z',-26),('x',-42)],'upperarm01.R':[('z',28),('x',-50)],'lowerarm01.L':[('x',-62),('y',-15)],'lowerarm01.R':[('x',-70),('y',20)],'head':(2,-14,0)},yel=None,bar=(.75,.76,.76)); dik(k,.62,1.75,-30)
     else: k=isci('young_caucasian_male',poz=AYAKTA); dik(k,40,40,0)
-    alan((0,-3.2,2.9),(0,1,1),170,2.5,(.90,.95,1)); alan((3.4,2.5,2.2),(0,2,1),150,1.6,(.95,.97,1)); dunya('courtyard.exr',.9,30); kamera((.12,-3.1,1.62),(-.02,1.2,1.20),33)
+    alan((0,-3.2,2.9),(0,1,1),170,2.5,(.90,.95,1)); alan((3.4,2.5,2.2),(0,2,1),150,1.6,(.95,.97,1)); dunya('courtyard.exr',.9,30); kamera((-.12,-3.5,1.62),(-.22,1.2,1.12),29.5)
     if f!='kotu': k['yok']=1
-    k['yer']=json.dumps(dict(yangin=[-.65,1.0,1.0],cikis=[1.45,1.9,1.9])); return k,{}
+    k['yer']=json.dumps(dict(yangin=[-.65,1.0,1.0],cikis=[.75,1.5,2.35])); return k,{}
 SK=dict(kazi_gocmesi=['kotu','uzak','destek','cikti'],kapali_alan_gaz=['kotu','dur','cikti','iyi'],kaynak_yangini=['kotu','bos','sondu'])
 def sb(k):
     r={a:alan2(k,[Vector(p)],80,80) for a,p in json.loads(k['yer']).items()}
-    r['isci']=alan2(k,[nokta(k,b,ek(k,b+'____head')) for b in('head','spine03')],90,110) if 'yok' not in k else [200,150,290,330]; return r
+    r['isci']=alan2(k,[nokta(k,b,ek(k,b+'____head')) for b in('head','spine03')],90,110) if 'yok' not in k else [195,175,290,340]; return r
 def yol(H):
     temizle(); zemin('forrest_ground_03_2k_jpg',3,boy=90,z=-.02); t=toprak(); a=yer(t,10,konum=(.3,-5)); a.scale=(.62,3.4,1)
     B=islem_doku('beton',(.27,.262,.245),(.43,.415,.39),.85,6,.3); 

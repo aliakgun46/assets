@@ -11,7 +11,8 @@ for j in sorted(glob.glob(G+'/*.json')):
         n=m[:-10]
         if not os.path.exists(n+'.png'): continue
         q=Image.open(n+'.png').convert('RGB'); a=Image.open(m).convert('RGBA').split()[3].point(lambda x:255 if x>12 else 0)
-        a=a.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(4)); k=a.getbbox(); q=q.convert('RGBA'); q.putalpha(a); e=n.split('+')[1]
+        ince=n.split('+')[1] in('maske','balon','damar','monitor')  # üst üste binen katmanlar hale bırakmasın
+        a=a.filter(ImageFilter.MaxFilter(3 if ince else 15)).filter(ImageFilter.GaussianBlur(1 if ince else 4)); k=a.getbbox(); q=q.convert('RGBA'); q.putalpha(a); e=n.split('+')[1]
         q.crop(k).save(f'{H}/{ad}-{kare}-{e}.webp',quality=84,alpha_quality=80,method=6); p.append(dict(ad=e,x=round(k[0]*360/W,2),y=round(k[1]*560/B,2),en=round((k[2]-k[0])*360/W,2),boy=round((k[3]-k[1])*560/B,2)))
     s['kareler'][kare]=dict(bolgeler=json.load(open(j)),parcalar=p)
 y=G+'/yol.png'
