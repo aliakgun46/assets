@@ -1,0 +1,695 @@
+{
+ "id": "sicak_carpmasi",
+ "surum": 1,
+ "baslik": "Sıcakta fenalaşan demirci",
+ "kategori": "Sıcak",
+ "anons": "\"Kadir saçmalamaya başladı, sonra yığıldı. Vücudu ateş gibi!\"",
+ "yer": "Açık döşeme, öğleden sonra, gölgede 38 °C",
+ "kisi": "36 yaş, demirci, işte üçüncü günü",
+ "ilkBakis": "İşçi güneşin altında demir donatının ortasındaki kalıba yığılmış. Yüzü kıpkırmızı, gözleri yarı açık, sorulara karışık yanıt veriyor. Arkadaşı onu ayağa kaldırmaya çalışıyor.",
+ "sahne": "sicak_carpmasi",
+ "baslangicBar": 54,
+ "ekip": 4,
+ "hedefSure": 200,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "sogudu"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "buz"
+    ]
+   },
+   "saniyede": -0.01
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "golge"
+    ]
+   },
+   "saniyede": 0.12
+  },
+  {
+   "saniyede": 0.25
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "isi",
+   "ad": "Isı",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "isi"
+  },
+  {
+   "id": "sogut",
+   "ad": "Serinletme",
+   "simge": "damla",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "sayim",
+   "ad": "Sayım",
+   "simge": "ekip",
+   "taraf": "SOL"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "golgelik",
+   "ad": "Gölgelik ve mat",
+   "onerilen": true
+  },
+  {
+   "id": "su",
+   "ad": "Su hortumu",
+   "onerilen": true
+  },
+  {
+   "id": "buz",
+   "ad": "Buz torbaları",
+   "onerilen": true
+  },
+  {
+   "id": "termo",
+   "ad": "Vücut ısısı ölçer",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "liste",
+   "ad": "Personel listesi",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası"
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "fener",
+   "ad": "El feneri"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "isi",
+   "ad": "Vücut ısısı",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sogudu"
+      ]
+     },
+     "metin": "38,4"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "buz"
+      ]
+     },
+     "metin": "39,6"
+    },
+    {
+     "metin": "41,1"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sogudu"
+      ]
+     },
+     "metin": "Açık, adını biliyor"
+    },
+    {
+     "metin": "Şaşkın, uykulu"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sogudu"
+      ]
+     },
+     "metin": "18"
+    },
+    {
+     "metin": "28"
+    }
+   ]
+  },
+  {
+   "id": "sayi",
+   "ad": "Belirtisi olan",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sayildi"
+      ]
+     },
+     "metin": "1"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "durdur",
+   "ad": "Döşemedeki işi durdur, makası ve demiri çektir",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "İş durdu. Demir makası kapatıldı, taşınan demirler yere bırakıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Sıcakta fenalaşan kişi demirin üstüne düşebilir. Aynı güneşin altında çalışanlar da tehlikede.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı."
+  },
+  {
+   "id": "yol",
+   "ad": "Donatının üstüne kalas koyup yol aç",
+   "grup": "saha",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kalaslar serildi. Hem yaklaşacak hem taşıyacak düz bir yol var."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yol"
+    ]
+   },
+   "gerekce": "Donatı arasında ayak burkulur, taşırken düşülür.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Kalasların üstünden yaklaş",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "İşçinin yanındasın. Güneş çok sert, gölge birkaç adım ötede."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "İş durdu ve yol açıldı.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "bak",
+   "ad": "Adını ve nerede olduğunu sor, ısısını ölç",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Adını yanlış söylüyor. Vücut ısısı 41,1."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "Sıcakta bilinç bulanıklığı sıcak çarpmasıdır. Terliyor olması bunu dışlamaz.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "termo",
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum",
+    "isi"
+   ]
+  },
+  {
+   "id": "golge",
+   "ad": "Gölgeye taşı, yatır",
+   "grup": "kisi",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Dört kişiyle gölgeliğe taşındı, mata yatırıldı."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "golge"
+    ]
+   },
+   "gerekce": "Güneş altında yapılan soğutma yetişmez.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "golgelik",
+   "bolge": "isci"
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: sıcak çarpması, bilinç bulanık",
+   "grup": "bildir",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Isısı ve bilinç durumu söylendi. Ambulans gelene kadar soğutmayı sürdürmeniz istendi."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Sıcak çarpması öldürebilir. Ama önce soğut, sonra taşı.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "su",
+   "ad": "Yeleğini çıkar, bütün vücudunu soğuk suyla ıslat",
+   "grup": "sogut",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Yelek ve kalın giysi çıktı. Kovadan sürekli soğuk su dökülüyor, bir kişi yelpazeliyor."
+    }
+   ],
+   "etki": {
+    "bar": 9,
+    "ekle": [
+     "islak"
+    ]
+   },
+   "gerekce": "Hayatı kurtaran, ısıyı dakikalar içinde düşürmektir. Bol soğuk su en etkili yoldur.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "su",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "golge"
+    ]
+   },
+   "kosulMesaj": "Önce gölgeye taşı."
+  },
+  {
+   "id": "buz",
+   "ad": "Boyun, koltuk altı ve kasıklara buz koy",
+   "grup": "sogut",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Buz torbaları beze sarılıp yerleştirildi. Isı düşüyor."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "buz"
+    ]
+   },
+   "gerekce": "Büyük damarların geçtiği yerler ek soğutma sağlar. Tek başına yetmez, su sürer.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "buz",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "islak"
+    ]
+   },
+   "kosulMesaj": "Önce bol suyla ıslat."
+  },
+  {
+   "id": "ekip",
+   "ad": "Diğer işçileri gölgeye al, belirti sor",
+   "grup": "sayim",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Altı kişi gölgede. Birinde baş ağrısı ve kramp var, o da dinlenmeye alındı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "sayildi"
+    ]
+   },
+   "gerekce": "Aynı koşulda çalışan ikinci bir kişi sırada olabilir.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "liste",
+   "olcumler": [
+    "sayi"
+   ]
+  },
+  {
+   "id": "tekrar",
+   "ad": "Isısını ve bilincini yeniden ölç",
+   "grup": "isi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Isı 38,4. Adını ve günü doğru söyledi. Titreme yok, hızlı soğutma azaltıldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "tekrar"
+    ]
+   },
+   "gerekce": "Soğutmanın işe yaradığı ölçülerek anlaşılır. Fazla soğutmak da zararlıdır.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "termo",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "sogudu"
+    ]
+   },
+   "kosulMesaj": "Soğutmanın etkisi için biraz daha zaman gerekiyor.",
+   "olcumler": [
+    "isi",
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşına günün nasıl geçtiğini sor",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Sabahtan beri mola verilmemiş. Su bidonu öğleden önce bitmiş. Kadir işte üçüncü gününde."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Sıcağa alışmamış yeni işçi en çok risk taşıyandır.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Öğle sıcağında açık işi durdur, olayı yaz",
+   "grup": "onlem",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "İş serin saatlere alındı. Olay iş kazası olarak kaydedildi, kolluğa haber verildi, SGK bildirimi başlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Aynı ekip aynı güneşe dönerse yarın bir başkası yığılır.",
+   "zorunlu": true,
+   "sira": 8,
+   "kosul": {
+    "hepsi": [
+     "buz"
+    ]
+   },
+   "kosulMesaj": "Önce işçiyi soğut."
+  },
+  {
+   "id": "icir",
+   "ad": "Ağzına zorla su dök",
+   "grup": "sogut",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bilinci bulanık kişi suyu soluk borusuna kaçırır. Önce dışarıdan soğutulur.",
+   "zararEtki": {
+    "bar": -16
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "sogudu"
+    ]
+   },
+   "kosulMesaj": "Bilinci açıldı. Artık küçük yudumlarla kendisi içebilir."
+  },
+  {
+   "id": "ilac",
+   "ad": "Ateş düşürücü hap ver",
+   "grup": "sogut",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Sıcak çarpmasında ateş düşürücü işe yaramaz, zarar da verebilir.",
+   "zararEtki": {
+    "bar": -10
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "dinlen",
+   "ad": "\"Tansiyonu düşmüş, biraz otursun\" de",
+   "grup": "kisi",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Dakikalar içinde beyin ve organ hasarı başlar. Beklemek en tehlikeli seçimdir.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "kosul": {
+    "hicbiri": [
+     "islak"
+    ]
+   },
+   "kosulMesaj": "Soğutma zaten başladı."
+  },
+  {
+   "id": "kaldir",
+   "ad": "Ayağa kaldırıp yürüt",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bilinci bulanık kişi donatının üstüne düşer, kas çalışması ısıyı artırır.",
+   "zararEtki": {
+    "bar": -16
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "golge"
+    ]
+   },
+   "kosulMesaj": "Zaten gölgede yatıyor."
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "sogudu_",
+   "kosul": {
+    "gecen": {
+     "buz": 35
+    },
+    "hepsi": [
+     "islak",
+     "buz"
+    ]
+   },
+   "metin": "Gözlerini açtı, \"Neredeyim?\" dedi. Yüzündeki kızarıklık azalıyor.",
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "sogudu"
+    ]
+   }
+  },
+  {
+   "id": "nobet",
+   "kosul": {
+    "sureMin": 75,
+    "hicbiri": [
+     "islak"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Kasılmaya başladı, birkaç saniye sonra durdu!",
+   "etki": {
+    "bar": -12
+   }
+  },
+  {
+   "id": "ikinci",
+   "kosul": {
+    "sureMin": 60,
+    "hicbiri": [
+     "sayildi",
+     "durdu"
+    ]
+   },
+   "metin": "Arkadaşı da sendeledi, demirlerin üstüne oturdu.",
+   "etki": {
+    "bar": -7,
+    "ekip": -1
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Yarın aynı işi nasıl planlarsın?",
+  "aciklama": "Arkadaşının anlattığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y1",
+    "metin": "Yalnız susayanlara su vererek",
+    "aciklama": "Susama geç gelen bir işarettir. Su düzenli aralıklarla içilir."
+   },
+   {
+    "id": "y2",
+    "metin": "İşi hızlandırıp erken bitirerek",
+    "aciklama": "Daha hızlı çalışmak vücut ısısını daha çok yükseltir."
+   },
+   {
+    "id": "dogru",
+    "metin": "Serin saatlerde, gölgede sık molayla, soğuk suyla; yeni işçiyi kademeli alıştırarak",
+    "dogru": true,
+    "aciklama": "Vücut sıcağa bir iki haftada alışır. Yeni gelen işçi ilk günler daha kısa çalışır, ikili çalışma belirtiyi erken gösterir."
+   },
+   {
+    "id": "y0",
+    "metin": "Herkese tuz tableti dağıtarak",
+    "aciklama": "Tuz tableti suyun ve molanın yerini tutmaz, zararlı olabilir."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "NIOSH/CDC sıcak hastalıkları ilk yardımı: 112, gölge, soğuk suyla ya da buzla hızlı soğutma, yanından ayrılmama. MedlinePlus: ateş düşürücü ve tuz tableti verilmez. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

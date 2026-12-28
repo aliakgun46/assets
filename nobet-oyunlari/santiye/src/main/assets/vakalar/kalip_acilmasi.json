@@ -1,0 +1,684 @@
+{
+ "id": "kalip_acilmasi",
+ "surum": 1,
+ "baslik": "Beton dökerken kalıp açıldı",
+ "kategori": "Beton",
+ "anons": "\"Döşemenin ortası çöküyor, beton akıyor! Ali'nin gözüne sıçradı!\"",
+ "yer": "Kaba inşaat, 2. kat döşemesi",
+ "kisi": "23 yaş, kalıp yardımcısı",
+ "ilkBakis": "Döşeme kalıbının ortası sarkmış, iki dikme yay gibi bükülmüş. Üstte iki kişi beton yayıyor, altta iki kişi var. Pompa hâlâ basıyor.",
+ "sahne": "kalip_acilmasi",
+ "baslangicBar": 56,
+ "ekip": 5,
+ "hedefSure": 200,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "coktu_",
+     "yika2"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "pompa",
+     "alt",
+     "ust"
+    ]
+   },
+   "saniyede": 0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "pompa"
+    ]
+   },
+   "saniyede": 0.12
+  },
+  {
+   "saniyede": 0.27
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "sayim",
+   "ad": "Sayım",
+   "simge": "ekip",
+   "taraf": "SOL"
+  },
+  {
+   "id": "destek",
+   "ad": "Kalıp",
+   "simge": "kurtarma",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "duduk",
+   "ad": "Düdük",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "goz",
+   "ad": "Göz yıkama şişesi",
+   "onerilen": true
+  },
+  {
+   "id": "liste",
+   "ad": "Personel listesi",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  },
+  {
+   "id": "fener",
+   "ad": "El feneri"
+  },
+  {
+   "id": "halat",
+   "ad": "Emniyet halatı"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "sarkma",
+   "ad": "Sarkma",
+   "birim": "cm",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "coktu_"
+      ]
+     },
+     "metin": "Çöktü"
+    },
+    {
+     "kosul": {
+      "barAlt": 40
+     },
+     "metin": "42"
+    },
+    {
+     "metin": "35"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "İşçi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "yika2"
+      ]
+     },
+     "metin": "Daha iyi görüyor"
+    },
+    {
+     "metin": "Gözünü açamıyor"
+    }
+   ]
+  },
+  {
+   "id": "sayi",
+   "ad": "Eksik kişi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sayildi"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "pompa",
+   "ad": "Pompayı durdur",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Pompacı basmayı kesti, hortum kalıptan uzaklaştırıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "pompa"
+    ]
+   },
+   "gerekce": "Her saniye tonlarca yeni yük biniyor. Yükü kesmeden hiçbir önlem işe yaramaz.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "telsiz",
+   "bolge": "doseme"
+  },
+  {
+   "id": "alt",
+   "ad": "Döşemenin altını boşalt",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Düdük çalındı. Alttaki iki kişi dışarı çıktı, gözüne beton sıçrayan işçi yanında."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "alt"
+    ]
+   },
+   "gerekce": "Bükülen dikme uyarı vermeden kırılır. Altında kimse kalmamalı.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "duduk",
+   "bolge": "dikme"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Çökme alanının dışında dur",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Döşemenin kenar çizgisinden uzaktasın, açık havadasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Pompa durdu ve alt boşaldı. Döşemenin altına girmeden yönet.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "ust",
+   "ad": "Üsttekileri sağlam taraftan indir",
+   "grup": "saha",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "İki kişi vibratörü bırakıp kolonların olduğu taraftan merdivene geçti."
+    }
+   ],
+   "etki": {
+    "bar": 7,
+    "ekle": [
+     "ust"
+    ]
+   },
+   "gerekce": "Üstteki ağırlık ve titreşim çökmeyi hızlandırır. Sarkan orta bölümden geçilmez.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "doseme"
+  },
+  {
+   "id": "yika",
+   "ad": "Gözünü bol temiz suyla yıkamaya başla",
+   "grup": "kisi",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Göz kapağı açık tutuluyor, su içten dışa akıtılıyor. Yıkama kesintisiz sürüyor."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "yika"
+    ]
+   },
+   "gerekce": "Taze beton güçlü bazdır ve gözü yakmayı sürdürür. Yıkama sağlık ekibi gelene kadar kesilmez.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "goz",
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc"
+   ]
+  },
+  {
+   "id": "serit",
+   "ad": "Çevreyi geniş şeritle kapat",
+   "grup": "saha",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Döşemenin altı ve kenarı kapatıldı, giriş noktalarına birer kişi kondu."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "serit"
+    ]
+   },
+   "gerekce": "Çöken döşeme kenarlara doğru da savrulur.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "serit"
+  },
+  {
+   "id": "sayim",
+   "ad": "Döküm ekibini say",
+   "grup": "sayim",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yedi kişi de dışarıda. Altta kimse yok."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "sayildi"
+    ]
+   },
+   "gerekce": "Altta borunun arkasında kalan biri görünmeyebilir.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "liste",
+   "olcumler": [
+    "sayi"
+   ]
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: göze beton kaçtı, çökme tehlikesi var",
+   "grup": "bildir",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Göz yaralanması ve çökme tehlikesi bildirildi. Yıkamayı kesmemeniz söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Beton yanığı görmeyi kalıcı olarak bozabilir. Göz hekimi görmelidir.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "sef",
+   "ad": "Statik sorumlusunu ve kalıp ustabaşını çağır",
+   "grup": "bildir",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Proje sorumlusu yolda. Gelene kadar kimse yaklaşmayacak."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "sef"
+    ]
+   },
+   "gerekce": "Boşaltma ve destekleme kararını hesabı bilen kişi verir.",
+   "zorunlu": true,
+   "sira": 6
+  },
+  {
+   "id": "izle",
+   "ad": "Uzaktan izle, sarkmayı not et",
+   "grup": "destek",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Karşı duvardaki işarete göre orta bölüm inmeyi sürdürüyor."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "izle"
+    ]
+   },
+   "gerekce": "Hareket hızlanıyorsa tehlike alanı büyütülür.",
+   "zorunlu": true,
+   "sira": 7,
+   "bolge": "dikme",
+   "kosul": {
+    "hepsi": [
+     "alt",
+     "ust"
+    ]
+   },
+   "kosulMesaj": "Önce altı ve üstü boşalt.",
+   "olcumler": [
+    "sarkma"
+   ]
+  },
+  {
+   "id": "devam",
+   "ad": "Göz yıkamayı sürdür, sağlık ekibine teslim et",
+   "grup": "kisi",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Su kesilmeden ambulansa geçirildi. Sıçrayan betonun ne zaman geldiği söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "yika2"
+    ]
+   },
+   "gerekce": "Rahatlasa bile yıkama yolda da sürer.",
+   "zorunlu": true,
+   "sira": 8,
+   "bolge": "isci",
+   "kosul": {
+    "gecen": {
+     "yika": 40
+    },
+    "hepsi": [
+     "yika",
+     "bildirildi"
+    ]
+   },
+   "kosulMesaj": "Yıkama henüz yeterince sürmedi, sağlık ekibi yolda."
+  },
+  {
+   "id": "oyku",
+   "ad": "Kalıp ustasına neyin değiştiğini sor",
+   "grup": "oyku",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Dikme yetmeyince araları açmışlar. İkisi eskiden bükülüp düzeltilmiş. Döküm öncesi kontrol yapılmamış."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Aynı kalıp düzeni yan blokta da kurulu olabilir.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Bütün dökümleri durdur, tutanak tut",
+   "grup": "onlem",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Diğer blokta da döküm durdu. Kolluğa haber verildi, SGK bildirimi başlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kalıplar projeye göre denetlenmeden yeni döküm yapılmaz.",
+   "zorunlu": true,
+   "sira": 9,
+   "kosul": {
+    "hepsi": [
+     "alt",
+     "ust"
+    ]
+   },
+   "kosulMesaj": "Önce herkes güvende olmalı."
+  },
+  {
+   "id": "dikme",
+   "ad": "Altına girip yeni dikme çak",
+   "grup": "destek",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bükülmüş dikmelerin altına giren kişi çökmede kaçamaz.",
+   "zararEtki": {
+    "bar": -30
+   },
+   "bolge": "dikme",
+   "kosul": {
+    "hicbiri": [
+     "coktu_"
+    ]
+   },
+   "kosulMesaj": "Döşeme çöktü."
+  },
+  {
+   "id": "bitir",
+   "ad": "\"Az kaldı, dökümü bitirelim\"",
+   "grup": "destek",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Eklenen her kova çökmeyi yaklaştırır.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "bolge": "doseme",
+   "kosul": {
+    "hicbiri": [
+     "coktu_"
+    ]
+   },
+   "kosulMesaj": "Döşeme çöktü."
+  },
+  {
+   "id": "kurek",
+   "ad": "Üste çıkıp betonu kürekle al",
+   "grup": "destek",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Çökmek üzere olan döşemeye yeni ağırlık bindirirsin.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "kosul": {
+    "hicbiri": [
+     "coktu_"
+    ]
+   },
+   "kosulMesaj": "Döşeme çöktü."
+  },
+  {
+   "id": "ovala",
+   "ad": "Gözünü bezle silip ovala",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kum ve çimento taneleri gözün saydam tabakasını çizer.",
+   "zararEtki": {
+    "bar": -12
+   },
+   "bolge": "isci"
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "coktu",
+   "kosul": {
+    "gecen": {
+     "izle": 12
+    },
+    "hepsi": [
+     "izle"
+    ]
+   },
+   "metin": "Orta bölüm büyük bir gürültüyle çöktü! Altında ve üstünde kimse yoktu.",
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "coktu_"
+    ]
+   }
+  },
+  {
+   "id": "dikme_",
+   "kosul": {
+    "sureMin": 20,
+    "hicbiri": [
+     "alt"
+    ]
+   },
+   "metin": "Bir dikme fırladı, alttaki işçinin omzunu sıyırdı!",
+   "etki": {
+    "bar": -15,
+    "ekip": -1
+   }
+  },
+  {
+   "id": "sarkma",
+   "kosul": {
+    "sureMin": 45,
+    "hicbiri": [
+     "ust"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Döşeme bir karış daha indi, üsttekiler sendeledi!",
+   "etki": {
+    "bar": -9
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Yeni döküm için hangisi şart?",
+  "aciklama": "Ustanın anlattığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Bükülen dikmeleri doğrultup kullanmak",
+    "aciklama": "Bir kez bükülen dikme taşıma gücünü yitirir."
+   },
+   {
+    "id": "dogru",
+    "metin": "Hesabı yapılmış kalıp projesi; döküm öncesi, sırası ve sonrası kontrol",
+    "dogru": true,
+    "aciklama": "Dikme aralığı projeye uyar, hasarlı dikme kullanılmaz. Döküm boyunca kalıp dışarıdan izlenir."
+   },
+   {
+    "id": "y0",
+    "metin": "Betonu daha yavaş dökmek",
+    "aciklama": "Yavaş dökmek eksik dikmenin yerini tutmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Altına bir kişi koyup izletmek",
+    "aciklama": "Tehlikenin altına insan konmaz. İzleme dışarıdan yapılır."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "OSHA 1926.703: kalıp iskelesi döküm öncesi, sırası ve sonrasında kontrol edilir, hasarlı dikme kullanılmaz. Çimento güvenlik bilgi formları: göz hemen bol suyla, uzun süre yıkanır ve hekime gidilir. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

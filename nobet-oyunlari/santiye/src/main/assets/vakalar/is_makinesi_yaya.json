@@ -1,0 +1,612 @@
+{
+ "id": "is_makinesi_yaya",
+ "surum": 1,
+ "baslik": "Ekskavatör geri gelirken çarptı",
+ "kategori": "İş makinesi",
+ "anons": "\"Ekskavatör geri geldi, Yusuf'a çarptı! Operatör görmemiş!\"",
+ "yer": "Altyapı şantiyesi, kazı alanı",
+ "kisi": "45 yaş, düz işçi",
+ "ilkBakis": "İşçi ekskavatörün arkasında sırtüstü yatıyor, bacağı kanıyor, bareti yana düşmüş. Makinenin motoru çalışıyor, arka ışıkları yanık. Arkadaşı onu kaldırmaya çalışıyor.",
+ "sahne": "is_makinesi_yaya",
+ "baslangicBar": 53,
+ "ekip": 4,
+ "hedefSure": 190,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "basi",
+     "sabit",
+     "ortulu"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "basi"
+    ]
+   },
+   "saniyede": 0.09
+  },
+  {
+   "saniyede": 0.24
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "takoz",
+   "ad": "Tekerlek ve palet takozu",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "bandaj",
+   "ad": "Baskı bandajı",
+   "onerilen": true
+  },
+  {
+   "id": "folyo",
+   "ad": "Isı battaniyesi",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  },
+  {
+   "id": "fener",
+   "ad": "El feneri"
+  },
+  {
+   "id": "halat",
+   "ad": "Emniyet halatı"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "Uykulu"
+    },
+    {
+     "metin": "Açık, ağrılı"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "ortulu"
+      ]
+     },
+     "metin": "20"
+    },
+    {
+     "kosul": {
+      "barAlt": 40
+     },
+     "metin": "30"
+    },
+    {
+     "metin": "24"
+    }
+   ]
+  },
+  {
+   "id": "kan",
+   "ad": "Kanama",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "basi"
+      ]
+     },
+     "metin": "Durdu"
+    },
+    {
+     "metin": "Sürüyor"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "dur",
+   "ad": "Operatörün gözüne bakıp \"dur\" işareti ver, kontağı kapattır",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Operatör seni gördü, kepçeyi yere indirdi, motoru kapattı ve anahtarı aldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dur"
+    ]
+   },
+   "gerekce": "Operatör işçiyi görmüyor. Motor çalıştıkça makine yeniden hareket edebilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "makine"
+  },
+  {
+   "id": "takoz",
+   "ad": "Takoz koy, çevreyi kapat",
+   "grup": "saha",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Paletlere takoz kondu, kamyon yolu kesildi, şerit çekildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "takoz"
+    ]
+   },
+   "gerekce": "Duran makine eğimde kayabilir. Arkadan gelen kamyonlar da olayı bilmiyor.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "takoz"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Makine tarafından değil, yandan yaklaş",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "İşçinin yanında diz çöktün. Makine ile arandan kimse geçmiyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Makine kapalı ve takozlu. Yaklaşabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "kaldirma",
+   "ad": "Arkadaşını durdur, işçiyi yerinde tut",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı bıraktı. İşçi düz yatıyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "birakti"
+    ]
+   },
+   "gerekce": "Ezilen kişide kalça ve omurga kırığı olabilir. Kaldırmak iç kanamayı artırır.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci"
+  },
+  {
+   "id": "basi",
+   "ad": "Kanayan yere sıkıca bastır, bandaj sar",
+   "grup": "ilk",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Baldırdaki yaraya bastırıldı ve baskı bandajı sarıldı. Kanama durdu."
+    }
+   ],
+   "etki": {
+    "bar": 9,
+    "ekle": [
+     "basi"
+    ]
+   },
+   "gerekce": "Ağır kanama en hızlı öldüren yaralanmadır. Doğrudan baskı ilk yapılacak iştir.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "bandaj",
+   "bolge": "isci",
+   "olcumler": [
+    "kan"
+   ]
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: iş makinesi çarptı, ezilme olabilir",
+   "grup": "bildir",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Makine türü, bacakta kanama ve ezilme ihtimali söylendi. Ambulans yolda."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Ezilme bilgisi doğru ekibin ve hastanenin seçilmesini sağlar.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "sabit",
+   "ad": "Başını sabit tut, konuştur",
+   "grup": "kisi",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Başı ortada tutuluyor. \"Kalçam çok ağrıyor\" diyor, adını ve günü biliyor."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "sabit"
+    ]
+   },
+   "gerekce": "Çarpmada boyun da etkilenir. Yanıtların bozulması beyin kanamasının ilk işareti olabilir.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "ort",
+   "ad": "Isı battaniyesiyle ört",
+   "grup": "ilk",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Üstü örtüldü. Bacağı ve kalçası oynatılmadı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "ortulu"
+    ]
+   },
+   "gerekce": "Kan kaybeden kişi soğudukça kanı daha zor pıhtılaşır.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "folyo",
+   "bolge": "isci"
+  },
+  {
+   "id": "operator",
+   "ad": "Operatörü makineden uzaklaştır, yanına birini ver",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Operatör titriyor. \"Aynada yoktu, manevracı da yoktu\" diyor. Bir arkadaşı yanında oturuyor."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "operator"
+    ]
+   },
+   "gerekce": "Sarsılmış kişi makine kullanmaz ve yalnız bırakılmaz. Olayı ilk ağızdan o anlatır.",
+   "zorunlu": true,
+   "sira": 6
+  },
+  {
+   "id": "karsila",
+   "ad": "Ambulansı sahaya sokup teslim et",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kapıdan alınıp en kısa yoldan getirildi. Çarpma şekli ve kanama süresi anlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "teslim_"
+    ]
+   },
+   "gerekce": "Büyük şantiyede ambulansın yolu bulması dakikalar alabilir.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "gecen": {
+     "bildirildi": 60
+    },
+    "hepsi": [
+     "bildirildi"
+    ]
+   },
+   "kosulMesaj": "Ambulans henüz gelmedi."
+  },
+  {
+   "id": "oyku",
+   "ad": "Yaya yolunu ve manevracıyı sor",
+   "grup": "oyku",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Yaya yolu sabah malzeme yığılınca kapanmış. Geri görüş kamerası bozukmuş, manevracı başka yere gönderilmiş."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Kaza tek bir dalgınlıkla değil, üç eksik önlemle oldu.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Makine trafiğini durdur, yeri koru",
+   "grup": "onlem",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Bütün makineler park edildi. Makinenin yeri değiştirilmedi, kolluğa haber verildi."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "İnceleme için olay yeri korunur. Yollar ayrılmadan trafik açılmaz.",
+   "zorunlu": true,
+   "sira": 8,
+   "kosul": {
+    "hepsi": [
+     "basi",
+     "bildirildi"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyla ilgilen."
+  },
+  {
+   "id": "ileri",
+   "ad": "Makineyi biraz ileri aldır",
+   "grup": "saha",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Operatör yaralıyı görmüyor, palet yön değiştirirken onu ezebilir. Delil de bozulur.",
+   "zararEtki": {
+    "bar": -28
+   },
+   "bolge": "makine",
+   "disarida": true
+  },
+  {
+   "id": "kaldir",
+   "ad": "Koluna girip ayağa kaldır",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kalça kırığı varsa damarları keser, iç kanama hızlanır.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "araba",
+   "ad": "Kamyonete koyup hastaneye götür",
+   "grup": "kisi",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Omurgası korunmadan sarsılır, yolda kötüleşirse kimse müdahale edemez.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "su",
+   "ad": "Su ve ağrı kesici ver",
+   "grup": "ilk",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Ameliyat gerekebilir, ağızdan bir şey verilmez.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "bolge": "isci"
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "geri",
+   "kosul": {
+    "sureMin": 18,
+    "hicbiri": [
+     "dur"
+    ]
+   },
+   "metin": "Makine yeniden kıpırdadı, bir metre daha geri geldi!",
+   "etki": {
+    "bar": -12
+   }
+  },
+  {
+   "id": "kamyon",
+   "kosul": {
+    "sureMin": 32,
+    "hicbiri": [
+     "takoz"
+    ]
+   },
+   "metin": "Arkadan gelen kamyon olay yerine daldı, son anda durdu!",
+   "etki": {
+    "bar": -8
+   }
+  },
+  {
+   "id": "solgun",
+   "kosul": {
+    "sureMin": 50,
+    "hicbiri": [
+     "basi"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Yüzü soldu, terliyor. Kan kaybediyor!",
+   "etki": {
+    "bar": -9
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Makinelerin yeniden çalışması için hangisi şart?",
+  "aciklama": "Üç eksik önlemi hatırla.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Operatörün değiştirilmesi",
+    "aciklama": "Kör nokta ve kapalı yaya yolu yeni operatörle de aynı kalır."
+   },
+   {
+    "id": "dogru",
+    "metin": "Yaya ve makine yolu ayrılmış, manevracı görevde, geri uyarısı ve kamera çalışıyor",
+    "dogru": true,
+    "aciklama": "En güçlü önlem insanı makineden ayırmaktır. Operatör manevracıyı göremezse hemen durur."
+   },
+   {
+    "id": "y0",
+    "metin": "İşçilere daha parlak yelek verilmesi",
+    "aciklama": "Yelek kör noktadaki kişiyi göstermez."
+   },
+   {
+    "id": "y1",
+    "metin": "Operatörün korna çalarak geri gelmesi",
+    "aciklama": "Gürültülü sahada korna duyulmayabilir. Tek başına yetmez."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "OSHA Preventing Backovers: arkası görünmeyen araçta geri uyarısı ya da manevracı; NIOSH: manevracıyla bağ kopunca dur, iç trafik planı yap. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

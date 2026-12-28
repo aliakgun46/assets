@@ -1,0 +1,646 @@
+{
+ "id": "elektrik_carpmasi",
+ "surum": 1,
+ "baslik": "Taşlama yaparken çarpıldı",
+ "kategori": "Elektrik",
+ "anons": "\"Emre'yi elektrik çarptı, yerde yatıyor, kımıldamıyor!\"",
+ "yer": "Kaba inşaat, zemin kat",
+ "kisi": "27 yaş, demir ustası",
+ "ilkBakis": "İşçi ıslak zeminde sırtüstü yatıyor. Elinin yanında soyulmuş kablolu taşlama var, kablo hâlâ panoya bağlı. Arkadaşı elini uzatmış, tutmak üzere.",
+ "sahne": "elektrik_carpmasi",
+ "baslangicBar": 50,
+ "ekip": 3,
+ "hedefSure": 190,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "dondu"
+    ]
+   },
+   "saniyede": -0.08
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "oed"
+    ]
+   },
+   "saniyede": -0.02
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "kpr"
+    ]
+   },
+   "saniyede": 0.06
+  },
+  {
+   "saniyede": 0.24
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "enerji",
+   "ad": "Enerji, vana",
+   "simge": "simsek",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "kilit",
+   "ad": "Kilitleme ve etiketleme seti",
+   "onerilen": true
+  },
+  {
+   "id": "oed",
+   "ad": "Otomatik şok cihazı (OED)",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "battaniye",
+   "ad": "Yangın battaniyesi",
+   "onerilen": true
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "eldiven",
+   "ad": "Yalıtkan eldiven"
+  },
+  {
+   "id": "fener",
+   "ad": "El feneri"
+  },
+  {
+   "id": "su",
+   "ad": "Su hortumu"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "dondu"
+      ]
+     },
+     "metin": "Gözleri açık"
+    },
+    {
+     "metin": "Yanıt yok"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "dondu"
+      ]
+     },
+     "metin": "14"
+    },
+    {
+     "metin": "Yok"
+    }
+   ]
+  },
+  {
+   "id": "gerilim",
+   "ad": "Gerilim",
+   "birim": "V",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "kesik"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "230"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "dokunma",
+   "ad": "\"Dokunma!\" diye bağır, herkesi durdur",
+   "grup": "saha",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı elini çekti. Islak zemine kimse basmıyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dokunma"
+    ]
+   },
+   "gerekce": "Akım sürerken dokunan kişi de çarpılır. Kurtarmaya gelen ikinci kazazede olur.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı."
+  },
+  {
+   "id": "kes",
+   "ad": "Panodan elektriği kes",
+   "grup": "enerji",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Ana şalter indirildi. Lambalar söndü, taşlamanın kablosu gerilimsiz."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kesik"
+    ]
+   },
+   "gerekce": "Güvenli tek yol enerjiyi kaynağından kesmektir. Taşlamanın düğmesi yetmez.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "pano",
+   "olcumler": [
+    "gerilim"
+   ]
+  },
+  {
+   "id": "yaklas",
+   "ad": "Enerjinin kesildiğinden emin ol, yaklaş",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Pano kapalı, gösterge ışıkları sönük. İşçinin yanına diz çöktün."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Elektrik kesildi. Artık dokunabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara, telefonu hoparlöre al",
+   "grup": "bildir",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Elektrik çarpması, bilinç kapalı denildi. Ambulans yola çıktı, görevli hatta kalıyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Kalp durduysa her dakika önemlidir. Hoparlör ellerini serbest bırakır.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "bak",
+   "ad": "Yanıtına ve solunumuna bak",
+   "grup": "kisi",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Omzuna dokundun, yanıt yok. Göğsü kalkmıyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "Yanıt yok ve normal soluk yoksa kalp masajı gerekir. Bakmak 10 saniyeyi geçmemeli.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "kpr",
+   "ad": "Kalp masajına başla: 30 bası, 2 soluk",
+   "grup": "ilk",
+   "sure": 16,
+   "sonuc": [
+    {
+     "metin": "Göğüs ortasına sert ve hızlı basılıyor, dakikada 100-120. İkinci kişi değişmek için hazır."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "kpr"
+    ]
+   },
+   "gerekce": "Elektrik kalbin ritmini bozar. Masaj beyne kan göndermeyi sürdürür.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "dondu"
+    ],
+    "hepsi": [
+     "bakildi"
+    ]
+   },
+   "kosulMesaj": "Önce yanıt ve solunuma bak."
+  },
+  {
+   "id": "oed",
+   "ad": "OED'yi aç, sesli yönergeyi izle",
+   "grup": "ilk",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Göğüs kurulandı, pedler yapıştırıldı. Cihaz şok önerdi, kimse dokunmazken şok verildi. Masaj sürüyor."
+    }
+   ],
+   "etki": {
+    "bar": 10,
+    "ekle": [
+     "oed"
+    ]
+   },
+   "gerekce": "Ritmi yalnız şok düzeltebilir. Islak göğüs kurulanır, şok anında kimse dokunmaz.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "oed",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "kpr"
+    ]
+   },
+   "kosulMesaj": "Önce kalp masajına başla."
+  },
+  {
+   "id": "kilit",
+   "ad": "Panoyu kilitle, etiket as",
+   "grup": "enerji",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Şalter kilitlendi. Etikette adın ve \"kaza var, açma\" yazıyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kilit"
+    ]
+   },
+   "gerekce": "Karanlıkta kalan biri şalteri yeniden kaldırabilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "kilit",
+   "bolge": "pano"
+  },
+  {
+   "id": "yan",
+   "ad": "Soluyorsa yan yatır, izle",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yan pozisyonda, soluyor. Elindeki küçük yanık temiz bezle örtüldü."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "yan"
+    ]
+   },
+   "gerekce": "Bilinci tam açılmayan kişinin havayolu korunur. Ritim yeniden bozulabilir, yanından ayrılma.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "ilkyardim",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "dondu"
+    ]
+   },
+   "kosulMesaj": "Henüz kendiliğinden solumuyor. Masajı sürdür."
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşına ne olduğunu sor",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kablo dün ezilmiş, bantla sarmışlar. Pano kaçak akım rölesi sürekli attığı için devre dışı bırakılmış."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Aynı pano ve aynı kablo bir sonraki kişiyi de çarpar.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Panoyu ve aletleri kullanımdan çek",
+   "grup": "onlem",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Hasarlı kablo kesildi, bütün uzatmalar toplandı. Kolluğa haber verildi, SGK bildirimi başlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Elektrikçi kontrol edip ölçmeden panoya enerji verilmez.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "hepsi": [
+     "dondu"
+    ]
+   },
+   "kosulMesaj": "Önce işçiyle ilgilen."
+  },
+  {
+   "id": "tahta",
+   "ad": "Tahtayla kabloyu it",
+   "grup": "enerji",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Islak ortamda tahta da akımı iletebilir. Şalter birkaç adım ötede, önce onu indir.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "disarida": true,
+   "bolge": "kablo",
+   "kosul": {
+    "hicbiri": [
+     "kesik"
+    ]
+   },
+   "kosulMesaj": "Elektrik zaten kesik."
+  },
+  {
+   "id": "cek",
+   "ad": "Ayağından tutup kuru yere çek",
+   "grup": "kisi",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Akım sürerken dokunursan sen de çarpılırsın.",
+   "zararEtki": {
+    "bar": -30
+   },
+   "disarida": true,
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "kesik"
+    ]
+   },
+   "kosulMesaj": "Elektrik kesik. Şimdi solunumuna bakmak daha önemli."
+  },
+  {
+   "id": "su",
+   "ad": "Yüzüne su dök, tokat at",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kalbi duran kişiyi uyandırmaz, masaj için gereken süreyi harcar.",
+   "zararEtki": {
+    "bar": -12
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "dondu"
+    ]
+   },
+   "kosulMesaj": "İşçi zaten uyandı."
+  },
+  {
+   "id": "ac",
+   "ad": "Işık için elektriği geri ver",
+   "grup": "enerji",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kablo hâlâ işçinin yanında ve su içinde. Herkes yeniden tehlikeye girer.",
+   "zararEtki": {
+    "bar": -24
+   },
+   "bolge": "pano",
+   "kosul": {
+    "hepsi": [
+     "kesik"
+    ]
+   },
+   "kosulMesaj": "Elektrik hâlâ açık."
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "donus",
+   "kosul": {
+    "gecen": {
+     "oed": 22
+    },
+    "hepsi": [
+     "oed"
+    ]
+   },
+   "metin": "Öksürdü, göğsü kalkıyor! Kendiliğinden soluyor.",
+   "etki": {
+    "bar": 14,
+    "ekle": [
+     "dondu"
+    ]
+   }
+  },
+  {
+   "id": "ikinci",
+   "kosul": {
+    "sureMin": 14,
+    "hicbiri": [
+     "dokunma",
+     "kesik"
+    ]
+   },
+   "metin": "Arkadaşı dayanamayıp koluna dokundu, geri fırladı!",
+   "etki": {
+    "bar": -16,
+    "ekip": -1
+   }
+  },
+  {
+   "id": "yorgun",
+   "kosul": {
+    "hicbiri": [
+     "dondu"
+    ],
+    "gecen": {
+     "kpr": 60
+    },
+    "hepsi": [
+     "kpr"
+    ]
+   },
+   "metin": "Masaj yapan yoruldu, bası yüzeyselleşti. Kişi değişti.",
+   "etki": {
+    "bar": -2
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Panoya yeniden enerji vermek için hangisi şart?",
+  "aciklama": "Arkadaşının kablo ve röle için söylediğini hatırla.",
+  "secenekler": [
+   {
+    "id": "y1",
+    "metin": "İşçilere lastik çizme verilmesi",
+    "aciklama": "Çizme tek başına korumaz. Tehlike kaynağında giderilir."
+   },
+   {
+    "id": "y2",
+    "metin": "Zeminin kuruması",
+    "aciklama": "Hasarlı kablo kuru zeminde de çarpar."
+   },
+   {
+    "id": "dogru",
+    "metin": "Kaçak akım rölesi çalışıyor, kablolar sağlam, elektrikçi ölçüp onayladı",
+    "dogru": true,
+    "aciklama": "Röle insanı koruyan son engeldir. Sürekli atıyorsa arıza vardır, devre dışı bırakılmaz."
+   },
+   {
+    "id": "y0",
+    "metin": "Kablonun daha kalın bantla sarılması",
+    "aciklama": "Bant yalıtımın yerini tutmaz. Hasarlı kablo değiştirilir."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "ERC 2021 temel yaşam desteği; HSE elektrik çarpması ilk yardım posteri: önce enerjiyi kes, sonra dokun. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

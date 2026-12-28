@@ -49,7 +49,7 @@ class IcerikTest {
     }
 
     @Test fun `vakalar var ve simgeler tanimli`() {
-        assertEquals(3, vakalar.size)
+        assertEquals(10, vakalar.size)
         vakalar.forEach { v -> v.gruplar.forEach { assertTrue("${v.id} ${it.simge}", com.nobet.arayuz.simgeVar(it.simge)) } }
     }
 

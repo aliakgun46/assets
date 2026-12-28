@@ -1,0 +1,650 @@
+{
+ "id": "iskele_cokmesi",
+ "surum": 1,
+ "baslik": "Cephe iskelesi çöktü",
+ "kategori": "Yükseklik",
+ "anons": "\"İskele çöktü! Hasan aşağıda, bacağı kalasların altında!\"",
+ "yer": "Konut şantiyesi, arka cephe",
+ "kisi": "41 yaş, sıva ustası",
+ "ilkBakis": "İskelenin alt bölümü yığılmış, üst bölümü duvara yaslanıp eğilmiş, gıcırdıyor. İşçi sırtüstü yatıyor, bacağının üstünde kalas ve boru var. Arkadaşı yanına koşmuş.",
+ "sahne": "iskele_cokmesi",
+ "baslangicBar": 55,
+ "ekip": 4,
+ "hedefSure": 290,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "itfaiye"
+    ]
+   },
+   "saniyede": 0.02
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "durdu",
+     "uzak"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "saniyede": 0.23
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "sayim",
+   "ad": "Sayım",
+   "simge": "ekip",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kurtarma",
+   "ad": "Kurtarma",
+   "simge": "kurtarma",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "battaniye",
+   "ad": "Yangın battaniyesi",
+   "onerilen": true
+  },
+  {
+   "id": "liste",
+   "ad": "Personel listesi",
+   "onerilen": true
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon",
+   "onerilen": true
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  },
+  {
+   "id": "halat",
+   "ad": "Emniyet halatı"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "Uykulu"
+    },
+    {
+     "metin": "Açık"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "cikti"
+      ]
+     },
+     "metin": "18"
+    },
+    {
+     "kosul": {
+      "barAlt": 40
+     },
+     "metin": "28"
+    },
+    {
+     "metin": "22"
+    }
+   ]
+  },
+  {
+   "id": "sayi",
+   "ad": "Eksik kişi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sayildi"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "durdur",
+   "ad": "Cephedeki bütün işi durdur, iskeledekileri indir",
+   "grup": "saha",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Cephede iş durdu. Yan bölümdeki iki işçi bina içinden indi, iskeleye kimse çıkmıyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Üstteki her hareket ve yük ayakta kalan bölümü de çökertebilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "megafon",
+   "bolge": "iskele"
+  },
+  {
+   "id": "uzak",
+   "ad": "Eğik iskelenin altını boşalt, şerit çek",
+   "grup": "saha",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı geri çekildi. Eğik bölümün düşebileceği alan şeritle kapatıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "uzak"
+    ]
+   },
+   "gerekce": "Yardıma koşanlar ikinci çökmenin altında kalabilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "serit"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Eğik bölümün düşme alanı dışından yaklaş",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "İşçinin baş tarafındasın. Eğik bölüm senden uzağa bakıyor, gözün onda."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "İş durdu ve alan boşaldı. Düşme alanına girmeden yaklaş.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: iskele çöktü, yaralı ve sıkışan var",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Adres, bir kişinin bacağının sıkıştığı ve iskelenin ikinci kez çökebileceği söylendi. İtfaiye ve ambulans yola çıktı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Sıkışan kişiyi çıkarmak ve dengesiz iskeleyi desteklemek donanımlı ekibin işidir.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "sabit",
+   "ad": "Kıpırdamamasını söyle, başını sabit tut",
+   "grup": "kisi",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "\"Sırtım ağrıyor, ayağımı hissediyorum.\" Bilinci açık. Başı iki elle ortada tutuluyor."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "sabit"
+    ]
+   },
+   "gerekce": "Yüksekten düşen kişide omurga yaralanması olabilir. Gereksiz her hareket zarar verir.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "kanama",
+   "ad": "Görünen kanama var mı bak",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Dizinin altında sızıntı var, temiz bezle bastırıldı. Fışkıran kanama yok."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kanama"
+    ]
+   },
+   "gerekce": "Ağır kanama dakikalar içinde öldürür. Önce o aranır.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "ilkyardim",
+   "bolge": "isci"
+  },
+  {
+   "id": "sayim",
+   "ad": "Yığının altında başka biri var mı, say",
+   "grup": "sayim",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "İskelede üç kişi çalışıyormuş. İkisi burada, biri malzeme almaya inmiş. Eksik yok."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "sayildi"
+    ]
+   },
+   "gerekce": "Yığın altındaki ikinci kişi ses vermeyebilir. Yalnız sayım gösterir.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "liste",
+   "olcumler": [
+    "sayi"
+   ]
+  },
+  {
+   "id": "ort",
+   "ad": "Üstünü ört, konuşmayı sürdür",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Battaniye örtüldü. İşçi sorulara yanıt veriyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "ortulu"
+    ]
+   },
+   "gerekce": "Yaralı kişi yerde hızla ısı kaybeder. Konuşmak bilincin izlenmesini sağlar.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "battaniye",
+   "bolge": "isci"
+  },
+  {
+   "id": "karsila",
+   "ad": "İtfaiyeyi karşıla, tehlikeyi anlat",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Eğik bölüm, bağlantısı kopan noktalar ve sıkışan bacak gösterildi. Ekip iskeleyi bağlayıp kalasları kaldırıyor."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "itfaiye"
+    ]
+   },
+   "gerekce": "Ekip neyin düşebileceğini bilirse güvenli başlar.",
+   "zorunlu": true,
+   "sira": 6,
+   "kosul": {
+    "gecen": {
+     "bildirildi": 70
+    },
+    "hepsi": [
+     "bildirildi"
+    ]
+   },
+   "kosulMesaj": "İtfaiye henüz gelmedi. Bu arada diğer adımları tamamla."
+  },
+  {
+   "id": "oyku",
+   "ad": "Ustaya iskelede ne değiştiğini sor",
+   "grup": "oyku",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Dün malzeme çekmek için iki duvar bağlantısını sökmüşler, geri takmamışlar. Bugün üst kata iki palet tuğla koymuşlar."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Çökmenin nedeni diğer cephedeki iskelede de olabilir.",
+   "zorunlu": true
+  },
+  {
+   "id": "teslim",
+   "ad": "Sağlık ekibine düşme yüksekliğini ve süreyi anlat",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yaklaşık 4 metre, sırt ağrısı, bacağı 5 dakikaya yakın sıkışmış. Ekip sırt tahtasıyla aldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "ilkyardim"
+    ]
+   },
+   "gerekce": "Yükseklik ve sıkışma süresi hastanedeki tedaviyi değiştirir.",
+   "zorunlu": true,
+   "sira": 7,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi henüz çıkarılmadı."
+  },
+  {
+   "id": "kapat",
+   "ad": "Sahadaki bütün iskeleleri kullanıma kapat",
+   "grup": "onlem",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kontrol edilene kadar bütün iskelelere \"kullanılamaz\" etiketi asıldı. Kolluğa haber verildi, SGK bildirimi başlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Aynı ekip aynı hatayı başka cephede de yapmış olabilir.",
+   "zorunlu": true,
+   "sira": 8,
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "Önce işçinin çıkarılması gerekir."
+  },
+  {
+   "id": "cek",
+   "ad": "Kollarından tutup yığından çek",
+   "grup": "kurtarma",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Omurga yaralanması varsa felce yol açabilir, sıkışan bacağı da parçalar.",
+   "zararEtki": {
+    "bar": -24
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi çıkarıldı."
+  },
+  {
+   "id": "sok",
+   "ad": "Yığındaki boruları söküp kaldır",
+   "grup": "kurtarma",
+   "sure": 11,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yığını tutan boru çekilince üst bölüm senin ve işçinin üstüne iner.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "bolge": "yigin",
+   "kosul": {
+    "hicbiri": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "Yığın ekip tarafından kaldırıldı."
+  },
+  {
+   "id": "tirman",
+   "ad": "Eğik iskeleye çıkıp bağla",
+   "grup": "kurtarma",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Taşıyıcı bağlantıları kopmuş iskele senin ağırlığınla çöker.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "bolge": "iskele"
+  },
+  {
+   "id": "kaldir",
+   "ad": "Ayağa kaldırıp yürütmeyi dene",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Düşme sonrası ayağa kaldırmak omurga ve kalça yaralanmasını ağırlaştırır.",
+   "zararEtki": {
+    "bar": -16
+   },
+   "bolge": "isci"
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "gicirti",
+   "kosul": {
+    "sureMin": 50,
+    "hicbiri": [
+     "itfaiye"
+    ],
+    "hepsi": [
+     "uzak"
+    ]
+   },
+   "metin": "Eğik bölümden bir boru düştü. Alan boş olduğu için kimse yaralanmadı.",
+   "olasilik": 0.7,
+   "etki": {
+    "bar": -2
+   }
+  },
+  {
+   "id": "ikinci",
+   "kosul": {
+    "sureMin": 30,
+    "hicbiri": [
+     "uzak"
+    ]
+   },
+   "metin": "Üst bölüm biraz daha kaydı, arkadaşının omzuna kalas çarptı!",
+   "etki": {
+    "bar": -12,
+    "ekip": -1
+   }
+  },
+  {
+   "id": "cikis",
+   "kosul": {
+    "gecen": {
+     "itfaiye": 35
+    },
+    "hepsi": [
+     "itfaiye"
+    ]
+   },
+   "metin": "İtfaiye iskeleyi bağladı, kalasları kaldırdı. İşçi serbest!",
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "cikti"
+    ]
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Diğer iskelelerin yeniden kullanılması için hangisi şart?",
+  "aciklama": "Ustanın anlattığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "İskeleyi sallayıp sağlam mı bakmak",
+    "aciklama": "Gözle ve elle bakmak yetmez. Kontrol listesiyle yetkili kişi inceler."
+   },
+   {
+    "id": "dogru",
+    "metin": "Duvar bağlantıları tamamlanır, yetkili kişi kontrol edip yazılı izin verir",
+    "dogru": true,
+    "aciklama": "İskele kullanımdan önce, haftada en az bir kez ve her değişiklikten sonra kontrol edilir. Bağlantı parçasını yalnız iskele ekibi söker."
+   },
+   {
+    "id": "y0",
+    "metin": "Üzerine daha az işçi çıkarmak",
+    "aciklama": "Yükü azaltmak eksik bağlantının yerini tutmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "İşçilere emniyet kemeri vermek",
+    "aciklama": "Kemer çöken iskeleye bağlıysa işçiyi iskeleyle birlikte düşürür."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi: iskele kullanımdan önce, haftada en az bir kez, değişiklikten ve kötü havadan sonra kontrol edilir. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

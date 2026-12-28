@@ -1,0 +1,669 @@
+{
+ "id": "cati_kenari",
+ "surum": 1,
+ "baslik": "Çatı kenarında asılı kaldı",
+ "kategori": "Yükseklik",
+ "anons": "\"Serkan kenardan düştü, kemerle asılı kaldı!\"",
+ "yer": "Depo inşaatı, çatı kotu 6 metre",
+ "kisi": "32 yaş, çatı ustası",
+ "ilkBakis": "İşçi emniyet kemerinin halatıyla duvarın önünde asılı duruyor, hareketleri yavaşlamış. Arkadaşı kemersiz hâlde kenardan sarkıp halatı tutmaya çalışıyor.",
+ "sahne": "cati_kenari",
+ "baslangicBar": 56,
+ "ekip": 4,
+ "hedefSure": 170,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "indi"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "bacak"
+    ]
+   },
+   "saniyede": 0.12
+  },
+  {
+   "saniyede": 0.24
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "kurtarma",
+   "ad": "Kurtarma",
+   "simge": "kurtarma",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "kit",
+   "ad": "Yüksekten kurtarma seti",
+   "onerilen": true
+  },
+  {
+   "id": "sepet",
+   "ad": "Sepetli platform anahtarı",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "battaniye",
+   "ad": "Yangın battaniyesi",
+   "onerilen": true
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  },
+  {
+   "id": "halat",
+   "ad": "Emniyet halatı"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "indi"
+      ]
+     },
+     "metin": "Açık"
+    },
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "Bayılmak üzere"
+    },
+    {
+     "metin": "Açık, başı dönüyor"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "indi"
+      ]
+     },
+     "metin": "16"
+    },
+    {
+     "kosul": {
+      "barAlt": 40
+     },
+     "metin": "26"
+    },
+    {
+     "metin": "22"
+    }
+   ]
+  },
+  {
+   "id": "asili",
+   "ad": "Asılı kalma",
+   "birim": "dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "indi"
+      ]
+     },
+     "metin": "İndirildi"
+    },
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "8"
+    },
+    {
+     "metin": "4"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kenar",
+   "ad": "Kemersiz herkesi kenardan çek",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı kenardan 2 metre geri çekildi. Çatıdaki iş durdu."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kenar"
+    ]
+   },
+   "gerekce": "Kemersiz yardım eden kişi de düşer.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "kenar"
+  },
+  {
+   "id": "alt",
+   "ad": "Altını boşalt, şeritle kapat",
+   "grup": "saha",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Duvarın önü boşaltıldı, platformun yanaşacağı yol açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "alt"
+    ]
+   },
+   "gerekce": "Asılı kişinin altına alet ya da malzeme düşebilir. Kurtarma aracına da yer gerekir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "serit",
+   "bolge": "alt"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Seni görebileceği yerde dur",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Duvarın önündesin, göz göze geldiniz. Altında durmuyorsun."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Kenar ve zemin güvenli. Onunla konuşabilecek kadar yaklaş.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "konus",
+   "ad": "Konuş, bacaklarını oynatmasını söyle",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Kasıklarım uyuştu, başım dönüyor.\" Ayaklarını duvara bastırıp gevşetiyor."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "bacak"
+    ]
+   },
+   "gerekce": "Hareketsiz asılı kalınca kan bacaklarda toplanır. Bacak hareketi kanı kalbe geri iter.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum",
+    "asili"
+   ]
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: yüksekte asılı işçi",
+   "grup": "bildir",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Asılı olduğu, yüksekliği ve bilincinin açık olduğu söylendi. İtfaiye ve ambulans yolda."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Kendi ekibin indirse bile sağlık kontrolü gerekir. İndiremezsen itfaiye yedektir.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "kit",
+   "ad": "Kurtarma setini sağlam noktaya bağlat",
+   "grup": "kurtarma",
+   "sure": 11,
+   "sonuc": [
+    {
+     "metin": "Kemerli iki eğitimli kişi çatıda ikinci halatı sağlam noktaya bağladı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kit"
+    ]
+   },
+   "gerekce": "Düşmeyi tutan halat zarar görmüş olabilir. İkinci halat yedek güvenlik sağlar.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "kit",
+   "bolge": "kenar"
+  },
+  {
+   "id": "sepet",
+   "ad": "Sepetli platformu altına yanaştır",
+   "grup": "kurtarma",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Platform işçinin yanına yükseldi. Sepetteki eğitimli kişi kemerli ve onu destekliyor."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "sepet"
+    ]
+   },
+   "gerekce": "Altından desteklemek kemerin baskısını hemen azaltır.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "sepet",
+   "bolge": "alt",
+   "kosul": {
+    "hepsi": [
+     "alt"
+    ]
+   },
+   "kosulMesaj": "Önce platformun yanaşacağı alanı boşalt."
+  },
+  {
+   "id": "indir",
+   "ad": "Ağırlığını sepete al, halatı ayırıp indir",
+   "grup": "kurtarma",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Ağırlık önce sepete alındı, sonra halat ayrıldı. İşçi yere indirildi."
+    }
+   ],
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "indi"
+    ]
+   },
+   "gerekce": "Halat ancak kişi tam desteklendikten sonra ayrılır.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ],
+    "hepsi": [
+     "sepet",
+     "kit"
+    ]
+   },
+   "kosulMesaj": "Önce yedek halat bağlansın ve platform altına gelsin."
+  },
+  {
+   "id": "yatir",
+   "ad": "Sırtüstü yatır, kemerini gevşet, izle",
+   "grup": "kisi",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Yatınca rengi düzeldi. Üstü örtüldü, ambulansa asılı kaldığı süre söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "yatti"
+    ]
+   },
+   "gerekce": "Asılı kalan kişiye olağan ilk yardım uygulanır: yatırılır, bilinç ve solunumu izlenir.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "ilkyardim",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "İşçi hâlâ havada."
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşına nasıl düştüğünü sor",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kenarda korkuluk yokmuş. Kemerleri varmış ama asılı kalan için kurtarma planı hiç konuşulmamış."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Kemer düşmeyi durdurur, kişiyi yere indirmez. Plan önceden hazır olmalıdır.",
+   "zorunlu": true
+  },
+  {
+   "id": "ayir",
+   "ad": "Kemeri ve halatı kullanımdan çek",
+   "grup": "onlem",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "İkisi de etiketlenip ayrıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "ayir"
+    ]
+   },
+   "gerekce": "Bir düşüşü tutan kemer ve halat yeniden kullanılmaz, incelemeye ayrılır.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "hepsi": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "Kemer hâlâ işçinin üstünde."
+  },
+  {
+   "id": "kapat",
+   "ad": "Çatıdaki işi durdur, olayı bildir",
+   "grup": "onlem",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Korkuluk kurulana kadar çatı kapatıldı. Kolluğa haber verildi, SGK bildirimi başlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kenar açık kaldıkça düşme yeniden olur.",
+   "zorunlu": true,
+   "sira": 8,
+   "kosul": {
+    "hepsi": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "Önce işçiyi indir."
+  },
+  {
+   "id": "el",
+   "ad": "Halatından elle yukarı çek",
+   "grup": "kurtarma",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bir kişinin ağırlığı elle güvenle çekilemez. Çeken de kenardan düşer.",
+   "zararEtki": {
+    "bar": -24
+   },
+   "bolge": "kenar",
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "İşçi indirildi."
+  },
+  {
+   "id": "kes",
+   "ad": "Halatı kes, aşağıda tut",
+   "grup": "kurtarma",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Altı metreden düşen kişiyi kimse tutamaz.",
+   "zararEtki": {
+    "bar": -45
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "İşçi indirildi."
+  },
+  {
+   "id": "bekle",
+   "ad": "\"Kemer tutuyor, itfaiyeyi bekle\" de",
+   "grup": "kisi",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Hareketsiz asılı kalmak dakikalar içinde bayıltabilir. Eldeki güvenli yolla hemen indirilir.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "İşçi indirildi."
+  },
+  {
+   "id": "merdiven",
+   "ad": "Tek merdivenle çıkıp sırtına al",
+   "grup": "kurtarma",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Asılı kişinin ağırlığı merdiveni devirir, ikiniz de düşersiniz.",
+   "zararEtki": {
+    "bar": -24
+   },
+   "bolge": "alt",
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "İşçi indirildi."
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "solgun",
+   "kosul": {
+    "sureMin": 50,
+    "hicbiri": [
+     "bacak",
+     "indi"
+    ]
+   },
+   "metin": "Yüzü soldu, başı öne düşüyor!",
+   "etki": {
+    "bar": -9
+   }
+  },
+  {
+   "id": "arkadas",
+   "kosul": {
+    "sureMin": 16,
+    "hicbiri": [
+     "kenar"
+    ]
+   },
+   "metin": "Arkadaşı kenarda kaydı, son anda tutundu!",
+   "etki": {
+    "bar": -14,
+    "ekip": -1
+   }
+  },
+  {
+   "id": "ruzgar",
+   "kosul": {
+    "sureMin": 70,
+    "hicbiri": [
+     "sepet",
+     "indi"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Rüzgâr işçiyi duvara savurdu.",
+   "olasilik": 0.6,
+   "etki": {
+    "bar": -3
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Çatıda işe yeniden başlamak için ilk şart hangisi?",
+  "aciklama": "Kenarda ne olmadığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y1",
+    "metin": "Kenara uyarı levhası asılması",
+    "aciklama": "Levha düşen kişiyi tutmaz."
+   },
+   {
+    "id": "y2",
+    "metin": "Yalnız deneyimli ustaların çalışması",
+    "aciklama": "Deneyim düşmeyi engellemez."
+   },
+   {
+    "id": "dogru",
+    "metin": "Kenara korkuluk kurulması, ayrıca hazır kurtarma planı",
+    "dogru": true,
+    "aciklama": "Önce toplu koruma gelir. Ana korkuluk en az 1 metre yüksekte, topuk levhası en az 15 cm olmalıdır."
+   },
+   {
+    "id": "y0",
+    "metin": "Herkese yeni kemer verilmesi",
+    "aciklama": "Kemer son çaredir ve düşmeyi önlemez. Önce kenar kapatılır."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "Yapı İşlerinde İSG Yönetmeliği Ek-5: ana korkuluk en az 1 m, topuk levhası en az 15 cm. HSE RR708: asılı kalana olağan ilk yardım, yatırma. OSHA SHIB 03-24-2004: hızlı kurtarma ve bacak hareketi. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

@@ -1,0 +1,654 @@
+{
+ "id": "vinc_yuk",
+ "surum": 1,
+ "baslik": "Kule vinçte sallanan yük",
+ "kategori": "Kaldırma",
+ "anons": "\"Yük rüzgârda savruluyor, altında adamlar var!\"",
+ "yer": "Çok katlı bina şantiyesi, yükleme alanı",
+ "kisi": "Yaralı yok, altta iki işçi var",
+ "ilkBakis": "Bir palet gazbeton vincin ucunda eğik duruyor ve sallanıyor. İki işçi tam altından geçiyor. Aşağıdan üç kişi operatöre ayrı ayrı el sallıyor.",
+ "sahne": "vinc_yuk",
+ "baslangicBar": 58,
+ "ekip": 4,
+ "hedefSure": 180,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "indi"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "dur"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "saniyede": 0.25
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "ruzgar",
+   "ad": "Rüzgâr",
+   "simge": "oksijen",
+   "taraf": "SOL",
+   "olcum": "ruzgar"
+  },
+  {
+   "id": "sayim",
+   "ad": "Sayım",
+   "simge": "ekip",
+   "taraf": "SOL"
+  },
+  {
+   "id": "vinc",
+   "ad": "Vinç",
+   "simge": "kurtarma",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "anemo",
+   "ad": "Rüzgâr ölçer",
+   "onerilen": true
+  },
+  {
+   "id": "duduk",
+   "ad": "Düdük",
+   "onerilen": true
+  },
+  {
+   "id": "liste",
+   "ad": "Personel listesi",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası"
+  },
+  {
+   "id": "halat",
+   "ad": "Emniyet halatı"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "ruzgar",
+   "ad": "Rüzgâr",
+   "birim": "km/sa",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "dur"
+      ]
+     },
+     "metin": "44"
+    },
+    {
+     "metin": "56"
+    }
+   ]
+  },
+  {
+   "id": "salinim",
+   "ad": "Salınım",
+   "birim": "m",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "indi"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "sakin"
+      ]
+     },
+     "metin": "0,3"
+    },
+    {
+     "metin": "2,5"
+    }
+   ]
+  },
+  {
+   "id": "sayi",
+   "ad": "Alandaki kişi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "bosaldi"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "5"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "bosalt",
+   "ad": "Düdükle uyar, yükün altını boşalt",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "İki işçi koşarak alandan çıktı. Yükün altında ve salınım yolunda kimse kalmadı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "bosaldi"
+    ]
+   },
+   "gerekce": "Yükün altında hiçbir zaman durulmaz. İlk iş insanı oradan çıkarmaktır.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "duduk",
+   "bolge": "alt",
+   "olcumler": [
+    "sayi"
+   ]
+  },
+  {
+   "id": "serit",
+   "ad": "Salınım alanını geniş şeritle kapat",
+   "grup": "saha",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Yükün savrulabileceği alan ve çevresi kapatıldı. Girişe bir gözcü kondu."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kapali"
+    ]
+   },
+   "gerekce": "Sallanan yük düştüğünde doğrudan altına değil, savrulduğu yere düşer.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "serit"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Operatörün seni gördüğü yerde dur",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Şeridin dışındasın. Kabinden görünüyorsun, yük üstünden geçmiyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Alan boş ve kapalı. İşareti güvenli yerden ver.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "tek",
+   "ad": "İşareti tek kişiye ver, diğerlerini sustur",
+   "grup": "vinc",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Diğerleri çekildi. Operatör yalnız senin işaretini ve telsizini izliyor."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "tek"
+    ]
+   },
+   "gerekce": "Aynı anda gelen farklı işaretler operatörü yanıltır. İşaretçi tek kişidir.",
+   "zorunlu": true,
+   "sira": 1
+  },
+  {
+   "id": "dur",
+   "ad": "Telsizle \"dur\" de, yük hareketsiz beklesin",
+   "grup": "vinc",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Operatör bütün hareketleri durdurdu. Yük kendi salınımıyla yavaşlıyor."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "dur"
+    ]
+   },
+   "gerekce": "Kule dönerken ya da araba ilerlerken salınım büyür. Önce hareket kesilir.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "telsiz",
+   "bolge": "vinc",
+   "kosul": {
+    "hepsi": [
+     "tek"
+    ]
+   },
+   "kosulMesaj": "Önce işareti tek kişi versin."
+  },
+  {
+   "id": "olc",
+   "ad": "Rüzgârı ölç, kılavuzdaki sınırla karşılaştır",
+   "grup": "ruzgar",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Ani esinti 56 km/sa'ya çıkmış. Bu vincin kılavuzundaki sınır 50. Şu an 44 ve azalıyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "olculdu"
+    ]
+   },
+   "gerekce": "Sınırı vincin üreticisi belirler. Göz kararı yetmez, geniş yüzeyli yükte sınır daha da düşüktür.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "anemo",
+   "kosul": {
+    "hepsi": [
+     "dur"
+    ]
+   },
+   "kosulMesaj": "Önce yükün hareketini durdur.",
+   "olcumler": [
+    "ruzgar"
+   ]
+  },
+  {
+   "id": "bak",
+   "ad": "Şerit dışından sapanlara ve palete bak",
+   "grup": "vinc",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Sapanlardan biri kaymış, palet bir yana yatmış. Bloklar henüz yerinde."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "Yükün düşüp düşmeyeceğini bilmeden indirme yolu seçilemez.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "yuk"
+  },
+  {
+   "id": "indir",
+   "ad": "Boş alana yavaşça indirt",
+   "grup": "vinc",
+   "sure": 18,
+   "sonuc": [
+    {
+     "metin": "Yük insansız alana, zemine yavaşça indirildi. Halat boşa çıktı."
+    }
+   ],
+   "etki": {
+    "bar": 14,
+    "ekle": [
+     "indi"
+    ]
+   },
+   "gerekce": "Askıda bekleyen yük tehlikedir. En yakın boş alana, en kısa yoldan, yavaş indirilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "yuk",
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ],
+    "hepsi": [
+     "sakin",
+     "bakildi"
+    ]
+   },
+   "kosulMesaj": "Salınım azalmadan ve sapanlara bakmadan indirme."
+  },
+  {
+   "id": "sayim",
+   "ad": "Ekibi topla, yaralı var mı sor",
+   "grup": "sayim",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Beş kişi de tamam, yaralanan yok."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "sayildi"
+    ]
+   },
+   "gerekce": "Küçük bir çarpma o telaşta fark edilmemiş olabilir.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "liste"
+  },
+  {
+   "id": "sapan",
+   "ad": "Sapanları ayır, kullanımdan çek",
+   "grup": "onlem",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Birinin dikişi açılmış, etiketi okunmuyor. İkisi de kesilip hurdaya ayrıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "sapan"
+    ]
+   },
+   "gerekce": "Etiketi okunmayan ya da yıpranmış sapan kullanılmaz. Ortada kalırsa biri yeniden takar.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "hepsi": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "Yük hâlâ havada."
+  },
+  {
+   "id": "oyku",
+   "ad": "Operatörle konuş",
+   "grup": "oyku",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "\"Rüzgâr uyarısı öttü, aşağıdan 'son palet' dediler.\" İşaretçi görevlendirilmemiş, yükü kimin bağladığı belli değil."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Baskıyla süren işi durdurma yetkisi operatörde de olmalıdır.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Vinci rüzgâr konumuna aldır, olayı yaz",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kanca yukarı alındı, kule rüzgârla serbest dönebilecek konuma getirildi. Ramak kala kaydı açıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Yaralanma olmayan olay da yazılır. Bir sonrakini önleyen bilgi oradadır.",
+   "zorunlu": true,
+   "sira": 8,
+   "kosul": {
+    "hepsi": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "Önce yükü indir."
+  },
+  {
+   "id": "tut",
+   "ad": "Yükü elle ya da iple çekip durdur",
+   "grup": "vinc",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bir tondan ağır yük seni savurur ya da duvarla arasında ezer.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "bolge": "yuk",
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "Yük yere indi."
+  },
+  {
+   "id": "hizli",
+   "ad": "\"Çabuk indir\" diye bağır",
+   "grup": "vinc",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Ani hareket salınımı büyütür ve kayan sapanı yerinden çıkarır.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "Yük yere indi."
+  },
+  {
+   "id": "gecir",
+   "ad": "Yükü iskelenin üstünden kata aldır",
+   "grup": "vinc",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yük çalışan insanların ve iskelenin üstünden geçirilmez.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "kosul": {
+    "hicbiri": [
+     "indi"
+    ]
+   },
+   "kosulMesaj": "Yük yere indi."
+  },
+  {
+   "id": "devam",
+   "ad": "Rüzgâr azaldı, kaldırmaya devam et",
+   "grup": "onlem",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Esinti geri gelebilir ve sapan hâlâ arızalı. Kontrol edilmeden kaldırılmaz.",
+   "zararEtki": {
+    "bar": -14
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "sakin_",
+   "kosul": {
+    "gecen": {
+     "dur": 18
+    },
+    "hepsi": [
+     "dur"
+    ]
+   },
+   "metin": "Salınım azaldı, yük neredeyse düz duruyor.",
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "sakin"
+    ]
+   }
+  },
+  {
+   "id": "blok",
+   "kosul": {
+    "sureMin": 22,
+    "hicbiri": [
+     "bosaldi"
+    ]
+   },
+   "metin": "Paletten bir blok düştü, işçinin yanına çarptı!",
+   "etki": {
+    "bar": -16,
+    "ekip": -1
+   }
+  },
+  {
+   "id": "esinti",
+   "kosul": {
+    "sureMin": 60,
+    "hicbiri": [
+     "dur",
+     "indi"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Yeni bir esinti geldi, yük yeniden savruldu!",
+   "etki": {
+    "bar": -6
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Kaldırma işine ne zaman yeniden başlanır?",
+  "aciklama": "Operatörün anlattığını hatırla.",
+  "secenekler": [
+   {
+    "id": "dogru",
+    "metin": "Rüzgâr sınırın altında kalınca, sağlam sapan ve tek işaretçiyle",
+    "dogru": true,
+    "aciklama": "Rüzgâr ölçülerek izlenir, yükü eğitimli kişi bağlar, altından geçiş kapatılır."
+   },
+   {
+    "id": "y0",
+    "metin": "Operatör kendini hazır hissedince",
+    "aciklama": "Karar duyguyla değil, ölçüm ve kontrolle verilir."
+   },
+   {
+    "id": "y1",
+    "metin": "Yük daha küçük parçalara bölününce",
+    "aciklama": "Yardımı olabilir ama rüzgâr sınırını ve sapan kontrolünü ortadan kaldırmaz."
+   },
+   {
+    "id": "y2",
+    "metin": "Alttaki işçiler baret takınca",
+    "aciklama": "Baret bir palet bloğa karşı korumaz."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "ÇSGB kule vinçlerin güvenli kullanımı rehberi ve İş Ekipmanları Yönetmeliği. Rüzgâr sınırı vincin kılavuzundan alınır, buradaki değer örnektir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor.",
+ "barAdi": "Saha güvenliği"
+}
