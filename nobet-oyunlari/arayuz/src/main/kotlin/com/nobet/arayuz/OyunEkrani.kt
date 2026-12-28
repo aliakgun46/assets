@@ -29,6 +29,7 @@ import com.nobet.motor.*
 import kotlin.math.exp
 import kotlin.math.max
 import kotlin.math.roundToInt
+import kotlin.math.sin
 
 /** Sürekli artan saniye; yalnızca çizim hareketi için. */
 @Composable
@@ -63,12 +64,12 @@ internal fun OyunEkrani(t: UygulamaTanimi, vm: OyunVM) {
             }
             Metin(saat(d.sure), Yazi.baslik.copy(fontFeatureSettings = "tnum"), Modifier.semantics { contentDescription = "Vaka saati ${saat(d.sure)}" })
         }
-        DurumBari(t.barAdi, d.bar)
+        DurumBari(v.barAdi ?: t.barAdi, d.bar)
         if (d.olculen.containsKey("nabiz")) Monitor(d, z)
 
         Row(Modifier.weight(1f).fillMaxWidth(), Arrangement.spacedBy(8.dp)) {
             DarYazi { GrupSutunu(v, Taraf.SOL, d, ::ac) }
-            SahneAlani(t.sahneler[v.sahne], d, z, Modifier.weight(1f).fillMaxHeight()) { b ->
+            SahneAlani(t.sahneler[v.sahne], v, d, z, Modifier.weight(1f).fillMaxHeight()) { b ->
                 ac(b.ad, v.islemler.filter { it.bolge == b.id && oyun.saglaniyor(it.kosul) }.ifEmpty { v.islemler.filter { it.bolge == b.id } })
             }
             DarYazi { GrupSutunu(v, Taraf.SAG, d, ::ac) }
@@ -140,6 +141,16 @@ private fun DurumBari(ad: String, bar: Double) = Row(
     Metin("%${bar.roundToInt()}", Yazi.sayi, Modifier.width(46.dp), hiza = TextAlign.End)
 }
 
+/** Vaka dosyasındaki "ritim" değerine göre monitör eğrisi. [t] saniye, [nabiz] dakikadaki atım. */
+private fun dalga(ritim: String?, t: Float, nabiz: Int): Float = when (ritim) {
+    "vf" -> .28f + .22f * sin(t * 27f) * (.6f + .4f * sin(t * 3.1f)) + .14f * sin(t * 41f + 2 * sin(t * 1.7f)) + .07f * sin(t * 13f)
+    // Atriyal fibrilasyon: P dalgası yok, atım aralıkları düzensiz.
+    "af" -> atim(((t * nabiz / 60f + .16f * sin(t * 2.3f) + .11f * sin(t * 5.1f)) % 1f).coerceAtLeast(.24f)) + .035f * sin(t * 44f)
+    "st" -> atim((t * nabiz / 60f) % 1f).let { y -> y + .34f * exp(-(((t * nabiz / 60f) % 1f - .47f) / .1f).let { it * it }) }
+    "nea" -> .6f * atim((t * .75f) % 1f)
+    else -> if (nabiz == 0) 0f else atim((t * nabiz / 60f) % 1f)
+}
+
 /** Bir kalp atımının 0..1 aralığındaki sadeleştirilmiş eğrisi. */
 private fun atim(x: Float): Float {
     fun tepe(m: Float, g: Float, h: Float) = h * exp(-((x - m) / g) * ((x - m) / g))
@@ -154,13 +165,10 @@ private fun Monitor(d: OyunDurumu, z: Float) {
         val c = renk.iyi
         Canvas(Modifier.weight(1f).fillMaxHeight().clipToBounds()) {
             val saniye = 4f
-            // Nabızsız elektriksel aktivitede ekranda yavaş ama düzenli dalga görülür.
-            val hiz = (if (arrest) 45 else nabiz) / 60f
             val y = Path()
             var x = 0f
             while (x <= size.width) {
-                val a = ((z % 600f + x / size.width * saniye) * hiz) % 1f
-                val yy = size.height * (.72f - .5f * atim(a) * (if (arrest) .6f else 1f))
+                val yy = size.height * (.72f - .5f * dalga(d.olculen["ritim"], z % 600f + x / size.width * saniye, nabiz))
                 if (x == 0f) y.moveTo(x, yy) else y.lineTo(x, yy)
                 x += 1f
             }
@@ -192,7 +200,7 @@ private fun GrupSutunu(v: Vaka, taraf: Taraf, d: OyunDurumu, ac: (String, List<I
                 Metin(g.ad, Yazi.kutu, hiza = TextAlign.Center)
                 g.olcum?.let { o ->
                     val olcum = v.olcumler.first { it.id == o }
-                    Metin(d.olculen[o] ?: "--", Yazi.sayi, r = if (o in d.olculen) renk.iyi else renk.soluk)
+                    Metin(d.olculen[o] ?: "--", Yazi.sayi, r = if (d.olculen[o] == "0") renk.kotu else if (o in d.olculen) renk.iyi else renk.soluk)
                     Metin(olcum.birim, Yazi.kutu.copy(fontSize = Yazi.kutu.fontSize * .85f), r = renk.soluk)
                 }
             }
@@ -200,7 +208,7 @@ private fun GrupSutunu(v: Vaka, taraf: Taraf, d: OyunDurumu, ac: (String, List<I
     }
 
 @Composable
-private fun SahneAlani(s: Sahne?, d: OyunDurumu, z: Float, modifier: Modifier, dokun: (Bolge) -> Unit) = BoxWithConstraints(modifier.clip(Kose).background(renk.kart)) {
+private fun SahneAlani(s: Sahne?, v: Vaka, d: OyunDurumu, z: Float, modifier: Modifier, dokun: (Bolge) -> Unit) = BoxWithConstraints(modifier.clip(Kose).background(renk.kart)) {
     if (s == null) return@BoxWithConstraints
     // Sahne alanı tümüyle doldurur; taşan kenarlar kırpılır.
     val g = constraints.maxWidth.toFloat(); val y = constraints.maxHeight.toFloat()
@@ -208,7 +216,7 @@ private fun SahneAlani(s: Sahne?, d: OyunDurumu, z: Float, modifier: Modifier, d
     val sola = (g - s.en * k) / 2; val yukari = (y - s.boy * k) / 2
     Canvas(Modifier.fillMaxSize().clipToBounds()) { translate(sola, yukari) { scale(k, k, Offset.Zero) { s.ciz(this, d, z) } } }
     val yogunluk = LocalDensity.current
-    s.bolgeler.forEach { b ->
+    s.bolgeler.filter { b -> v.islemler.any { it.bolge == b.id } }.forEach { b ->
         with(yogunluk) {
             Box(Modifier.offset((sola + b.alan.left * k).toDp(), (yukari + b.alan.top * k).toDp())
                 .size(max(b.alan.width * k, 48.dp.toPx()).toDp(), max(b.alan.height * k, 48.dp.toPx()).toDp())

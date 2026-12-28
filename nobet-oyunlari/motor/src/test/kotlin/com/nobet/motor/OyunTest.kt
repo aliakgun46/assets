@@ -142,6 +142,32 @@ class OyunTest {
         assertEquals("a", o.siradaki().islem!!.id)
     }
 
+    @Test fun `baslangic olgusu ilk andan gecerli`() {
+        val v = olaysiz.copy(baslangicOlgulari = listOf("bas"), degisim = listOf(DegisimKurali(Kosul(gecen = mapOf("bas" to 0)), 1.0)))
+        assertEquals(emptyList<String>(), v.hatalar())
+        assertEquals(49.0, oyun(v = v).apply { tik() }.durum.bar, 1e-6)
+    }
+
+    @Test fun `teslim kapaliyken ipucu teslimi onermez`() {
+        val v = olaysiz.copy(baslangicOlgulari = listOf("bas"), islemler = olaysiz.islemler.map { it.copy(zorunlu = false) },
+            teslim = olaysiz.teslim.copy(kosul = Kosul(hicbiri = listOf("bas"))))
+        assertFalse(oyun(v = v).gir().siradaki().metin.contains("teslim"))
+    }
+
+    @Test fun `ipucu yapilmis adimi tekrar onermez`() {
+        val o = oyun(v = olaysiz.copy(islemler = olaysiz.islemler.map { if (it.id == "a") it.copy(tekrar = 5) else it })).gir()
+        o.baslat("a"); o.ilerle(5)
+        assertEquals("b", o.siradaki().islem!!.id)
+    }
+
+    @Test fun `yerine gecen islem zorunlu adimi tamamlar`() {
+        val v = olaysiz.copy(islemler = olaysiz.islemler + i("b2").copy(yerine = "b"))
+        val o = oyun(v = v).apply { baslat("guvenlik"); ilerle(2); gir(); baslat("a"); ilerle(5); baslat("b2"); ilerle(5) }
+        assertFalse(o.bekleyenAdim)
+        assertTrue(o.teslimEt("d"))
+        assertEquals(100, o.puanla().toplam)
+    }
+
     @Test fun `hatali icerik yakalanir`() {
         val v = vaka.copy(islemler = vaka.islemler + i("z", kosul = Kosul(hepsi = listOf("yok"))).copy(grup = "yok"))
         assertEquals(2, v.hatalar().size)

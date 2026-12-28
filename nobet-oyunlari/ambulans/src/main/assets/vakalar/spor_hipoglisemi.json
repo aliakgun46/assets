@@ -1,0 +1,814 @@
+{
+ "id": "spor_hipoglisemi",
+ "surum": 1,
+ "baslik": "Spor salonunda bayılma",
+ "kategori": "Medikal",
+ "anons": "\"Antrenmandan sonra saçmalamaya başladı, sonra yere yığıldı.\"",
+ "yer": "Spor salonu",
+ "kisi": "23 yaş, kadın, 60 kg",
+ "ilkBakis": "Minderin üzerinde yatıyor. Çok terli ve soluk, sese anlamsız yanıt veriyor. Kolunda sensör var.",
+ "sahne": "spor_hipoglisemi",
+ "baslangicBar": 45,
+ "ekip": 2,
+ "hedefSure": 170,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "glikoz"
+    ]
+   },
+   "saniyede": -0.12
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "glukagon"
+    ]
+   },
+   "saniyede": -0.07
+  },
+  {
+   "saniyede": 0.15
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "olcum",
+   "ad": "Şeker, ateş",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "seker"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "124"
+    },
+    {
+     "kosul": {
+      "barAlt": 60
+     },
+     "metin": "112"
+    },
+    {
+     "metin": "88"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "98"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "sinus"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "104/62"
+    },
+    {
+     "kosul": {
+      "barAlt": 60
+     },
+     "metin": "112/68"
+    },
+    {
+     "metin": "118/74"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "9"
+    },
+    {
+     "kosul": {
+      "barAlt": 70
+     },
+     "metin": "13"
+    },
+    {
+     "metin": "15"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "18"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "glikoz"
+      ]
+     },
+     "metin": "146"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "glukagon"
+      ]
+     },
+     "metin": "92"
+    },
+    {
+     "metin": "38"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "36,1"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, maske ve gözlük tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan ve vücut sıvısı temasına karşı önce kendini koru.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Ağırlıkları ve aletleri çevreden al",
+   "grup": "cevre",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Halterler kenara çekildi, müzik kapatıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Düşecek ağırlık hem hastaya hem ekibe tehlikedir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "birincil",
+   "ad": "Bilinç, havayolu, solunum, dolaşım bak",
+   "grup": "muayene",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Havayolu açık, soluyor. Sese inliyor, söylenenleri yapmıyor. Cildi sırılsıklam."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "birincil"
+    ]
+   },
+   "gerekce": "Önce havayolunu ve bilinci değerlendir.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "yuz",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "kosul": {
+      "hepsi": [
+       "glikoz"
+      ]
+     },
+     "metin": "Kan şekeri yükselmiş."
+    },
+    {
+     "kosul": {
+      "hicbiri": [
+       "glikoz",
+       "glukagon"
+      ]
+     },
+     "metin": "Kan şekeri 38. Bilinç bozukluğunun nedeni bu."
+    },
+    {
+     "metin": "Kan şekeri yükseliyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "seker_bakildi"
+    ]
+   },
+   "gerekce": "Bilinç ve sinir sistemi bulgularında kan şekeri her zaman ölçülür.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "kol",
+   "malzeme": "seker",
+   "tekrar": 10,
+   "olcumler": [
+    "seker"
+   ]
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Bilinci kapalı hastada şeker damardan verilir.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "glikoz",
+   "ad": "%10 dekstroz 200 ml damardan hızlı",
+   "grup": "ilac",
+   "sure": 18,
+   "sonuc": [
+    {
+     "metin": "Dekstroz gitti. Gözlerini açtı, adını söyledi."
+    }
+   ],
+   "etki": {
+    "bar": 20,
+    "ekle": [
+     "glikoz",
+     "bilinc_acildi"
+    ]
+   },
+   "gerekce": "Beyin şekersiz kalıyor. 20 gram şeker dakikalar içinde bilinci açar.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "kol",
+   "malzeme": "sivi",
+   "kosul": {
+    "hepsi": [
+     "damar",
+     "seker_bakildi"
+    ]
+   },
+   "kosulMesaj": "Önce kan şekerini ölç ve damar yolu aç."
+  },
+  {
+   "id": "glukagon",
+   "ad": "Glukagon 1 mg kas içine",
+   "grup": "ilac",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Glukagon yapıldı, etkisi 10-15 dakikada başlar."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "glukagon"
+    ]
+   },
+   "bolge": "uyluk",
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "seker_bakildi"
+    ]
+   },
+   "kosulMesaj": "Önce kan şekerini ölç."
+  },
+  {
+   "id": "kontrol",
+   "ad": "Şekeri yeniden ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri 146. Tedavi işe yaradı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kontrol"
+    ]
+   },
+   "gerekce": "Tedaviden sonra şeker yeniden düşebilir. Mutlaka kontrol edilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "seker",
+   "kosul": {
+    "hepsi": [
+     "glikoz"
+    ]
+   },
+   "kosulMesaj": "Önce şekeri düzelt.",
+   "olcumler": [
+    "seker"
+   ]
+  },
+  {
+   "id": "ye",
+   "ad": "Uyanınca ağızdan karbonhidrat ver",
+   "grup": "ilac",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Meyve suyu ve bisküvi yedi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "yedi"
+    ]
+   },
+   "gerekce": "Bilinç tam açılınca yeniden düşmeyi önler.",
+   "zorunlu": true,
+   "sira": 6,
+   "bolge": "yuz",
+   "kosul": {
+    "hepsi": [
+     "bilinc_acildi"
+    ]
+   },
+   "kosulMesaj": "Bilinci tam açık değil, ağızdan bir şey verilmez."
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşından öykü al",
+   "grup": "oyku",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Tip 1 diyabetli. Antrenmandan önce insülin yapmış, öğle yemeği yememiş."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "İnsülin, son öğün ve egzersiz nedeni açıklar.",
+   "zorunlu": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "gerekce": "Nabız, ritim ve oksijeni sürekli izlemek için.",
+   "zorunlu": true,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "zorunlu": true,
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ]
+  },
+  {
+   "id": "yan",
+   "ad": "Yan yatır, havayolunu koru",
+   "grup": "pozisyon",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Yan pozisyona alındı."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "rahat"
+    ]
+   },
+   "gerekce": "Bilinci bulanık hastada kusma ve dil havayolunu tıkayabilir.",
+   "oner": true,
+   "bolge": "bacak",
+   "kosul": {
+    "hicbiri": [
+     "bilinc_acildi"
+    ]
+   },
+   "kosulMesaj": "Bilinci açıldı, gerek kalmadı."
+  },
+  {
+   "id": "sekerli_su",
+   "ad": "Ağzına şekerli su dök",
+   "grup": "ilac",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bilinci kapalı hasta yutamaz. Sıvı akciğere kaçar.",
+   "zararEtki": {
+    "bar": -15
+   },
+   "bolge": "yuz",
+   "kosul": {
+    "hicbiri": [
+     "bilinc_acildi"
+    ]
+   },
+   "kosulMesaj": "Bilinci açık, normal şekilde içebilir."
+  },
+  {
+   "id": "insulin",
+   "ad": "İnsülin yap",
+   "grup": "ilac",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Şekeri düşük hastaya insülin ölümcüldür. Önce ölç.",
+   "zararEtki": {
+    "bar": -28
+   },
+   "malzeme": "ilac"
+  },
+  {
+   "id": "sensor",
+   "ad": "Sensör değerine güven, parmaktan ölçme",
+   "grup": "olcum",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Hızlı değişimde sensör geriden gelir. Kararı parmaktan ölçümle ver.",
+   "zararEtki": {
+    "bar": -4
+   }
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen ver",
+   "grup": "oksijen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Oksijen takıldı. SpO₂ zaten normaldi, tablo değişmedi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "maske"
+    ]
+   },
+   "bolge": "yuz",
+   "malzeme": "oksijen"
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş ölç",
+   "grup": "olcum",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Ateş ölçüldü."
+    }
+   ],
+   "olcumler": [
+    "ates"
+   ]
+  },
+  {
+   "id": "ses",
+   "ad": "Akciğerleri dinle",
+   "grup": "muayene",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Akciğer sesleri temiz."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dinlendi"
+    ]
+   },
+   "bolge": "gogus",
+   "tekrar": 10
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "nobet",
+   "kosul": {
+    "barAlt": 22,
+    "hicbiri": [
+     "glikoz"
+    ]
+   },
+   "metin": "Hasta kasılmaya başladı, birkaç saniye sürdü. Şeker hâlâ düşük!",
+   "etki": {
+    "bar": -3
+   }
+  },
+  {
+   "id": "kusma",
+   "kosul": {
+    "sureMin": 60,
+    "hicbiri": [
+     "rahat",
+     "glikoz"
+    ]
+   },
+   "metin": "Hasta öğürüyor. Havayolunu koruman gerek.",
+   "olasilik": 0.5,
+   "etki": {
+    "bar": -4
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Bilinç bozukluğunun nedeni neydi?",
+  "aciklama": "Ter, ölçüm ve öyküyü birleştir.",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "Sıcak çarpması",
+    "aciklama": "Ateşi normaldi ve şeker verilince düzeldi."
+   },
+   {
+    "id": "y1",
+    "metin": "İnme",
+    "aciklama": "Genç hasta, tek taraflı güç kaybı yok. İnme şüphesinde de önce şeker ölçülür."
+   },
+   {
+    "id": "y2",
+    "metin": "Alkol zehirlenmesi",
+    "aciklama": "Benzer görünebilir, bu yüzden şeker her hastada ölçülür."
+   },
+   {
+    "id": "dogru",
+    "metin": "Düşük kan şekeri",
+    "dogru": true,
+    "aciklama": "38 mg/dL ölçüldü, insülin sonrası öğün atlanmış ve şekerle düzeldi."
+   }
+  ]
+ },
+ "kaynak": "Genel hipoglisemi yaklaşımı (damardan 15-20 g glikoz, alternatif glukagon 1 mg IM). Dekstroz derişimi ve hacmi kaynakla doğrulanamadı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+}

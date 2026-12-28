@@ -1,0 +1,694 @@
+{
+ "id": "kahvalti_inme",
+ "surum": 1,
+ "baslik": "Kahvaltıda konuşma bozukluğu",
+ "kategori": "Nörolojik",
+ "anons": "\"Annemin ağzı kaydı, bardağı düşürdü. Ne dediğini anlamıyoruz.\"",
+ "yer": "Ev, yemek odası",
+ "kisi": "71 yaş, kadın, 68 kg",
+ "ilkBakis": "Sandalyede oturuyor. Ağzının bir tarafı sarkmış, bir kolu yana düşmüş. Konuşması anlaşılmıyor.",
+ "sahne": "kahvalti_inme",
+ "baslangicBar": 60,
+ "ekip": 2,
+ "hedefSure": 150,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "bildirildi",
+     "rahat"
+    ]
+   },
+   "saniyede": 0.03
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "bildirildi"
+    ]
+   },
+   "saniyede": 0.05
+  },
+  {
+   "saniyede": 0.14
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "olcum",
+   "ad": "Şeker, ateş",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "seker"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı",
+   "onerilen": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "102"
+    },
+    {
+     "metin": "88"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "96"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "af"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "ta_dustu"
+      ]
+     },
+     "metin": "118/70"
+    },
+    {
+     "metin": "184/98"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "12"
+    },
+    {
+     "metin": "14"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "17"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "121"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "36,6"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, maske ve gözlük tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan ve vücut sıvısı temasına karşı önce kendini koru.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Düşen bardağı topla, geçişi aç",
+   "grup": "cevre",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Cam kırıkları temizlendi, sandalyeler çekildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Cam ve dar geçiş hem ekibi hem hastayı yaralar.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "yuzkol",
+   "ad": "Yüz, kol ve konuşma testi yap",
+   "grup": "muayene",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Gülümseyince ağzı kayıyor, bir kolu düşüyor, kelimeleri karıştırıyor: üç bulgu da var."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "inme_tanindi"
+    ]
+   },
+   "gerekce": "Üç basit test inmeyi saniyeler içinde yakalar.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "yuz",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "oyku",
+   "ad": "Son iyi görüldüğü saati öğren",
+   "grup": "oyku",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kızı 40 dakika önce normal konuştuğunu söylüyor. Ritim bozukluğu var, kan sulandırıcısını düzensiz kullanıyor."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "saat"
+    ]
+   },
+   "gerekce": "Pıhtı açıcı tedaviye bu saate göre karar verilir.",
+   "zorunlu": true,
+   "sira": 2
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri normal, bulgular düşük şekerden değil."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "seker_bakildi"
+    ]
+   },
+   "gerekce": "Düşük şeker inmeyi taklit eder. Önce dışla.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "kol",
+   "malzeme": "seker",
+   "tekrar": 10,
+   "olcumler": [
+    "seker"
+   ]
+  },
+  {
+   "id": "bildir",
+   "ad": "İnme merkezini ara, saati bildir",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Merkez tomografiyi hazırlıyor."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Önceden haber vermek hastanede dakikalar kazandırır.",
+   "zorunlu": true,
+   "sira": 3,
+   "kosul": {
+    "hepsi": [
+     "inme_tanindi",
+     "saat"
+    ]
+   },
+   "kosulMesaj": "Önce inme testini yap ve son iyi görüldüğü saati öğren."
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "zorunlu": true,
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ]
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "gerekce": "Nabız, ritim ve oksijeni sürekli izlemek için.",
+   "zorunlu": true,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "bas30",
+   "ad": "Başı hafif yüksek yatır, güçsüz kolu destekle",
+   "grup": "pozisyon",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Sedyede başı hafif yükseltildi, kolu yastıkla desteklendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "rahat"
+    ]
+   },
+   "gerekce": "Aspirasyonu önler, hissetmediği kolu korur.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "bacak"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 22,
+   "sonuc": [
+    {
+     "metin": "Sağlam koldan damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Hastanedeki tedavi için hazırlık. Nakli geciktirme.",
+   "oner": true,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "tadusur",
+   "ad": "Tansiyonu düşürücü ilaç ver",
+   "grup": "ilac",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "184/98 inmede beklenen bir yanıttır. Düşürmek beynin kan akımını azaltır.",
+   "zararEtki": {
+    "bar": -18,
+    "ekle": [
+     "ta_dustu"
+    ]
+   },
+   "malzeme": "ilac"
+  },
+  {
+   "id": "asa",
+   "ad": "Aspirin çiğnet",
+   "grup": "ilac",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Tomografi çekilmeden kanama dışlanamaz. Ayrıca yutması bozuk.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "bolge": "yuz",
+   "malzeme": "ilac"
+  },
+  {
+   "id": "su",
+   "ad": "Su içir",
+   "grup": "pozisyon",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yutma bozuk olabilir, su akciğere kaçar.",
+   "zararEtki": {
+    "bar": -9
+   }
+  },
+  {
+   "id": "bekle",
+   "ad": "Belki geçer diye 15 dakika bekle",
+   "grup": "bildir",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Her dakika milyonlarca beyin hücresi ölür. Beklenmez.",
+   "zararEtki": {
+    "bar": -14
+   }
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen ver",
+   "grup": "oksijen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Oksijen takıldı. SpO₂ %96 olduğu için gerekli değildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "maske"
+    ]
+   },
+   "bolge": "gogus",
+   "malzeme": "oksijen"
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş ölç",
+   "grup": "olcum",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Ateş ölçüldü."
+    }
+   ],
+   "olcumler": [
+    "ates"
+   ]
+  },
+  {
+   "id": "ses",
+   "ad": "Akciğerleri dinle",
+   "grup": "muayene",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Akciğer sesleri temiz."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dinlendi"
+    ]
+   },
+   "bolge": "gogus",
+   "tekrar": 10
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "kotulesti",
+   "kosul": {
+    "sureMin": 160,
+    "hicbiri": [
+     "bildirildi"
+    ]
+   },
+   "metin": "Güçsüzlük bacağa da yayıldı. Zaman daralıyor.",
+   "etki": {
+    "bar": -8
+   }
+  },
+  {
+   "id": "kizi",
+   "kosul": {
+    "sureMin": 55,
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Kızı çantasından tansiyon hapı çıkarıp vermek istiyor. Durdurdun.",
+   "olasilik": 0.6
+  }
+ ],
+ "teslim": {
+  "soru": "Hastaneye hangi ön tanıyı bildiriyorsun?",
+  "aciklama": "Ani başlangıç ve tek taraflı bulguları düşün.",
+  "secenekler": [
+   {
+    "id": "dogru",
+    "metin": "Akut inme",
+    "dogru": true,
+    "aciklama": "Ani yüz kayması, kol güçsüzlüğü ve konuşma bozukluğu birlikte."
+   },
+   {
+    "id": "y0",
+    "metin": "Yüz felci",
+    "aciklama": "Tek başına yüz felcinde kol güçsüzlüğü ve konuşma karışıklığı olmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Düşük kan şekeri",
+    "aciklama": "Kan şekeri 121 ölçüldü."
+   },
+   {
+    "id": "y2",
+    "metin": "Bunama",
+    "aciklama": "Bunama 40 dakikada başlamaz."
+   }
+  ]
+ },
+ "kaynak": "İnme kılavuzları: 220/120 altındaki tansiyon düşürülmez, tomografiden önce aspirin verilmez, son iyi görülme saati kaydedilir. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+}

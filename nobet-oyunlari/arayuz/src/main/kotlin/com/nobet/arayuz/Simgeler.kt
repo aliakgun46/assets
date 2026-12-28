@@ -28,6 +28,9 @@ private val yollar = mapOf(
     "hasta" to "M3 6V19M3 15H21V19M21 15V12A3 3 0 0 0 18 9H10V15M5 11A1.5 1.5 0 1 0 8 11A1.5 1.5 0 1 0 5 11",
     "kalp" to "M12 20C5 15 3 12 3 8.5A4.5 4.5 0 0 1 12 7A4.5 4.5 0 0 1 21 8.5C21 12 19 15 12 20ZM5 12H9L11 9L13 15L14.5 12H18",
     "konus" to "M4 5H20V16H11L7 20V16H4ZM8 9H16M8 12H13",
+    "bandaj" to "M5 13L13 5A4 4 0 0 1 19 11L11 19A4 4 0 0 1 5 13M9 9L15 15M11.5 12H12.5",
+    "telefon" to "M6 4H10L12 9L9.5 11A11 11 0 0 0 13 14.5L15 12L20 14V18A2 2 0 0 1 18 20A14 14 0 0 1 4 6A2 2 0 0 1 6 4",
+    "kisi" to "M12 11A3.5 3.5 0 1 0 12 4A3.5 3.5 0 1 0 12 11M5 20C5 15.5 8 14 12 14C16 14 19 15.5 19 20",
     "ekip" to "M9 11A3 3 0 1 0 9 5A3 3 0 1 0 9 11M3 19C3 15 6 14 9 14C12 14 15 15 15 19M16 11A2.5 2.5 0 1 0 16 6M17 14C20 14 21 16 21 19",
     "canta" to "M4 8H20V19H4ZM9 8V5H15V8M12 11V16M9.5 13.5H14.5",
 )
@@ -40,3 +43,5 @@ fun simge(ad: String): ImageVector = bellek.getOrPut(ad) {
         stroke = SolidColor(Color.White), strokeLineWidth = 1.8f, strokeLineCap = StrokeCap.Round, strokeLineJoin = StrokeJoin.Round,
     ).build()
 }
+
+fun simgeVar(ad: String) = ad in yollar

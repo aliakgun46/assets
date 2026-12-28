@@ -1,0 +1,808 @@
+{
+ "id": "motosiklet_kanama",
+ "surum": 1,
+ "baslik": "Motosiklet kazası, ağır kanama",
+ "kategori": "Travma",
+ "anons": "\"Motosikletli bariyere çarptı. Bacağından kan fışkırıyor!\"",
+ "yer": "Çevre yolu, emniyet şeridi",
+ "kisi": "24 yaş, erkek, 72 kg",
+ "ilkBakis": "Asfaltta yatıyor, kaskı takılı. Bacağının altında büyüyen kan gölü var. Konuşuyor ama huzursuz.",
+ "sahne": "motosiklet_kanama",
+ "baslangicBar": 50,
+ "ekip": 2,
+ "hedefSure": 270,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "turnike",
+     "sivi",
+     "ortu"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "turnike"
+    ]
+   },
+   "saniyede": -0.01
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "baski"
+    ]
+   },
+   "saniyede": 0.14
+  },
+  {
+   "saniyede": 0.3
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "kanama",
+   "ad": "Kanama",
+   "simge": "bandaj",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "kanama",
+   "ad": "Kanama kontrol seti",
+   "onerilen": true
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske"
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "146"
+    },
+    {
+     "kosul": {
+      "barAlt": 45
+     },
+     "metin": "134"
+    },
+    {
+     "kosul": {
+      "barAlt": 70
+     },
+     "metin": "122"
+    },
+    {
+     "metin": "104"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "maske"
+      ]
+     },
+     "metin": "97"
+    },
+    {
+     "metin": "93"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "sinus"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "62/38"
+    },
+    {
+     "kosul": {
+      "barAlt": 45
+     },
+     "metin": "76/48"
+    },
+    {
+     "kosul": {
+      "barAlt": 70
+     },
+     "metin": "86/54"
+    },
+    {
+     "metin": "98/62"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "11"
+    },
+    {
+     "metin": "14"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 45
+     },
+     "metin": "30"
+    },
+    {
+     "metin": "24"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "128"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "35,4"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, gözlük ve reflektörlü yelek giy",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan temasına ve trafikte görünmemeye karşı.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Trafiği kestir, aracı siper et, kontağı kapat",
+   "grup": "cevre",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Şerit kapatıldı, motosikletin kontağı ve yakıt sızıntısı kontrol edildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Yol kenarındaki en büyük tehlike ikinci kazadır.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "turnike",
+   "ad": "Turnike tak, saatini yaz",
+   "grup": "kanama",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Turnike yaranın üstüne sıkıldı, kanama durdu. Saat yazıldı."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "turnike"
+    ]
+   },
+   "gerekce": "Fışkıran kanama dakikalar içinde öldürür. Havayolundan bile önce gelir.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "uyluk",
+   "malzeme": "kanama"
+  },
+  {
+   "id": "baski",
+   "ad": "Yaraya doğrudan bası uygula",
+   "grup": "kanama",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Kanama azaldı ama sürüyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "baski"
+    ]
+   },
+   "bolge": "uyluk"
+  },
+  {
+   "id": "birincil",
+   "ad": "Havayolu, solunum, dolaşım, bilinç bak",
+   "grup": "muayene",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Havayolu açık. İki akciğer eşit havalanıyor. Bilek nabzı zayıf, cildi soğuk."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "birincil"
+    ]
+   },
+   "gerekce": "Kanama durunca sırayla diğer tehditler aranır.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "yuz",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "kask",
+   "ad": "Kaskı iki kişi çıkar, boynu sabitle",
+   "grup": "pozisyon",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Biri boynu tuttu, diğeri kaskı çıkardı. Boyunluk takıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kask_cikti",
+     "boyunluk"
+    ]
+   },
+   "gerekce": "Havayoluna ulaşmak için gerekir. Tek kişi çıkarırsa boyun oynar.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "gogus",
+   "malzeme": "boyunluk"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Rezervuarlı maskeyle oksijen ver",
+   "grup": "oksijen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Oksijen başladı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "maske"
+    ]
+   },
+   "gerekce": "Kan kaybında dokulara giden oksijen azalır.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "yuz",
+   "malzeme": "oksijen",
+   "kosul": {
+    "hepsi": [
+     "kask_cikti"
+    ]
+   },
+   "kosulMesaj": "Kask takılıyken maske oturmaz."
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Geniş damar yolu sıvı ve ilaç için gerekir.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "sivi",
+   "ad": "Serum fizyolojik 250 ml, tansiyona göre",
+   "grup": "damar",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "250 ml verildi. Bilek nabzı biraz daha dolgun."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "sivi"
+    ]
+   },
+   "gerekce": "Hedef sistolik 80-90. Fazla sıvı pıhtıyı bozar.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "sivi",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Önce damar yolu aç."
+  },
+  {
+   "id": "txa",
+   "ad": "Traneksamik asit 1 g damardan yavaş",
+   "grup": "ilac",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Traneksamik asit başladı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "txa"
+    ]
+   },
+   "gerekce": "Pıhtıyı korur. İlk 3 saatte, ne kadar erken o kadar iyi.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Damar yolu yok."
+  },
+  {
+   "id": "ortu",
+   "ad": "Islak giysiyi kes, termal örtüyle ısıt",
+   "grup": "pozisyon",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Termal örtü serildi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "ortu"
+    ]
+   },
+   "gerekce": "Üşüyen hastanın kanı pıhtılaşmaz.",
+   "zorunlu": true,
+   "sira": 6,
+   "bolge": "bacak"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "zorunlu": true,
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ]
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "gerekce": "Nabız, ritim ve oksijeni sürekli izlemek için.",
+   "oner": true,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "oyku",
+   "ad": "Tanıktan ve hastadan öykü al",
+   "grup": "oyku",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "60 km hızla çarpmış, bayılmamış. İlaç kullanmıyor, alerjisi yok. Kaza 12 dakika önce."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Hız, bilinç kaybı ve kaza saati hastanede kararları değiştirir.",
+   "zorunlu": true
+  },
+  {
+   "id": "gevset",
+   "ad": "Turnikeyi gevşetip kanamaya bak",
+   "grup": "kanama",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kanama yeniden başladı. Turnike sahada gevşetilmez.",
+   "zararEtki": {
+    "bar": -18
+   },
+   "kosul": {
+    "hepsi": [
+     "turnike"
+    ]
+   },
+   "kosulMesaj": "Turnike takılı değil."
+  },
+  {
+   "id": "cok_sivi",
+   "ad": "Serum fizyolojik 2000 ml hızlı",
+   "grup": "damar",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Fazla sıvı kanı sulandırır, tansiyonu yükseltip pıhtıyı söker.",
+   "zararEtki": {
+    "bar": -13
+   },
+   "malzeme": "sivi",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Önce damar yolu aç."
+  },
+  {
+   "id": "tek_kask",
+   "ad": "Kaskı tek başına çek çıkar",
+   "grup": "pozisyon",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Boyun kontrolsüz oynadı. Kask iki kişiyle çıkarılır.",
+   "zararEtki": {
+    "bar": -12,
+    "ekle": [
+     "kask_cikti"
+    ]
+   },
+   "bolge": "gogus",
+   "kosul": {
+    "hicbiri": [
+     "kask_cikti"
+    ]
+   },
+   "kosulMesaj": "Kask çıkarıldı."
+  },
+  {
+   "id": "otur",
+   "ad": "Oturtup bacağına baktır",
+   "grup": "pozisyon",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Omurga yaralanması dışlanmadı ve tansiyonu düşük. Bilinci bulanıklaştı.",
+   "zararEtki": {
+    "bar": -12
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "yandan",
+   "kosul": {
+    "hicbiri": [
+     "cevre"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Bir araç hızla yanınızdan geçti. Ekip arkadaşın geri çekilip trafiği yönetmek zorunda kaldı.",
+   "etki": {
+    "ekip": -1
+   }
+  },
+  {
+   "id": "usudu",
+   "kosul": {
+    "sureMin": 120,
+    "hicbiri": [
+     "ortu"
+    ]
+   },
+   "metin": "Hasta titriyor, dudakları morarıyor.",
+   "etki": {
+    "bar": -5
+   }
+  },
+  {
+   "id": "bulanik",
+   "kosul": {
+    "barAlt": 28
+   },
+   "metin": "Hasta uykuya meylediyor, sorulara geç yanıt veriyor.",
+   "etki": {
+    "bar": -2
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Hastaneye hangi ön tanıyı bildiriyorsun?",
+  "aciklama": "Tansiyon, nabız ve cildi düşün.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Alerjik şok",
+    "aciklama": "Döküntü ve hırıltı yok, belirgin kanama var."
+   },
+   {
+    "id": "dogru",
+    "metin": "Kanamaya bağlı şok",
+    "dogru": true,
+    "aciklama": "Ağır bacak kanaması, düşük tansiyon, hızlı nabız ve soğuk cilt."
+   },
+   {
+    "id": "y0",
+    "metin": "Omurilik şoku",
+    "aciklama": "Bunda nabız yavaş, cilt sıcaktır."
+   },
+   {
+    "id": "y1",
+    "metin": "Kalp krizi",
+    "aciklama": "Genç travma hastasında önce kanama düşünülür."
+   }
+  ]
+ },
+ "kaynak": "Büyük travma kılavuzları (turnike, sistolik 80-90 hedefi, ilk 3 saatte traneksamik asit 1 g). 250 ml'lik bolus kaynakla doğrulanamadı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+}

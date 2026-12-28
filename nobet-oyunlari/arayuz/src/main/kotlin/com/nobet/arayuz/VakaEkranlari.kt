@@ -16,16 +16,21 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.drawscope.scale
+import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import com.nobet.motor.*
 import com.nobet.veri.VakaGirdisi
 import kotlinx.coroutines.delay
 
+/** [oran] 1 ise sahnenin tam genişliği, küçükse ortasına yakınlaşmış hâli görünür. */
 @Composable
-fun Kapak(s: Sahne?, modifier: Modifier) = Canvas(modifier.clipToBounds()) {
-    if (s != null) { val k = size.width / s.en; scale(k, k, androidx.compose.ui.geometry.Offset.Zero) { s.ciz(this, null, 0f) } }
+fun Kapak(s: Sahne?, modifier: Modifier, oran: Float = 1f) = Canvas(modifier.clipToBounds()) {
+    if (s != null) { val k = size.width / (s.en * oran); translate(-s.en * (1 - oran) / 2 * k, if (oran < 1) -40f * k else 0f) { scale(k, k, Offset.Zero) { s.ciz(this, null, 0f) } } }
 }
 
 @Composable
@@ -51,9 +56,13 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
             }
         }
     }
-    vm.vakalar.forEach { g ->
+    val hazir = vm.vakalar.filterIsInstance<VakaGirdisi.Hazir>().map { it.vaka }
+    val siradaki = hazir.firstOrNull { vm.ilerleme.enIyi(it.id) == null }
+    siradaki?.let { v -> VakaKarti(t, v) { vm.vakaAc(v) } }
+    Metin("Bütün vakalar (${hazir.count { vm.ilerleme.enIyi(it.id) != null }}/${hazir.size} oynandı)", Yazi.baslik)
+    vm.vakalar.sortedBy { (it as? VakaGirdisi.Hazir)?.vaka?.kategori ?: "~" }.forEach { g ->
         when (g) {
-            is VakaGirdisi.Hazir -> VakaKarti(t, g.vaka, vm.ilerleme.enIyi(g.id)) { vm.vakaAc(g.vaka) }
+            is VakaGirdisi.Hazir -> VakaSatiri(t, g.vaka, vm.ilerleme.enIyi(g.id)) { vm.vakaAc(g.vaka) }
             is VakaGirdisi.Bozuk -> Column(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).padding(16.dp)) {
                 Metin("Bu vaka açılamadı", Yazi.alt, r = renk.soluk)
                 Metin("Uygulamayı güncellemeyi dene.", Yazi.kucuk, r = renk.soluk)
@@ -64,14 +73,24 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
 }
 
 @Composable
-private fun VakaKarti(t: UygulamaTanimi, v: Vaka, enIyi: Int?, tik: () -> Unit) =
+private fun VakaSatiri(t: UygulamaTanimi, v: Vaka, enIyi: Int?, tik: () -> Unit) =
+    Row(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).clickable(onClickLabel = "Vakayı aç", role = Role.Button, onClick = tik), verticalAlignment = Alignment.CenterVertically) {
+        Kapak(t.sahneler[v.sahne], Modifier.size(104.dp, 92.dp), .52f)
+        Column(Modifier.weight(1f).padding(horizontal = 14.dp, vertical = 10.dp), Arrangement.spacedBy(4.dp)) {
+            Metin(v.baslik, Yazi.alt)
+            Metin(if (v.taslak) "${v.kategori} · Taslak" else v.kategori, Yazi.kucuk, r = renk.soluk)
+        }
+        if (enIyi != null) Metin("$enIyi", Yazi.baslik, Modifier.padding(end = 16.dp).semantics { contentDescription = "En iyi puan $enIyi" }, barRengi(enIyi.toDouble()))
+    }
+
+@Composable
+private fun VakaKarti(t: UygulamaTanimi, v: Vaka, tik: () -> Unit) =
     Column(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).clickable(onClickLabel = "Vakayı aç", role = Role.Button, onClick = tik)) {
         Kapak(t.sahneler[v.sahne], Modifier.fillMaxWidth().height(230.dp))
         Column(Modifier.padding(16.dp), Arrangement.spacedBy(8.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Etiket(v.kategori)
+                Etiket("Sıradaki vaka"); Etiket(v.kategori)
                 if (v.taslak) Etiket("Taslak", true)
-                if (enIyi != null) Etiket("En iyi $enIyi")
             }
             Metin(v.baslik, Yazi.baslik)
             Metin(v.anons, Yazi.govde, r = renk.soluk)

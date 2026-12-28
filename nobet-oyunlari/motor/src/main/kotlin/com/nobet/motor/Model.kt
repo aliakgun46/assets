@@ -80,6 +80,8 @@ data class Islem(
     val zararAciklama: String = "",
     val zararEtki: Etki = Etki(),
     val tekrar: Int = 1,
+    /** Bu işlem yapılınca, adı verilen zorunlu işlem de yapılmış sayılır. */
+    val yerine: String? = null,
     val gerekce: String = "",
 )
 
@@ -109,6 +111,8 @@ data class Teslim(
     val kosul: Kosul = Kosul(),
     val kosulMesaj: String = "Şu an teslim edilemez.",
     val secenekler: List<TeslimSecenegi>,
+    /** Sonuç ekranında kararın adı. */
+    val ad: String = "Ön tanı",
 )
 
 @Serializable
@@ -139,6 +143,10 @@ data class Vaka(
     val teslim: Teslim,
     val kaynak: String,
     val uzmanOnayi: UzmanOnayi? = null,
+    /** Vaka başlarken zaten var olan durumlar. */
+    val baslangicOlgulari: List<String> = emptyList(),
+    /** Uygulamanın genel bar adı bu vakaya uymuyorsa. */
+    val barAdi: String? = null,
 ) {
     val taslak get() = uzmanOnayi == null
 
@@ -154,13 +162,14 @@ data class Vaka(
             if (i.grup !in g) add("${i.id}: grup yok: ${i.grup}")
             if (i.malzeme != null && i.malzeme !in m) add("${i.id}: malzeme yok: ${i.malzeme}")
             i.olcumler.filter { it !in o }.forEach { add("${i.id}: ölçüm yok: $it") }
+            if (i.yerine != null && islemler.none { it.id == i.yerine }) add("${i.id}: yerine geçtiği işlem yok: ${i.yerine}")
             if (i.sonuc.isEmpty()) add("${i.id}: sonuç metni yok")
             if (i.sure <= 0) add("${i.id}: süre pozitif olmalı")
             if (i.zarar != null && i.zararAciklama.isBlank()) add("${i.id}: zarar açıklaması yok")
             if ((i.zorunlu || i.guvenlik) && i.gerekce.isBlank()) add("${i.id}: gerekçe yok")
         }
         gruplar.mapNotNull { it.olcum }.filter { it !in o }.forEach { add("grup ölçümü yok: $it") }
-        val uretilen = (islemler.flatMap { it.etki.ekle + it.zararEtki.ekle } + olaylar.flatMap { it.etki.ekle }).toSet()
+        val uretilen = (islemler.flatMap { it.etki.ekle + it.zararEtki.ekle } + olaylar.flatMap { it.etki.ekle } + baslangicOlgulari).toSet()
         val kosullar = islemler.map { it.kosul } + islemler.mapNotNull { it.zarar } +
             islemler.flatMap { i -> i.sonuc.map { it.kosul } } + olaylar.map { it.kosul } +
             degisim.map { it.kosul } + olcumler.flatMap { x -> x.degerler.map { it.kosul } } + teslim.kosul

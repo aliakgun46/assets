@@ -37,12 +37,12 @@ internal fun SonucEkrani(t: UygulamaTanimi, vm: OyunVM, e: Ekran.Sonuc) {
             }
             Blok("Puanın nereden geldi") {
                 Kalem("Zorunlu adımlar", "${p.adimlar} / 50"); Kalem("Doğru sıra", "${p.sira} / 15"); Kalem("Süre", "${p.sure} / 15")
-                Kalem("Ön tanı", "${p.teslim} / 10"); Kalem("Olay yeri güvenliği", "${p.guvenlik} / 10")
+                Kalem(v.teslim.ad, "${p.teslim} / 10"); Kalem("Olay yeri güvenliği", "${p.guvenlik} / 10")
                 if (p.zararCezasi > 0) Kalem("Zararlı müdahale", "-${p.zararCezasi}", renk.kotu)
                 if (p.ipucuCezasi > 0) Kalem("İpucu", "-${p.ipucuCezasi}", renk.uyari)
                 if (p.kayip) Metin("Kaybedilen vakada en fazla 40 puan alınır.", Yazi.kucuk, r = renk.soluk)
             }
-            p.secim?.let { s -> Blok(if (s.dogru) "Ön tanın doğru: ${s.metin}" else "Ön tanın yanlış: ${s.metin}") {
+            p.secim?.let { s -> Blok("${v.teslim.ad} ${if (s.dogru) "doğru" else "yanlış"}: ${s.metin}") {
                 Metin(s.aciklama, Yazi.govde)
                 if (!s.dogru) v.teslim.secenekler.first { it.dogru }.let { Metin("Doğrusu: ${it.metin}. ${it.aciklama}", Yazi.govde, r = renk.iyi) }
             } }

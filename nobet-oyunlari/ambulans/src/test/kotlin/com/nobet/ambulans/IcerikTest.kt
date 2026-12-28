@@ -7,6 +7,8 @@ import java.io.File
 import org.junit.Assert.*
 import org.junit.Test
 
+@org.junit.runner.RunWith(org.robolectric.RobolectricTestRunner::class)
+@org.robolectric.annotation.Config(sdk = [35])
 /** Her vaka dosyası için geçerli olması gereken kurallar. */
 class IcerikTest {
     private val vakalar = File("src/main/assets/vakalar").listFiles()!!.filter { it.extension == "json" }.map {
@@ -19,7 +21,7 @@ class IcerikTest {
     private fun Oyun.ipuclariniIzle(): Oyun {
         while (durum.son == Son.SURUYOR && durum.sure < 1200) {
             while (siradaki().islem?.let { baslat(it.id) is Baslatma.Basladi } == true) Unit
-            if (siradaki().islem == null && durum.surenler.isEmpty() && teslimEngeli() == null)
+            if (siradaki().islem == null && durum.surenler.isEmpty() && teslimEngeli() == null && !bekleyenAdim)
                 teslimEt(vaka.teslim.secenekler.first { it.dogru }.id)
             else tik()
         }
@@ -32,7 +34,8 @@ class IcerikTest {
         Zorluk.entries.forEach { z -> (1L..20L).forEach { t ->
             val o = Oyun(v, z, v.onerilen(), t).ipuclariniIzle()
             assertEquals("${v.id} $z", Son.TESLIM, o.durum.son)
-            assertTrue("${v.id} $z $t: ${o.puanla()}", o.puanla().toplam >= 90)
+            assertTrue("${v.id} $z $t: ${o.puanla()} ${o.durum.sure} sn", o.puanla().toplam >= 90)
+            if (t == 1L) println("${v.id} $z ipucuyla: ${o.durum.sure} / hedef ${v.hedefSure} sn, bar ${o.durum.bar.toInt()}, puan ${o.puanla().toplam}")
         } }
     }
 
@@ -61,6 +64,24 @@ class IcerikTest {
         val v = vakalar.first { it.id == "ari_sokmasi" }
         val o = Oyun(v, Zorluk.KOLAY, v.onerilen(), 1).apply { baslat("yaklas"); repeat(7) { tik() } }
         assertEquals(1, o.durum.ekip)
+    }
+
+    @Test fun `on vaka var ve simgeler tanimli`() {
+        assertEquals(10, vakalar.size)
+        vakalar.forEach { v -> v.gruplar.forEach { assertTrue("${v.id} ${it.simge}", com.nobet.arayuz.simgeVar(it.simge)) } }
+    }
+
+    @Test fun `zararli islemler nedenini soyler`() = vakalar.forEach { v ->
+        v.islemler.filter { it.zarar != null }.forEach { i ->
+            assertTrue("${v.id} ${i.id} aciklamasi yok", (i.zararAciklama ?: "").length > 15)
+        }
+    }
+
+    @Test fun `sahne ve bolgeler icerikle uyusur`() = vakalar.forEach { v ->
+        val sahne = AmbulansNobeti.sahneler[v.sahne]
+        assertNotNull("${v.id} sahnesi yok", sahne)
+        val bolgeler = sahne!!.bolgeler.map { it.id }.toSet()
+        assertEquals(v.id, emptySet<String>(), v.islemler.mapNotNull { it.bolge }.toSet() - bolgeler)
     }
 
     @Test fun `bozuk dosya cokertmez`() {

@@ -51,7 +51,7 @@ class EkranTest {
         cek("00-uyari")
         r.onNodeWithText("Anladım").performClick()
         cek("01-ana")
-        r.onNodeWithText("Piknikte arı sokması").performClick()
+        r.onAllNodesWithText("Piknikte arı sokması")[0].performClick()
         cek("02-anons")
         r.onNodeWithText("Yola çık").performClick()
         r.waitForIdle()
@@ -81,6 +81,33 @@ class EkranTest {
         r.onNodeWithText("Adrenalin 0,5 mg kas içine, uyluk dış yan").performClick()
         r.waitForIdle()
         assertEquals("adrenalin", vm.durum!!.surenler.single().islem.id)
+    }
+
+    /** Her sahne başlangıçta ve müdahale ortasında çizilir. */
+    @Test fun `butun sahneler cizilir`() {
+        r.onNodeWithText("Anladım").performClick()
+        vm.vakalar.forEach { g ->
+            val v = vm.vakaBul(g.id)!!
+            r.runOnUiThread { vm.zorluk = Zorluk.KOLAY; vm.yolaCik(v, v.malzemeler.filter { it.onerilen }.map { it.id }.toSet()); vm.ulastin() }
+            cek("s-${v.id}-1")
+            repeat(400) {
+                val o = vm.oyun!!
+                val s = o.siradaki().islem
+                if (s != null && o.engel(s.id) == null) r.runOnUiThread { vm.islem(s.id) }
+                else if (s == null && o.durum.surenler.isEmpty() && !o.bekleyenAdim) return@repeat
+                else if (o.durum.sure < 330) r.runOnUiThread { vm.tik() }
+            }
+            cek("s-${v.id}-2")
+            r.runOnUiThread { vm.anaya() }
+        }
+    }
+
+    @Test fun `ana ekran oynanan vakalari gosterir`() {
+        r.onNodeWithText("Anladım").performClick()
+        r.runOnUiThread { vm.ilerleme.puanKaydet("ari_sokmasi", 92); vm.ilerleme.puanKaydet("minibus_triyaj", 48); vm.vakaAc(vm.vakaBul("astim_atagi")!!); }
+        r.waitForIdle(); r.runOnUiThread { vm.anaya() }
+        cek("16-ana-liste")
+        r.onNodeWithText("Minibüs kazası, beş yaralı").performScrollTo(); cek("17-ana-liste-alt")
     }
 
     @Test fun `teslim ve sonuc`() {

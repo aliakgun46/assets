@@ -1,13 +1,13 @@
 {
  "id": "ari_sokmasi",
- "surum": 1,
+ "surum": 2,
  "baslik": "Piknikte arı sokması",
  "kategori": "Medikal",
  "anons": "\"Kocamı arı soktu, yüzü şişiyor. Nefes alamıyorum diyor.\"",
  "yer": "Göl kenarı, piknik alanı",
  "kisi": "34 yaş, erkek, 80 kg",
  "ilkBakis": "Örtünün üzerinde sırtüstü yatıyor. Yüzü kızarmış ve şiş, hızlı soluyor. Çevrede arılar uçuyor.",
- "sahne": "piknik",
+ "sahne": "ari_sokmasi",
  "baslangicBar": 50,
  "ekip": 2,
  "hedefSure": 240,
@@ -408,6 +408,25 @@
      "metin": "36,6"
     }
    ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "nea"
+    },
+    {
+     "metin": "sinus"
+    }
+   ]
   }
  ],
  "islemler": [
@@ -492,7 +511,8 @@
     ]
    },
    "oner": true,
-   "gerekce": "Canlandırma ilaçları damar yolundan verilir."
+   "gerekce": "Canlandırma ilaçları damar yolundan verilir.",
+   "yerine": "damar"
   },
   {
    "id": "adrenalin_iv1",
@@ -757,7 +777,8 @@
    "malzeme": "monitor",
    "olcumler": [
     "nabiz",
-    "spo2"
+    "spo2",
+    "ritim"
    ],
    "etki": {
     "ekle": [

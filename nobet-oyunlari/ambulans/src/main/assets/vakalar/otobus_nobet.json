@@ -1,0 +1,820 @@
+{
+ "id": "otobus_nobet",
+ "surum": 1,
+ "baslik": "Otogarda durmayan nöbet",
+ "kategori": "Nörolojik",
+ "anons": "\"Bir yolcu yere düştü, titriyor. On dakikadır durmadı.\"",
+ "yer": "Şehirler arası otogar, peron",
+ "kisi": "31 yaş, erkek, 74 kg",
+ "ilkBakis": "Yerde, bütün vücudu kasılıyor. Ağzından köpük geliyor. Etrafında bavullar ve kalabalık var.",
+ "sahne": "otobus_nobet",
+ "baslangicBar": 48,
+ "ekip": 2,
+ "hedefSure": 160,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "nobet_durdu"
+    ]
+   },
+   "saniyede": -0.12
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "maske"
+    ]
+   },
+   "saniyede": 0.13
+  },
+  {
+   "saniyede": 0.18
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "olcum",
+   "ad": "Şeker, ateş",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "seker"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı",
+   "onerilen": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hicbiri": [
+       "nobet_durdu"
+      ]
+     },
+     "metin": "138"
+    },
+    {
+     "metin": "104"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "maske",
+       "nobet_durdu"
+      ]
+     },
+     "metin": "96"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "maske"
+      ]
+     },
+     "metin": "91"
+    },
+    {
+     "metin": "84"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "sinus"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hicbiri": [
+       "nobet_durdu"
+      ]
+     },
+     "metin": "164/96"
+    },
+    {
+     "metin": "134/82"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hicbiri": [
+       "nobet_durdu"
+      ]
+     },
+     "metin": "3"
+    },
+    {
+     "kosul": {
+      "barAlt": 80
+     },
+     "metin": "10"
+    },
+    {
+     "metin": "13"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hicbiri": [
+       "nobet_durdu"
+      ]
+     },
+     "metin": "8"
+    },
+    {
+     "metin": "16"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "98"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "37,3"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, maske ve gözlük tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan ve vücut sıvısı temasına karşı önce kendini koru.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Bavulları çek, kalabalığı uzaklaştır",
+   "grup": "cevre",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Çevresi boşaltıldı, peron kenarından uzakta."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Kasılan hasta sert eşyalara çarpar.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "bas",
+   "ad": "Başının altına yumuşak destek koy, saate bak",
+   "grup": "pozisyon",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Başı ceketle desteklendi. Nöbet süresi tutuluyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bas"
+    ]
+   },
+   "gerekce": "Nöbet sırasında amaç yaralanmayı önlemektir. 5 dakikayı geçerse ilaç gerekir.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "yuz"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Rezervuarlı maskeyle oksijen ver",
+   "grup": "oksijen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Oksijen başladı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "maske"
+    ]
+   },
+   "gerekce": "Uzayan kasılmada solunum yetersiz kalır.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "gogus",
+   "malzeme": "oksijen"
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri normal, nöbetin nedeni düşük şeker değil."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "seker_bakildi"
+    ]
+   },
+   "gerekce": "Düşük şeker nöbet yapar ve kolayca düzelir. Her nöbette ölçülür.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "kol",
+   "malzeme": "seker",
+   "tekrar": 10,
+   "olcumler": [
+    "seker"
+   ]
+  },
+  {
+   "id": "midazolam",
+   "ad": "Midazolam 10 mg kas içine",
+   "grup": "ilac",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Uyluğa yapıldı. Kasılmalar bir dakika içinde azalacak."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "midazolam"
+    ]
+   },
+   "gerekce": "Damar yolu yokken en hızlı seçenektir. Damar yolu açmakla vakit kaybetme.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "uyluk",
+   "malzeme": "ilac",
+   "kosul": {
+    "hicbiri": [
+     "nobet_durdu",
+     "diazepam"
+    ]
+   },
+   "kosulMesaj": "Nöbet durdu ya da başka bir nöbet ilacı verildi."
+  },
+  {
+   "id": "yan",
+   "ad": "Yan yatır, ağzını aspire et",
+   "grup": "pozisyon",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Yan pozisyona alındı, ağız içi temizlendi."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "rahat"
+    ]
+   },
+   "gerekce": "Nöbet durunca salgılar ve dil havayolunu tıkayabilir.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "bacak",
+   "kosul": {
+    "hepsi": [
+     "nobet_durdu"
+    ]
+   },
+   "kosulMesaj": "Kasılırken zorla çevirme, nöbetin durmasını bekle."
+  },
+  {
+   "id": "birincil",
+   "ad": "Bilinç ve solunumu yeniden değerlendir",
+   "grup": "muayene",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kasılma yok, derin soluyor, ağrıya yanıt veriyor. İki kolunu da oynatıyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "birincil"
+    ]
+   },
+   "gerekce": "İlaçtan sonra solunum baskılanabilir. Yakından izle.",
+   "zorunlu": true,
+   "sira": 5,
+   "kosul": {
+    "hepsi": [
+     "nobet_durdu"
+    ]
+   },
+   "kosulMesaj": "Nöbet sürerken bilinç değerlendirilemez.",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "gerekce": "Nabız, ritim ve oksijeni sürekli izlemek için.",
+   "zorunlu": true,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ]
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Nöbet tekrarlarsa ilaç yolu hazır olur.",
+   "oner": true,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "diazepam",
+   "ad": "Diazepam 10 mg damardan yavaş",
+   "grup": "ilac",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Diazepam yavaşça verildi."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "diazepam"
+    ]
+   },
+   "yerine": "midazolam",
+   "malzeme": "ilac",
+   "kosul": {
+    "hicbiri": [
+     "nobet_durdu",
+     "midazolam"
+    ],
+    "hepsi": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Damar yolu gerekir ve başka nöbet ilacı verilmemiş olmalı."
+  },
+  {
+   "id": "oyku",
+   "ad": "Yol arkadaşından öykü al",
+   "grup": "oyku",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Epilepsi hastası. İlacını iki gündür almamış, gece uyumamış. Nöbetten önce düşüp başını çarpmamış."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Bilinen epilepsi, ilaç atlama ve kafa travması sorulur.",
+   "zorunlu": true
+  },
+  {
+   "id": "kasik",
+   "ad": "Dişlerinin arasına kaşık sok",
+   "grup": "pozisyon",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Diş kırılır, parça havayoluna kaçar. Nöbette ağza hiçbir şey konmaz.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "bolge": "yuz"
+  },
+  {
+   "id": "tut",
+   "ad": "Kollarından bacaklarından bastırıp tut",
+   "grup": "pozisyon",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Zorla tutmak kırık ve çıkık yapar, nöbeti durdurmaz.",
+   "zararEtki": {
+    "bar": -9
+   },
+   "bolge": "kol"
+  },
+  {
+   "id": "su",
+   "ad": "Yüzüne su dök, kolonya koklat",
+   "grup": "pozisyon",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Nöbeti durdurmaz, su havayoluna kaçabilir.",
+   "zararEtki": {
+    "bar": -6
+   }
+  },
+  {
+   "id": "fazla",
+   "ad": "Nöbet durduktan sonra bir doz daha midazolam",
+   "grup": "ilac",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Nöbeti durmuş hastada ek doz solunumu durdurabilir.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "nobet_durdu"
+    ]
+   },
+   "kosulMesaj": "Nöbet henüz durmadı."
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş ölç",
+   "grup": "olcum",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Ateş ölçüldü."
+    }
+   ],
+   "olcumler": [
+    "ates"
+   ]
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "durdu",
+   "kosul": {
+    "gecen": {
+     "midazolam": 30
+    },
+    "hepsi": [
+     "midazolam"
+    ]
+   },
+   "metin": "Kasılmalar durdu. Hasta derin ve sesli soluyor.",
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "nobet_durdu"
+    ]
+   }
+  },
+  {
+   "id": "durdu2",
+   "kosul": {
+    "gecen": {
+     "diazepam": 25
+    },
+    "hicbiri": [
+     "nobet_durdu"
+    ],
+    "hepsi": [
+     "diazepam"
+    ]
+   },
+   "metin": "Kasılmalar durdu. Hasta derin ve sesli soluyor.",
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "nobet_durdu"
+    ]
+   }
+  },
+  {
+   "id": "dil",
+   "kosul": {
+    "gecen": {
+     "nobet_durdu": 40
+    },
+    "hicbiri": [
+     "rahat"
+    ],
+    "hepsi": [
+     "nobet_durdu"
+    ]
+   },
+   "metin": "Nöbet sonrası dil geriye kaçtı, hırıltılı soluyor.",
+   "etki": {
+    "bar": -6
+   }
+  },
+  {
+   "id": "telefon",
+   "kosul": {
+    "sureMin": 45,
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Bir yolcu video çekiyor. Görevli araya girip uzaklaştırdı.",
+   "olasilik": 0.5
+  }
+ ],
+ "teslim": {
+  "kosul": {
+   "hepsi": [
+    "nobet_durdu"
+   ]
+  },
+  "kosulMesaj": "Hasta hâlâ kasılıyor. Önce nöbeti durdur.",
+  "soru": "Hastaneye hangi ön tanıyı bildiriyorsun?",
+  "aciklama": "Süreyi ve öyküyü düşün.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Sıcak çarpması",
+    "aciklama": "Ateş yüksek değildi ve bilinen epilepsi var."
+   },
+   {
+    "id": "dogru",
+    "metin": "Uzamış epilepsi nöbeti (status epileptikus)",
+    "dogru": true,
+    "aciklama": "Beş dakikayı aşan, kendiliğinden durmayan nöbettir."
+   },
+   {
+    "id": "y0",
+    "metin": "Bayılma",
+    "aciklama": "Bayılmada kasılma varsa bile saniyeler sürer."
+   },
+   {
+    "id": "y1",
+    "metin": "Düşük kan şekeri",
+    "aciklama": "Kan şekeri 98 ölçüldü."
+   }
+  ]
+ },
+ "kaynak": "Amerikan Epilepsi Derneği kılavuzu ve RAMPART çalışması (40 kg üzeri yetişkinde midazolam 10 mg IM). İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+}

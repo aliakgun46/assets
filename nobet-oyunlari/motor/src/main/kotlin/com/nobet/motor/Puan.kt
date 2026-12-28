@@ -16,7 +16,8 @@ data class PuanDokumu(
 )
 
 internal fun puanHesapla(o: Oyun): PuanDokumu {
-    val iyi = o.yapilanlar.filter { !it.zararli }.associateBy { it.islem.id }
+    val iyi = o.yapilanlar.filter { !it.zararli }.asReversed()
+        .flatMap { y -> listOfNotNull(y.islem.id, y.islem.yerine).map { it to y } }.toMap()
     val zorunlu = o.vaka.islemler.filter { it.zorunlu }
     val guvenlik = o.vaka.islemler.filter { it.guvenlik }
     fun oran(l: List<Islem>) = if (l.isEmpty()) 1.0 else l.count { it.id in iyi }.toDouble() / l.size

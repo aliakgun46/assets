@@ -60,7 +60,7 @@ class Oyun(val vaka: Vaka, val zorluk: Zorluk, canta: Set<String>, val tohum: Lo
     internal var teslimSecimi: TeslimSecenegi? = null
         private set
 
-    var durum = OyunDurumu(bar = vaka.baslangicBar, ekip = vaka.ekip)
+    var durum = OyunDurumu(bar = vaka.baslangicBar, ekip = vaka.ekip, olgular = vaka.baslangicOlgulari.associateWith { 0 })
         private set
 
     fun saglaniyor(k: Kosul): Boolean = with(durum) {
@@ -137,16 +137,23 @@ class Oyun(val vaka: Vaka, val zorluk: Zorluk, canta: Set<String>, val tohum: Lo
         return siradaki()
     }
 
+    /** Yapılmamış ama koşulu henüz oluşmamış zorunlu adım var mı? */
+    val bekleyenAdim get() = vaka.islemler.any { i -> i.zorunlu && !tamamlandi(i.id) }
+
+    private fun tamamlandi(id: String) = yapilanlar.any { !it.zararli && (it.islem.id == id || it.islem.yerine == id) }
+
     /** İpucu hakkı harcamadan sıradaki doğru adım. */
     fun siradaki(): Ipucu {
         val aday = vaka.islemler.firstOrNull { i ->
-            (i.zorunlu || i.guvenlik || i.oner) &&
+            (i.zorunlu || i.guvenlik || i.oner) && !tamamlandi(i.id) &&
                 (engel(i.id).let { it == null || it == "Boşta ekip üyesi yok." }) &&
                 !(i.zarar != null && saglaniyor(i.zarar))
         }
         return when {
             aday != null -> Ipucu(aday, "${aday.ad}. ${aday.gerekce}".trim())
             durum.surenler.isNotEmpty() -> Ipucu(null, "Süren işlemin bitmesini bekle ve değerleri izle.")
+            teslimEngeli() != null -> Ipucu(null, "Şu an bekleme zamanı. Değerleri izle, sıradaki adım birazdan açılacak.")
+            bekleyenAdim -> Ipucu(null, "Şu an yapılacak yeni adım yok. Biraz izle; durum dengeliyse teslim edebilirsin.")
             else -> Ipucu(null, "Temel adımlar tamam. Değerleri kontrol edip teslim edebilirsin.")
         }
     }

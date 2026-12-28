@@ -1,0 +1,1097 @@
+{
+ "id": "minibus_triyaj",
+ "surum": 1,
+ "baslik": "Minibüs kazası, beş yaralı",
+ "kategori": "Çoklu yaralı",
+ "anons": "\"Minibüs devrildi, çok yaralı var! Çabuk gelin!\"",
+ "yer": "Köy yolu, viraj",
+ "kisi": "5 yaralı",
+ "ilkBakis": "Minibüs yol kenarında yan yatmış. Yaralılar çevreye dağılmış. İlk gelen ekip sizsiniz.",
+ "sahne": "minibus_triyaj",
+ "baslangicBar": 60,
+ "ekip": 2,
+ "hedefSure": 150,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "y1_tamam",
+     "y2_tamam",
+     "y3_tamam",
+     "y4_tamam",
+     "y5_tamam"
+    ]
+   },
+   "saniyede": -0.03
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "bildirildi"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "saniyede": 0.16
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "y1",
+   "ad": "Şoför",
+   "simge": "kisi",
+   "taraf": "SOL"
+  },
+  {
+   "id": "y2",
+   "ad": "Genç kadın",
+   "simge": "kisi",
+   "taraf": "SOL"
+  },
+  {
+   "id": "y3",
+   "ad": "Yaşlı adam",
+   "simge": "kisi",
+   "taraf": "SOL"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "y4",
+   "ad": "Orta yaşlı",
+   "simge": "kisi",
+   "taraf": "SAG"
+  },
+  {
+   "id": "y5",
+   "ad": "Öğrenci",
+   "simge": "kisi",
+   "taraf": "SAG"
+  },
+  {
+   "id": "mudahale",
+   "ad": "Müdahale",
+   "simge": "canta",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "triyaj",
+   "ad": "Triyaj kartları",
+   "onerilen": true
+  },
+  {
+   "id": "kanama",
+   "ad": "Kanama kontrol seti",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası",
+   "onerilen": true
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti",
+   "onerilen": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti"
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  }
+ ],
+ "olcumler": [],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, gözlük ve reflektörlü yelek giy",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Çok sayıda yaralı ve trafik var, önce kendini koru.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Trafiği kestir, yakıt sızıntısına bak",
+   "grup": "cevre",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Yol kapatıldı, minibüsün kontağı kapatıldı. Yangın riski yok."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Güvenli olmayan alanda triyaj yapılmaz.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Yaralıların arasına gir",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Beş yaralı var."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "bildir",
+   "ad": "Merkeze durum bildir, ek ambulans iste",
+   "grup": "bildir",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "5 yaralı bildirildi, üç ambulans daha yolda."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Tek ekip beş yaralıya yetmez. Destek hemen istenir.",
+   "zorunlu": true,
+   "sira": 1
+  },
+  {
+   "id": "yuru",
+   "ad": "\"Yürüyebilenler yanıma gelsin\" diye seslen",
+   "grup": "bildir",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Şoför kalkıp yanına geldi. Diğer dördü kalkamadı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "yuruyenler"
+    ]
+   },
+   "gerekce": "START yönteminde ilk adım yürüyenleri ayırmaktır.",
+   "zorunlu": true,
+   "sira": 2
+  },
+  {
+   "id": "y1_bak",
+   "ad": "Şoför: solunum, nabız, bilinç bak",
+   "grup": "y1",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Şoför: Yürüyebiliyor, kolunda sıyrık var. \"Ben iyiyim\" diyor."
+    }
+   ],
+   "etki": {
+    "bar": 1,
+    "ekle": [
+     "y1_bak"
+    ]
+   },
+   "gerekce": "Her yaralıya en fazla 30 saniye ayrılır.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "y1"
+  },
+  {
+   "id": "y1_kirmizi",
+   "ad": "Şoför: Kırmızı kart tak",
+   "grup": "y1",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Yürüyebilen yaralı yeşildir. Konuşması düzgün, solunumu normal. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y1",
+   "kosul": {
+    "hicbiri": [
+     "y1_tamam"
+    ],
+    "hepsi": [
+     "y1_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y1_sari",
+   "ad": "Şoför: Sarı kart tak",
+   "grup": "y1",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Yürüyebilen yaralı yeşildir. Konuşması düzgün, solunumu normal. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y1",
+   "kosul": {
+    "hicbiri": [
+     "y1_tamam"
+    ],
+    "hepsi": [
+     "y1_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y1_yesil",
+   "ad": "Şoför: Yeşil kart tak",
+   "grup": "y1",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "Şoför: Yeşil kart takıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "y1_yesil",
+     "y1_tamam"
+    ]
+   },
+   "gerekce": "Yürüyebilen yaralı yeşildir. Konuşması düzgün, solunumu normal.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "y1",
+   "malzeme": "triyaj",
+   "kosul": {
+    "hepsi": [
+     "y1_bak"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyı değerlendir."
+  },
+  {
+   "id": "y1_siyah",
+   "ad": "Şoför: Siyah kart tak",
+   "grup": "y1",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Yürüyebilen yaralı yeşildir. Konuşması düzgün, solunumu normal. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y1",
+   "kosul": {
+    "hicbiri": [
+     "y1_tamam"
+    ],
+    "hepsi": [
+     "y1_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y2_bak",
+   "ad": "Genç kadın: solunum, nabız, bilinç bak",
+   "grup": "y2",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Genç kadın: Dakikada 36 soluyor. Bilek nabzı zayıf, cildi soğuk. Karnını tutuyor."
+    }
+   ],
+   "etki": {
+    "bar": 1,
+    "ekle": [
+     "y2_bak"
+    ]
+   },
+   "gerekce": "Her yaralıya en fazla 30 saniye ayrılır.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "y2"
+  },
+  {
+   "id": "y2_kirmizi",
+   "ad": "Genç kadın: Kırmızı kart tak",
+   "grup": "y2",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "Genç kadın: Kırmızı kart takıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "y2_kirmizi",
+     "y2_tamam"
+    ]
+   },
+   "gerekce": "Solunum 30'un üzerinde: kırmızı. Hemen müdahale gerekir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "y2",
+   "malzeme": "triyaj",
+   "kosul": {
+    "hepsi": [
+     "y2_bak"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyı değerlendir."
+  },
+  {
+   "id": "y2_sari",
+   "ad": "Genç kadın: Sarı kart tak",
+   "grup": "y2",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Solunum 30'un üzerinde: kırmızı. Hemen müdahale gerekir. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y2",
+   "kosul": {
+    "hicbiri": [
+     "y2_tamam"
+    ],
+    "hepsi": [
+     "y2_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y2_yesil",
+   "ad": "Genç kadın: Yeşil kart tak",
+   "grup": "y2",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Solunum 30'un üzerinde: kırmızı. Hemen müdahale gerekir. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y2",
+   "kosul": {
+    "hicbiri": [
+     "y2_tamam"
+    ],
+    "hepsi": [
+     "y2_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y2_siyah",
+   "ad": "Genç kadın: Siyah kart tak",
+   "grup": "y2",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Solunum 30'un üzerinde: kırmızı. Hemen müdahale gerekir. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y2",
+   "kosul": {
+    "hicbiri": [
+     "y2_tamam"
+    ],
+    "hepsi": [
+     "y2_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y3_bak",
+   "ad": "Yaşlı adam: solunum, nabız, bilinç bak",
+   "grup": "y3",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yaşlı adam: Yürüyemiyor, bacağı şişmiş. Solunum 20, bilek nabzı var, söyleneni yapıyor."
+    }
+   ],
+   "etki": {
+    "bar": 1,
+    "ekle": [
+     "y3_bak"
+    ]
+   },
+   "gerekce": "Her yaralıya en fazla 30 saniye ayrılır.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "y3"
+  },
+  {
+   "id": "y3_kirmizi",
+   "ad": "Yaşlı adam: Kırmızı kart tak",
+   "grup": "y3",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Yürüyemiyor ama solunum, nabız ve bilinç iyi: sarı, bekleyebilir. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y3",
+   "kosul": {
+    "hicbiri": [
+     "y3_tamam"
+    ],
+    "hepsi": [
+     "y3_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y3_sari",
+   "ad": "Yaşlı adam: Sarı kart tak",
+   "grup": "y3",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "Yaşlı adam: Sarı kart takıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "y3_sari",
+     "y3_tamam"
+    ]
+   },
+   "gerekce": "Yürüyemiyor ama solunum, nabız ve bilinç iyi: sarı, bekleyebilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "y3",
+   "malzeme": "triyaj",
+   "kosul": {
+    "hepsi": [
+     "y3_bak"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyı değerlendir."
+  },
+  {
+   "id": "y3_yesil",
+   "ad": "Yaşlı adam: Yeşil kart tak",
+   "grup": "y3",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Yürüyemiyor ama solunum, nabız ve bilinç iyi: sarı, bekleyebilir. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y3",
+   "kosul": {
+    "hicbiri": [
+     "y3_tamam"
+    ],
+    "hepsi": [
+     "y3_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y3_siyah",
+   "ad": "Yaşlı adam: Siyah kart tak",
+   "grup": "y3",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Yürüyemiyor ama solunum, nabız ve bilinç iyi: sarı, bekleyebilir. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y3",
+   "kosul": {
+    "hicbiri": [
+     "y3_tamam"
+    ],
+    "hepsi": [
+     "y3_bak"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y4_bak",
+   "ad": "Orta yaşlı adam: solunum, nabız, bilinç bak",
+   "grup": "y4",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Orta yaşlı adam: Solumuyor."
+    }
+   ],
+   "etki": {
+    "bar": 1,
+    "ekle": [
+     "y4_bak"
+    ]
+   },
+   "gerekce": "Her yaralıya en fazla 30 saniye ayrılır.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "y4"
+  },
+  {
+   "id": "y4_hava",
+   "ad": "Orta yaşlı adam: başı geri al, havayolunu aç",
+   "grup": "y4",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Orta yaşlı adam: Havayolu açıldı, hâlâ solumuyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "y4_hava"
+    ]
+   },
+   "gerekce": "Solumayan yaralıda renk vermeden önce havayolu bir kez açılır.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "y4",
+   "kosul": {
+    "hepsi": [
+     "y4_bak"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyı değerlendir."
+  },
+  {
+   "id": "y4_kirmizi",
+   "ad": "Orta yaşlı adam: Kırmızı kart tak",
+   "grup": "y4",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Havayolu açılınca da solumadı: siyah. Kaynak kurtarılabilecek yaralılara ayrılır. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y4",
+   "kosul": {
+    "hicbiri": [
+     "y4_tamam"
+    ],
+    "hepsi": [
+     "y4_bak",
+     "y4_hava"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y4_sari",
+   "ad": "Orta yaşlı adam: Sarı kart tak",
+   "grup": "y4",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Havayolu açılınca da solumadı: siyah. Kaynak kurtarılabilecek yaralılara ayrılır. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y4",
+   "kosul": {
+    "hicbiri": [
+     "y4_tamam"
+    ],
+    "hepsi": [
+     "y4_bak",
+     "y4_hava"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y4_yesil",
+   "ad": "Orta yaşlı adam: Yeşil kart tak",
+   "grup": "y4",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Havayolu açılınca da solumadı: siyah. Kaynak kurtarılabilecek yaralılara ayrılır. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y4",
+   "kosul": {
+    "hicbiri": [
+     "y4_tamam"
+    ],
+    "hepsi": [
+     "y4_bak",
+     "y4_hava"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y4_siyah",
+   "ad": "Orta yaşlı adam: Siyah kart tak",
+   "grup": "y4",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "Orta yaşlı adam: Siyah kart takıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "y4_siyah",
+     "y4_tamam"
+    ]
+   },
+   "gerekce": "Havayolu açılınca da solumadı: siyah. Kaynak kurtarılabilecek yaralılara ayrılır.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "y4",
+   "malzeme": "triyaj",
+   "kosul": {
+    "hepsi": [
+     "y4_bak",
+     "y4_hava"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyı değerlendir. Solumuyorsa havayolunu aç."
+  },
+  {
+   "id": "y5_bak",
+   "ad": "Lise öğrencisi: solunum, nabız, bilinç bak",
+   "grup": "y5",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Lise öğrencisi: Solumuyor. Başı öne düşmüş."
+    }
+   ],
+   "etki": {
+    "bar": 1,
+    "ekle": [
+     "y5_bak"
+    ]
+   },
+   "gerekce": "Her yaralıya en fazla 30 saniye ayrılır.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "y5"
+  },
+  {
+   "id": "y5_hava",
+   "ad": "Lise öğrencisi: başı geri al, havayolunu aç",
+   "grup": "y5",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Lise öğrencisi: Havayolu açıldı, solumaya başladı!"
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "y5_hava"
+    ]
+   },
+   "gerekce": "Solumayan yaralıda renk vermeden önce havayolu bir kez açılır.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "y5",
+   "kosul": {
+    "hepsi": [
+     "y5_bak"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyı değerlendir."
+  },
+  {
+   "id": "y5_kirmizi",
+   "ad": "Lise öğrencisi: Kırmızı kart tak",
+   "grup": "y5",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "Lise öğrencisi: Kırmızı kart takıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "y5_kirmizi",
+     "y5_tamam"
+    ]
+   },
+   "gerekce": "Havayolu açılınca solumaya başladı: kırmızı.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "y5",
+   "malzeme": "triyaj",
+   "kosul": {
+    "hepsi": [
+     "y5_bak",
+     "y5_hava"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyı değerlendir. Solumuyorsa havayolunu aç."
+  },
+  {
+   "id": "y5_sari",
+   "ad": "Lise öğrencisi: Sarı kart tak",
+   "grup": "y5",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Havayolu açılınca solumaya başladı: kırmızı. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y5",
+   "kosul": {
+    "hicbiri": [
+     "y5_tamam"
+    ],
+    "hepsi": [
+     "y5_bak",
+     "y5_hava"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y5_yesil",
+   "ad": "Lise öğrencisi: Yeşil kart tak",
+   "grup": "y5",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Havayolu açılınca solumaya başladı: kırmızı. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y5",
+   "kosul": {
+    "hicbiri": [
+     "y5_tamam"
+    ],
+    "hepsi": [
+     "y5_bak",
+     "y5_hava"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "y5_siyah",
+   "ad": "Lise öğrencisi: Siyah kart tak",
+   "grup": "y5",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanlış renk. Havayolu açılınca solumaya başladı: kırmızı. Doğru kartı tak.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "malzeme": "triyaj",
+   "bolge": "y5",
+   "kosul": {
+    "hicbiri": [
+     "y5_tamam"
+    ],
+    "hepsi": [
+     "y5_bak",
+     "y5_hava"
+    ]
+   },
+   "kosulMesaj": "Yaralı değerlendirilmedi ya da kartı zaten doğru."
+  },
+  {
+   "id": "kanama",
+   "ad": "Genç kadını yan yatır, bacaklarını topla, ısıt",
+   "grup": "mudahale",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Termal örtü serildi, ağrısı biraz azaldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "y2_ortu"
+    ]
+   },
+   "kosul": {
+    "hepsi": [
+     "y2_tamam"
+    ]
+   },
+   "kosulMesaj": "Önce bütün yaralıları değerlendir ve kartlarını tak."
+  },
+  {
+   "id": "masaj",
+   "ad": "Solumayan adama kalp masajı başlat",
+   "grup": "mudahale",
+   "sure": 20,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Tek ekipsin ve dört yaralı bekliyor. Çok yaralılı olayda masaj triyajı durdurur.",
+   "zararEtki": {
+    "bar": -14
+   }
+  },
+  {
+   "id": "ilk_gelen",
+   "ad": "En çok bağıranla ilgilen",
+   "grup": "mudahale",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bağırabilen yaralının havayolu açıktır. Sessiz yaralılar daha acildir.",
+   "zararEtki": {
+    "bar": -10
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "yakin",
+   "kosul": {
+    "sureMin": 50,
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Bir köylü yaralıyı kendi aracıyla götürmek istiyor. İkna edip durdurdun.",
+   "olasilik": 0.6
+  },
+  {
+   "id": "sessiz",
+   "kosul": {
+    "sureMin": 110,
+    "hicbiri": [
+     "y5_hava"
+    ]
+   },
+   "metin": "Öğrencinin dudakları morarıyor, kimse yanında değil!",
+   "etki": {
+    "bar": -10
+   }
+  },
+  {
+   "id": "arac",
+   "kosul": {
+    "hicbiri": [
+     "cevre"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Yoldan geçen bir araç güçlükle durdu. Ekip arkadaşın trafiği yönetmeye gitti.",
+   "etki": {
+    "ekip": -1
+   }
+  }
+ ],
+ "teslim": {
+  "ad": "Nakil kararı",
+  "soru": "İlk ambulansla kim gitmeli?",
+  "aciklama": "Renklerin anlamını düşün: hangisi hem çok ağır hem kurtarılabilir?",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "En yaşlı yaralı",
+    "aciklama": "Yaş tek başına öncelik değildir. Durumu sarı, bekleyebilir."
+   },
+   {
+    "id": "y1",
+    "metin": "Siyah kartlı yaralı",
+    "aciklama": "Havayolu açılınca da solumadı. Kaynak kurtarılabileceklere ayrılır."
+   },
+   {
+    "id": "y2",
+    "metin": "Şoför",
+    "aciklama": "Yürüyebiliyor, en son gider."
+   },
+   {
+    "id": "dogru",
+    "metin": "Kırmızı kartlılar: genç kadın ve öğrenci",
+    "dogru": true,
+    "aciklama": "Kırmızı, hemen tedaviyle kurtarılabilecek yaralı demektir."
+   }
+  ]
+ },
+ "kaynak": "START triyaj yöntemi (yürüme, solunum 30/dk, nabız, basit emir). İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor.",
+ "barAdi": "Olay yeri"
+}

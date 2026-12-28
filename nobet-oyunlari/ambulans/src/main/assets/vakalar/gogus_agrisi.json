@@ -1,0 +1,747 @@
+{
+ "id": "gogus_agrisi",
+ "surum": 1,
+ "baslik": "Dükkânda göğüs ağrısı",
+ "kategori": "Kardiyak",
+ "anons": "\"Babamın göğsüne taş oturmuş gibi. Kolu uyuşuyor, buz gibi terliyor.\"",
+ "yer": "Mahalle bakkalı",
+ "kisi": "58 yaş, erkek, 90 kg",
+ "ilkBakis": "Sandalyede oturuyor, eli göğsünde. Soluk ve terli. Konuşabiliyor.",
+ "sahne": "gogus_agrisi",
+ "baslangicBar": 58,
+ "ekip": 2,
+ "hedefSure": 180,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "vf_risk"
+    ]
+   },
+   "saniyede": 0.16
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "asa",
+     "bildirildi"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "asa"
+    ]
+   },
+   "saniyede": 0.03
+  },
+  {
+   "saniyede": 0.13
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "olcum",
+   "ad": "Şeker, ateş",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "seker"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "118"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "104"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "96"
+    },
+    {
+     "metin": "84"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "95"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "st"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "84/50"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "108/70"
+    },
+    {
+     "metin": "132/82"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "15"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "20"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "138"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "36,5"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, maske ve gözlük tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan ve vücut sıvısı temasına karşı önce kendini koru.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Girişi aç, sedye yolunu hazırla",
+   "grup": "cevre",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Kasa önü boşaltıldı, sedye için yer açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Dar alanda önce güvenli ve kısa bir çıkış yolu gerekir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "birincil",
+   "ad": "Bilinç, havayolu, solunum, dolaşım bak",
+   "grup": "muayene",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Bilinci açık. Cildi soğuk ve terli. Solunumu hafif hızlı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "birincil"
+    ]
+   },
+   "gerekce": "Hayatı tehdit eden sorunu ilk bakışta bulmak için.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "yuz",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "gerekce": "Nabız, ritim ve oksijeni sürekli izlemek için.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "ekg",
+   "ad": "12 derivasyonlu EKG çek",
+   "grup": "monitor",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Göğüs derivasyonlarında belirgin ST yükselmesi: ön duvar kalp krizi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "ekg"
+    ]
+   },
+   "gerekce": "Göğüs ağrısında ilk 10 dakikada çekilir. Tedavi yolunu EKG belirler.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "kosul": {
+    "hepsi": [
+     "monitor"
+    ]
+   },
+   "kosulMesaj": "Önce monitörü bağla."
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "zorunlu": true,
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ]
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al: ağrı, alerji, ilaçlar",
+   "grup": "oyku",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Ağrı 40 dakika önce başlamış, sol kola yayılıyor. Aspirin alerjisi ve kanaması yok. Dün gece sildenafil kullanmış."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Aspirin ve nitrat vermeden önce alerji, kanama ve sildenafil sorulur.",
+   "zorunlu": true,
+   "sira": 3
+  },
+  {
+   "id": "asa",
+   "ad": "Aspirin 300 mg çiğnet",
+   "grup": "ilac",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Aspirin çiğnetildi."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "asa"
+    ]
+   },
+   "gerekce": "Pıhtının büyümesini yavaşlatır. Alerji ve aktif kanama yoksa hemen verilir.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "yuz",
+   "malzeme": "ilac",
+   "zarar": {
+    "hicbiri": [
+     "oyku"
+    ]
+   },
+   "zararAciklama": "Alerji ve kanama sorulmadan verildi.",
+   "zararEtki": {
+    "bar": 4,
+    "ekle": [
+     "asa"
+    ]
+   }
+  },
+  {
+   "id": "bildir",
+   "ad": "Anjiyo yapabilen merkeze haber ver",
+   "grup": "bildir",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "EKG gönderildi, anjiyo ekibi hazırlanıyor."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Tıkalı damarın hızla açılması için en yakın değil, uygun hastane seçilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "kosul": {
+    "hepsi": [
+     "ekg"
+    ]
+   },
+   "kosulMesaj": "Önce 12 derivasyonlu EKG çek."
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Ritim bozulursa ilaç vermek için hazır olmalı.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "otur",
+   "ad": "Yarı oturur pozisyonda dinlendir",
+   "grup": "pozisyon",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Sırtı desteklendi, sıkı giysileri gevşetildi."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "rahat"
+    ]
+   },
+   "gerekce": "Kalbin yükünü azaltır.",
+   "oner": true,
+   "bolge": "bacak"
+  },
+  {
+   "id": "nitrat",
+   "ad": "Dil altı nitrogliserin ver",
+   "grup": "ilac",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Sildenafil alan hastada nitrat tansiyonu tehlikeli biçimde düşürür. Öyküde sorulmalıydı.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "bolge": "yuz",
+   "malzeme": "ilac"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Yüksek akım oksijen ver",
+   "grup": "oksijen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "SpO₂ %95. Oksijeni normal olan kalp krizinde rutin oksijen yarar sağlamaz.",
+   "zararEtki": {
+    "bar": -2,
+    "ekle": [
+     "maske"
+    ]
+   },
+   "bolge": "yuz",
+   "malzeme": "oksijen"
+  },
+  {
+   "id": "yurut",
+   "ad": "Ambulansa kadar yürüt",
+   "grup": "pozisyon",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yürümek kalbin yükünü artırır. Sandalye ya da sedyeyle taşı.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "bolge": "bacak"
+  },
+  {
+   "id": "igne",
+   "ad": "Ağrı için kas içine iğne yap",
+   "grup": "ilac",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kas içi iğne sonraki pıhtı eritici tedavide kanama yapar ve testleri bozar.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "bolge": "uyluk",
+   "malzeme": "ilac"
+  },
+  {
+   "id": "ses",
+   "ad": "Akciğerleri dinle",
+   "grup": "muayene",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Akciğer sesleri temiz."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dinlendi"
+    ]
+   },
+   "bolge": "gogus",
+   "tekrar": 10
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri ölçüldü."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "seker_bakildi"
+    ]
+   },
+   "bolge": "kol",
+   "malzeme": "seker",
+   "tekrar": 10,
+   "olcumler": [
+    "seker"
+   ]
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "ekstra",
+   "kosul": {
+    "sureMin": 150,
+    "hicbiri": [
+     "asa"
+    ]
+   },
+   "metin": "Monitörde sık erken atımlar var. Hasta çarpıntı hissediyor.",
+   "olasilik": 0.7,
+   "etki": {
+    "bar": -5,
+    "ekle": [
+     "vf_risk"
+    ]
+   }
+  },
+  {
+   "id": "kaygi",
+   "kosul": {
+    "sureMin": 70,
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Hasta \"Ölüyor muyum?\" diye soruyor. Oğlu paniğe kapıldı.",
+   "olasilik": 0.6,
+   "etki": {
+    "bar": -1
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Hastaneye hangi ön tanıyı bildiriyorsun?",
+  "aciklama": "EKG, ağrının yeri ve terlemeyi birlikte düşün.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Kas ağrısı",
+    "aciklama": "Kas ağrısı bastırınca artar, EKG normaldir."
+   },
+   {
+    "id": "dogru",
+    "metin": "Ön duvar kalp krizi (STEMI)",
+    "dogru": true,
+    "aciklama": "Tipik ağrı, soğuk ter ve göğüs derivasyonlarında ST yükselmesi bunu gösterir."
+   },
+   {
+    "id": "y0",
+    "metin": "Mide yanması",
+    "aciklama": "Soğuk ter ve ST yükselmesi mide yanmasıyla açıklanmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Panik atak",
+    "aciklama": "Panikte ST yükselmesi olmaz. EKG çekmeden bu tanı konmaz."
+   }
+  ]
+ },
+ "kaynak": "Akut koroner sendrom kılavuzları: aspirin, SpO₂ %90 altında oksijen, son 24-48 saatte sildenafil alanda nitrat verilmez. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+}

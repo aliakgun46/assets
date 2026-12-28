@@ -1,0 +1,807 @@
+{
+ "id": "soba_zehirlenmesi",
+ "surum": 1,
+ "baslik": "Sobalı evde baş ağrısı",
+ "kategori": "Zehirlenme",
+ "anons": "\"Annemle babam uyanamıyor. Ben de çok kötüyüm, başım çatlıyor.\"",
+ "yer": "Sobalı ev, oturma odası",
+ "kisi": "52 yaş, kadın, 70 kg",
+ "ilkBakis": "Kanepenin önünde yerde yatıyor, uykulu. Oda ılık ve havasız, soba yanıyor. Kapıda bir genç kusuyor.",
+ "sahne": "soba_zehirlenmesi",
+ "baslangicBar": 48,
+ "ekip": 2,
+ "hedefSure": 170,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "disari",
+     "maske",
+     "bildirildi"
+    ]
+   },
+   "saniyede": -0.12
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "disari",
+     "maske"
+    ]
+   },
+   "saniyede": -0.08
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "disari"
+    ]
+   },
+   "saniyede": 0.07
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "cevre"
+    ]
+   },
+   "saniyede": 0.14
+  },
+  {
+   "saniyede": 0.24
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "olcum",
+   "ad": "Şeker, ateş",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "seker"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "co",
+   "ad": "Karbonmonoksit ölçer",
+   "onerilen": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası"
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "130"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "118"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "106"
+    },
+    {
+     "metin": "92"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "99"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "sinus"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "118/72"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "9"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "12"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "14"
+    },
+    {
+     "metin": "15"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "26"
+    },
+    {
+     "metin": "18"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "116"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "36,4"
+    }
+   ]
+  },
+  {
+   "id": "cohb",
+   "ad": "COHb",
+   "birim": "%",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barUst": 75,
+      "hepsi": [
+       "maske"
+      ]
+     },
+     "metin": "14"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "maske"
+      ]
+     },
+     "metin": "22"
+    },
+    {
+     "metin": "31"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Karbonmonoksit alarmını aç, maskeni tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kokusuz gazı ancak cihaz haber verir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Kapı ve camları aç, sobayı söndürt",
+   "grup": "cevre",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Oda havalandı. Alarm değeri düşüyor. İtfaiyeye haber verildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Karbonmonoksit kokmaz. Havalandırmadan giren kurtarıcı da zehirlenir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "disari",
+   "ad": "Hastayı temiz havaya çıkar",
+   "grup": "pozisyon",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Hasta balkona taşındı."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "disari"
+    ]
+   },
+   "gerekce": "Zehrin kaynağından uzaklaştırmak ilk tedavidir.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "bacak"
+  },
+  {
+   "id": "birincil",
+   "ad": "Bilinç, havayolu, solunum, dolaşım bak",
+   "grup": "muayene",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Havayolu açık, uykulu, sorulara karışık yanıt veriyor. Yanakları kırmızı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "birincil"
+    ]
+   },
+   "gerekce": "Bilinç kaybı ağır zehirlenme göstergesidir.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "yuz",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "oksijen",
+   "ad": "Rezervuarlı maskeyle %100 oksijen",
+   "grup": "oksijen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "15 L/dk oksijen başladı."
+    }
+   ],
+   "etki": {
+    "bar": 9,
+    "ekle": [
+     "maske"
+    ]
+   },
+   "gerekce": "Yüksek oksijen karbonmonoksiti kandan hızla atar. SpO₂ normal görünse bile verilir.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "gogus",
+   "malzeme": "oksijen"
+  },
+  {
+   "id": "cohb",
+   "ad": "Karbonmonoksit ölçerle COHb bak",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "COHb %31: ağır zehirlenme."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cohb"
+    ]
+   },
+   "gerekce": "Normal parmak probu karbonmonoksiti oksijen sanır.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "kol",
+   "malzeme": "co",
+   "olcumler": [
+    "cohb"
+   ]
+  },
+  {
+   "id": "bildir",
+   "ad": "Yüksek basınçlı oksijen merkezine danış",
+   "grup": "bildir",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Hiperbarik merkez hastayı kabul ediyor."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Bilinç kaybı ve yüksek COHb'de hiperbarik tedavi değerlendirilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "kosul": {
+    "hepsi": [
+     "cohb"
+    ]
+   },
+   "kosulMesaj": "Önce COHb değerini ölç."
+  },
+  {
+   "id": "digerleri",
+   "ad": "Evdeki diğer kişileri de çıkar, ikinci ambulans iste",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Baba ve oğul dışarı alındı, ikinci ambulans yolda."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "digerleri"
+    ]
+   },
+   "gerekce": "Aynı havayı soluyan herkes hastadır.",
+   "zorunlu": true,
+   "sira": 3
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "gerekce": "Nabız, ritim ve oksijeni sürekli izlemek için.",
+   "zorunlu": true,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri ölçüldü."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "seker_bakildi"
+    ]
+   },
+   "gerekce": "Bilinç ve sinir sistemi bulgularında kan şekeri her zaman ölçülür.",
+   "zorunlu": true,
+   "bolge": "kol",
+   "malzeme": "seker",
+   "tekrar": 10,
+   "olcumler": [
+    "seker"
+   ]
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ]
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Bilinç bozulursa ilaç ve sıvı yolu hazır olur.",
+   "oner": true,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "oyku",
+   "ad": "Oğlundan öykü al",
+   "grup": "oyku",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Soba gece boyunca yanmış, rüzgâr ters esmiş. Annesi bir süre baygın kalmış. Gebelik yok, kalp hastalığı yok."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Maruz kalma süresi, bayılma, gebelik ve kalp hastalığı tedaviyi değiştirir.",
+   "zorunlu": true
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂ %99, oksijene gerek yok de",
+   "grup": "oksijen",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Parmak probu karbonmonoksiti ayırt edemez. Hasta oksijensiz kalıyor.",
+   "zararEtki": {
+    "bar": -15
+   },
+   "bolge": "yuz"
+  },
+  {
+   "id": "yogurt",
+   "ad": "Yoğurt ve ayran içir",
+   "grup": "ilac",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Zehre etkisi yok. Bilinci bulanık hastada akciğere kaçar.",
+   "zararEtki": {
+    "bar": -10
+   }
+  },
+  {
+   "id": "uyut",
+   "ad": "Dinlensin diye kanepeye yatır",
+   "grup": "pozisyon",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Zehirli ortamda bıraktın. Hasta derinleşti.",
+   "zararEtki": {
+    "bar": -16
+   },
+   "kosul": {
+    "hicbiri": [
+     "disari"
+    ]
+   },
+   "kosulMesaj": "Hasta dışarıda."
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş ölç",
+   "grup": "olcum",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Ateş ölçüldü."
+    }
+   ],
+   "olcumler": [
+    "ates"
+   ]
+  },
+  {
+   "id": "ses",
+   "ad": "Akciğerleri dinle",
+   "grup": "muayene",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Akciğer sesleri temiz."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dinlendi"
+    ]
+   },
+   "bolge": "gogus",
+   "tekrar": 10
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "ekip",
+   "kosul": {
+    "hicbiri": [
+     "cevre"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Alarm çalıyor! Ekip arkadaşının başı döndü, dışarı çıktı.",
+   "etki": {
+    "ekip": -1
+   }
+  },
+  {
+   "id": "baba",
+   "kosul": {
+    "sureMin": 75,
+    "hicbiri": [
+     "digerleri"
+    ]
+   },
+   "metin": "İçeriden bir inleme sesi geldi. Baba hâlâ yatak odasında!",
+   "etki": {
+    "bar": -6
+   }
+  },
+  {
+   "id": "kustu",
+   "kosul": {
+    "sureMin": 60,
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Hasta kustu, ağzı temizlendi.",
+   "olasilik": 0.5,
+   "etki": {
+    "bar": -2
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Hastaneye hangi ön tanıyı bildiriyorsun?",
+  "aciklama": "Aynı evdeki herkesin hasta olmasını düşün.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "İnme",
+    "aciklama": "Tek taraflı güç kaybı yok ve evdeki diğerleri de hasta."
+   },
+   {
+    "id": "dogru",
+    "metin": "Karbonmonoksit zehirlenmesi",
+    "dogru": true,
+    "aciklama": "Soba, birden çok hasta, baş ağrısı ve COHb %31 bunu gösterir."
+   },
+   {
+    "id": "y0",
+    "metin": "Gıda zehirlenmesi",
+    "aciklama": "Bulantı benzer ama bilinç kaybı ve COHb yüksekliği yapmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Grip",
+    "aciklama": "Ateş yok, tablo aynı gece herkeste başladı."
+   }
+  ]
+ },
+ "kaynak": "Genel karbonmonoksit yaklaşımı (normal SpO₂ yanıltır, yüksek akım oksijen, hiperbarik merkeze danışma). Aramada resmî bir kılavuzla doğrulanamadı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+}

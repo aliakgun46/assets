@@ -1,0 +1,842 @@
+{
+ "id": "astim_atagi",
+ "surum": 1,
+ "baslik": "Boya kokusunda nefes darlığı",
+ "kategori": "Medikal",
+ "anons": "\"Kardeşim nefes alamıyor. Fısfısı bitti, konuşamıyor.\"",
+ "yer": "Boyanan daire, salon",
+ "kisi": "27 yaş, kadın, 58 kg",
+ "ilkBakis": "Öne eğilmiş oturuyor, omuzlarıyla soluyor. Tek kelimelik cevap verebiliyor. Odada ağır boya kokusu var.",
+ "sahne": "astim_atagi",
+ "baslangicBar": 48,
+ "ekip": 2,
+ "hedefSure": 260,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "nebul1",
+     "nebul2",
+     "magnezyum"
+    ]
+   },
+   "saniyede": -0.14
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "nebul1",
+     "steroid"
+    ]
+   },
+   "saniyede": -0.07
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "nebul1"
+    ]
+   },
+   "saniyede": -0.02
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "cevre"
+    ]
+   },
+   "saniyede": 0.13
+  },
+  {
+   "saniyede": 0.17
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "olcum",
+   "ad": "Şeker, ateş",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "seker"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "142"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "132"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "118"
+    },
+    {
+     "metin": "102"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "barUst": 50,
+      "hepsi": [
+       "maske"
+      ]
+     },
+     "metin": "96"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "maske"
+      ]
+     },
+     "metin": "92"
+    },
+    {
+     "metin": "88"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "metin": "sinus"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "136/84"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 25
+     },
+     "metin": "12"
+    },
+    {
+     "metin": "15"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "38"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "32"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "26"
+    },
+    {
+     "metin": "20"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "110"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "36,8"
+    }
+   ]
+  },
+  {
+   "id": "akciger",
+   "ad": "Akciğer",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 25
+     },
+     "metin": "Sessiz"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "Hırıltı"
+    },
+    {
+     "metin": "Rahatladı"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, maske ve gözlük tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan ve vücut sıvısı temasına karşı önce kendini koru.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Camları aç, boya kutularını kapat",
+   "grup": "cevre",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Oda havalandı, tetikleyici azaldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Atağı başlatan koku sürdükçe tedavi geç etki eder.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "birincil",
+   "ad": "Konuşma, solunum sayısı ve bilince bak",
+   "grup": "muayene",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Tek kelimeyle konuşuyor, dakikada 32 soluyor, yardımcı kaslar çalışıyor: ağır atak."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "birincil"
+    ]
+   },
+   "gerekce": "Konuşabilmesi atağın ağırlığını gösterir.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "yuz",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "dik",
+   "ad": "Dik oturt, öne yaslandır",
+   "grup": "pozisyon",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Masaya yaslandı, biraz rahatladı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "rahat"
+    ]
+   },
+   "gerekce": "Dik pozisyonda göğüs kafesi daha rahat açılır.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "bacak"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen ver, hedef SpO₂ %94-98",
+   "grup": "oksijen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Maskeyle oksijen başladı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "maske"
+    ]
+   },
+   "gerekce": "SpO₂ %88. Oksijensizlik önce düzeltilir.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "yuz",
+   "malzeme": "oksijen"
+  },
+  {
+   "id": "nebul1",
+   "ad": "Salbutamol 5 mg ve ipratropium 0,5 mg nebül",
+   "grup": "ilac",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Oksijenle çalışan nebül başladı."
+    }
+   ],
+   "etki": {
+    "bar": 9,
+    "ekle": [
+     "nebul",
+     "nebul1"
+    ]
+   },
+   "gerekce": "Daralan hava yollarını açan ilk tedavidir.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "yuz",
+   "malzeme": "ilac"
+  },
+  {
+   "id": "ses",
+   "ad": "Akciğerleri dinle",
+   "grup": "muayene",
+   "sure": 10,
+   "sonuc": [
+    {
+     "kosul": {
+      "barAlt": 25
+     },
+     "metin": "Hava girişi çok az, neredeyse sessiz. Bu tehlike işaretidir."
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "İki tarafta yaygın hırıltı var."
+    },
+    {
+     "metin": "Hırıltı azaldı, hava girişi iyi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dinlendi"
+    ]
+   },
+   "bolge": "gogus",
+   "tekrar": 10
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "gerekce": "Nabız, ritim ve oksijeni sürekli izlemek için.",
+   "zorunlu": true,
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Ağır atakta damardan ilaç gerekebilir.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "steroid",
+   "ad": "Metilprednizolon 80 mg damardan",
+   "grup": "ilac",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kortikosteroid verildi, etkisi saatler içinde başlar."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "steroid"
+    ]
+   },
+   "gerekce": "Hava yolundaki iltihabı azaltır. Etkisi geç başladığı için erken verilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Damar yolu yok."
+  },
+  {
+   "id": "nebul2",
+   "ad": "Salbutamol 5 mg nebülü tekrarla",
+   "grup": "ilac",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "İkinci nebül başladı."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "nebul2"
+    ]
+   },
+   "gerekce": "Yanıt yetersizse nebül tekrarlanır.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "ilac",
+   "kosul": {
+    "gecen": {
+     "nebul1": 60
+    },
+    "hepsi": [
+     "nebul1"
+    ]
+   },
+   "kosulMesaj": "İlk nebülün etkisini bekle."
+  },
+  {
+   "id": "magnezyum",
+   "ad": "Magnezyum sülfat 2 g, 20 dakikada damardan",
+   "grup": "ilac",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Magnezyum infüzyonu başladı, tansiyon izleniyor."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "magnezyum"
+    ]
+   },
+   "gerekce": "İlk nebüle yeterince yanıt vermeyen ağır atakta eklenir.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "damar",
+     "nebul2"
+    ]
+   },
+   "kosulMesaj": "Damar yolu açık olmalı ve nebüle yanıt görülmeli."
+  },
+  {
+   "id": "oyku",
+   "ad": "Ablasından öykü al",
+   "grup": "oyku",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Çocukluktan beri astımlı. Geçen yıl yoğun bakımda yatmış. Bir saattir kötüleşiyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Yoğun bakım öyküsü ölümcül atak riskini gösterir.",
+   "zorunlu": true
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ]
+  },
+  {
+   "id": "yatir",
+   "ad": "Sırtüstü yatır",
+   "grup": "pozisyon",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yatınca solunum daha da zorlaşır. Hasta panikledi.",
+   "zararEtki": {
+    "bar": -15
+   },
+   "bolge": "bacak"
+  },
+  {
+   "id": "sakin",
+   "ad": "Sakinleştirici iğne yap",
+   "grup": "ilac",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Huzursuzluğun nedeni oksijensizlik. Sakinleştirici solunumu durdurabilir.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "uyluk",
+   "malzeme": "ilac"
+  },
+  {
+   "id": "poset",
+   "ad": "Kâğıt torbaya nefes aldır",
+   "grup": "oksijen",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Oksijensiz hastada torba tehlikelidir. Bu bir panik atak değil.",
+   "zararEtki": {
+    "bar": -16
+   },
+   "bolge": "yuz"
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş ölç",
+   "grup": "olcum",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Ateş ölçüldü."
+    }
+   ],
+   "olcumler": [
+    "ates"
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri ölçüldü."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "seker_bakildi"
+    ]
+   },
+   "bolge": "kol",
+   "malzeme": "seker",
+   "tekrar": 10,
+   "olcumler": [
+    "seker"
+   ]
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "yoruldu",
+   "kosul": {
+    "barAlt": 25
+   },
+   "metin": "Hasta yoruldu, başı öne düşüyor. Hırıltı azaldı ama hava girişi de azaldı!",
+   "etki": {
+    "bar": -2
+   }
+  },
+  {
+   "id": "koku",
+   "kosul": {
+    "hicbiri": [
+     "cevre"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Boya kokusu yoğun, ekip arkadaşının başı döndü ve dışarı çıktı.",
+   "etki": {
+    "ekip": -1
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Hastaneye hangi ön tanıyı bildiriyorsun?",
+  "aciklama": "Öykü, dinleme bulgusu ve ilaca yanıtı düşün.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Akciğer sönmesi",
+    "aciklama": "Hava girişi tek tarafta azalırdı. Burada iki tarafta hırıltı var."
+   },
+   {
+    "id": "dogru",
+    "metin": "Ağır astım atağı",
+    "dogru": true,
+    "aciklama": "Bilinen astım, yaygın hırıltı ve nebüle yanıt bunu gösterir."
+   },
+   {
+    "id": "y0",
+    "metin": "Panik atak",
+    "aciklama": "Panikte SpO₂ düşmez, hırıltı olmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Zatürre",
+    "aciklama": "Ateş yok ve tablo bir saat içinde başladı."
+   }
+  ]
+ },
+ "kaynak": "BTS/SIGN astım kılavuzu (salbutamol 5 mg, ipratropium 0,5 mg, magnezyum 2 g / 20 dakika, hedef SpO₂ %94-98). Oyunda bekleme süreleri kısaltıldı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+}

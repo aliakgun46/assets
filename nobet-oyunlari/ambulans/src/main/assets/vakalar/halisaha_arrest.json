@@ -1,0 +1,889 @@
+{
+ "id": "halisaha_arrest",
+ "surum": 1,
+ "baslik": "Halı sahada yığılma",
+ "kategori": "Kardiyak",
+ "anons": "\"Maçta birden yere düştü. Nefes almıyor, arkadaşı kalbine basıyor.\"",
+ "yer": "Halı saha, orta yuvarlak",
+ "kisi": "46 yaş, erkek, 85 kg",
+ "ilkBakis": "Sırtüstü yatıyor, hareketsiz. Bir arkadaşı düzensiz göğüs basısı yapıyor. Yüzü morarmış.",
+ "sahne": "halisaha_arrest",
+ "baslangicBar": 40,
+ "ekip": 3,
+ "hedefSure": 480,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hicbiri": [
+     "kpr"
+    ],
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "saniyede": 0.22
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "arrest",
+     "solutma"
+    ]
+   },
+   "saniyede": 0.03
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "saniyede": 0.06
+  },
+  {
+   "saniyede": -0.1
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "canlandirma",
+   "ad": "KPR",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "96"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "--"
+    },
+    {
+     "metin": "94"
+    }
+   ]
+  },
+  {
+   "id": "ritim",
+   "ad": "Ritim",
+   "birim": "",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "vf"
+    },
+    {
+     "metin": "sinus"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "--"
+    },
+    {
+     "metin": "104/66"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "3"
+    },
+    {
+     "metin": "7"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "12"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "126"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "36,9"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Eldiven, maske ve gözlük tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan ve vücut sıvısı temasına karşı önce kendini koru.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "cevre",
+   "ad": "Kalabalığı uzaklaştır, zemini kontrol et",
+   "grup": "cevre",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Oyuncular kenara alındı. Zemin kuru, defibrilasyon için güvenli."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Islak zemin ve kalabalık defibrilasyonda tehlikedir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "yanit",
+   "ad": "Yanıt, solunum ve nabza bak",
+   "grup": "muayene",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Yanıt yok, solunum yok, şah damarı alınamıyor. Kalp durmuş."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "tanindi"
+    ]
+   },
+   "gerekce": "Arresti 10 saniyeyi geçmeden tanı.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "yuz",
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastanın nabzı geri geldi.",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "kpr",
+   "ad": "Kaliteli göğüs basısı başlat",
+   "grup": "canlandirma",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Dakikada 100-120 hızında, 5-6 cm derinlikte bası başladı. Bir ekip üyesi masajda."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "kpr"
+    ],
+    "ekip": -1
+   },
+   "gerekce": "Bası beyni ve kalbi canlı tutar. Kesinti en aza iner.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "gogus",
+   "kosul": {
+    "hicbiri": [
+     "kpr"
+    ],
+    "hepsi": [
+     "arrest",
+     "tanindi"
+    ]
+   },
+   "kosulMesaj": "Önce yanıt, solunum ve nabza bak."
+  },
+  {
+   "id": "ped",
+   "ad": "Pedleri yapıştır, ritme bak",
+   "grup": "canlandirma",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Ekranda düzensiz, kaba dalgalar: ventriküler fibrilasyon. Şok gerekir."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "monitor",
+     "ped"
+    ]
+   },
+   "gerekce": "Ritim şok gerekip gerekmediğini belirler. Bekletme.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "monitor",
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastanın nabzı var.",
+   "olcumler": [
+    "nabiz",
+    "spo2",
+    "ritim"
+   ]
+  },
+  {
+   "id": "sok1",
+   "ad": "Şok ver",
+   "grup": "canlandirma",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Herkes uzaklaştı, birinci şok verildi. Masaja hemen devam."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "sok1"
+    ]
+   },
+   "gerekce": "Fibrilasyonda hayat kurtaran tedavi erken şoktur.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "gogus",
+   "kosul": {
+    "hepsi": [
+     "arrest",
+     "ped",
+     "kpr"
+    ]
+   },
+   "kosulMesaj": "Pedler takılı ve masaj sürüyor olmalı, ritim şok gerektirmeli."
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maskeyle oksijen ver, 30 bası 2 soluk",
+   "grup": "oksijen",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Göğüs her solukta yükseliyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "solutma"
+    ]
+   },
+   "gerekce": "Şok geciktirilmeden soluk desteği eklenir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "yuz",
+   "malzeme": "balon",
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hasta kendisi soluyor."
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu aç",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Damar yolu açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "gerekce": "Arrest ilaçları damar yolundan verilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "kol",
+   "malzeme": "damar"
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşlarından öykü al",
+   "grup": "oyku",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Koşarken göğsünü tutup düşmüş. Hemen masaja başlanmış. Tansiyon hastası, babası genç yaşta kalpten ölmüş."
+    }
+   ],
+   "gerekce": "Tanıklı mı, ne kadar süre geçti, bilinen hastalığı var mı: karar için gerekir.",
+   "zorunlu": true
+  },
+  {
+   "id": "sok2",
+   "ad": "2 dakika sonra ritme bak, ikinci şok",
+   "grup": "canlandirma",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Fibrilasyon sürüyor. İkinci şok verildi, masaja devam."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "sok2"
+    ]
+   },
+   "gerekce": "Ritim her 2 dakikada bir kontrol edilir.",
+   "zorunlu": true,
+   "sira": 6,
+   "kosul": {
+    "gecen": {
+     "sok1": 120
+    },
+    "hepsi": [
+     "arrest",
+     "sok1"
+    ]
+   },
+   "kosulMesaj": "Son şoktan sonra 2 dakika kesintisiz masaj yap."
+  },
+  {
+   "id": "sok3",
+   "ad": "2 dakika sonra ritme bak, üçüncü şok",
+   "grup": "canlandirma",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Fibrilasyon sürüyor. Üçüncü şok verildi, masaja devam."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "sok3"
+    ]
+   },
+   "gerekce": "Fibrilasyon sürdükçe şok döngüsü devam eder.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "gecen": {
+     "sok2": 120
+    },
+    "hepsi": [
+     "arrest",
+     "sok2"
+    ]
+   },
+   "kosulMesaj": "Son şoktan sonra 2 dakika kesintisiz masaj yap."
+  },
+  {
+   "id": "adrenalin_iv",
+   "ad": "Adrenalin 1 mg damardan",
+   "grup": "ilac",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Adrenalin verildi, ardından serumla itildi."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "adrenalin_iv"
+    ]
+   },
+   "gerekce": "Şok gerektiren ritimde ilk adrenalin üçüncü şoktan sonra verilir.",
+   "zorunlu": true,
+   "sira": 8,
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "arrest",
+     "damar",
+     "sok3"
+    ]
+   },
+   "kosulMesaj": "Damar yolu açık olmalı. Bu ritimde adrenalin üçüncü şoktan sonra verilir."
+  },
+  {
+   "id": "amiodaron",
+   "ad": "Amiodaron 300 mg damardan",
+   "grup": "ilac",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Amiodaron verildi."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "amiodaron"
+    ]
+   },
+   "gerekce": "Üç şoka rağmen süren fibrilasyonda verilir.",
+   "zorunlu": true,
+   "sira": 8,
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "arrest",
+     "damar",
+     "sok3"
+    ]
+   },
+   "kosulMesaj": "Damar yolu açık olmalı. Amiodaron üçüncü şoktan sonra verilir."
+  },
+  {
+   "id": "ekg",
+   "ad": "12 derivasyonlu EKG çek",
+   "grup": "monitor",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Alt duvar bölgesinde ST yükselmesi var. Merkez bilgilendirildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "ekg"
+    ]
+   },
+   "gerekce": "Nabız dönünce nedeni bulmak için hemen çekilir.",
+   "zorunlu": true,
+   "sira": 9,
+   "malzeme": "monitor",
+   "kosul": {
+    "hepsi": [
+     "rosc"
+    ]
+   },
+   "kosulMesaj": "Nabız dönmeden 12 derivasyonlu EKG çekilmez."
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "gerekce": "Dolaşımın durumunu ve tedaviye yanıtı gösterir.",
+   "zorunlu": true,
+   "sira": 9,
+   "bolge": "kol",
+   "tekrar": 20,
+   "olcumler": [
+    "ta"
+   ],
+   "kosul": {
+    "hepsi": [
+     "rosc"
+    ]
+   },
+   "kosulMesaj": "Nabız yokken tansiyon ölçülmez."
+  },
+  {
+   "id": "atropin",
+   "ad": "Atropin 1 mg damardan",
+   "grup": "ilac",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Atropin arrest tedavisinde önerilmez. Zaman kaybettirdi.",
+   "zararEtki": {
+    "bar": -3
+   },
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Damar yolu yok."
+  },
+  {
+   "id": "bekle",
+   "ad": "Masajı bırakıp nabız dönecek mi bekle",
+   "grup": "canlandirma",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bası durunca beyne kan gitmez. Şoktan sonra bile masaja hemen devam edilir.",
+   "zararEtki": {
+    "bar": -9
+   },
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Nabız zaten var."
+  },
+  {
+   "id": "yumruk",
+   "ad": "Göğse yumruk vur",
+   "grup": "canlandirma",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Elindeki defibrilatör varken yeri yoktur, zaman kaybettirir.",
+   "zararEtki": {
+    "bar": -3
+   },
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Nabız zaten var."
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "muayene",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri ölçüldü."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "seker_bakildi"
+    ]
+   },
+   "bolge": "kol",
+   "malzeme": "seker",
+   "tekrar": 10,
+   "olcumler": [
+    "seker"
+   ]
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "yorgun",
+   "kosul": {
+    "gecen": {
+     "kpr": 130
+    },
+    "hepsi": [
+     "arrest",
+     "kpr"
+    ]
+   },
+   "metin": "Masaj yapan yoruldu, bası derinliği azaldı. Yer değiştirildi.",
+   "etki": {
+    "bar": -2
+   }
+  },
+  {
+   "id": "rosc",
+   "kosul": {
+    "gecen": {
+     "sok3": 60
+    },
+    "hepsi": [
+     "arrest",
+     "kpr",
+     "adrenalin_iv",
+     "amiodaron"
+    ]
+   },
+   "metin": "Nabız geri geldi! Tansiyon alınabiliyor, soluma çabası var.",
+   "etki": {
+    "bar": 20,
+    "ekle": [
+     "rosc"
+    ],
+    "sil": [
+     "arrest",
+     "kpr"
+    ],
+    "ekip": 1
+   }
+  }
+ ],
+ "teslim": {
+  "ad": "Ritim kararı",
+  "kosul": {
+   "hicbiri": [
+    "arrest"
+   ]
+  },
+  "kosulMesaj": "Nabız yokken nakil başlatılmaz. Döngüye devam et.",
+  "soru": "Merkeze hangi ritmi bildiriyorsun?",
+  "aciklama": "Monitörde ilk gördüğün dalgayı hatırla.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Sinüs taşikardisi",
+    "aciklama": "Nabzı olan hastada görülen hızlı ama düzenli ritimdir."
+   },
+   {
+    "id": "dogru",
+    "metin": "Ventriküler fibrilasyon",
+    "dogru": true,
+    "aciklama": "Düzensiz, kaba dalgalar fibrilasyondur ve şok gerektirir."
+   },
+   {
+    "id": "y0",
+    "metin": "Asistoli",
+    "aciklama": "Asistolide çizgi neredeyse düzdür ve şok verilmez."
+   },
+   {
+    "id": "y1",
+    "metin": "Nabızsız elektriksel aktivite",
+    "aciklama": "Bunda düzenli dalgalar görülür, nabız alınmaz."
+   }
+  ]
+ },
+ "kaynak": "ERC / Resuscitation Council UK 2025 yetişkin ileri yaşam desteği (3. şoktan sonra adrenalin ve amiodaron). İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor.",
+ "baslangicOlgulari": [
+  "arrest"
+ ]
+}
