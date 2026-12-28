@@ -163,7 +163,7 @@ internal fun BrifingEkrani(t: UygulamaTanimi, vm: OyunVM, v: Vaka) = Column(Modi
                 }, Yazi.kucuk, r = renk.soluk)
             }
         }
-        if (v.taslak) Metin("Taslak vaka: tıbbi içeriği henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
+        if (v.taslak) Metin("Taslak vaka: içeriğini henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
         Spacer(Modifier.height(4.dp))
     }
     AnaDugme(if (vm.zorluk == Zorluk.KOLAY) "Yola çık" else "Çantayı hazırla", Modifier.fillMaxWidth().padding(16.dp)) {

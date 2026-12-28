@@ -675,7 +675,8 @@
     "dogru": true,
     "aciklama": "1,5 metreden derin, şev verilmemiş kazı desteklenmeden kimse içine inmez. Giriş ve çıkış merdivenle yapılır."
    }
-  ]
+  ],
+  "ad": "Kalıcı önlem"
  },
  "kaynak": "ÇSGB kazı işleri rehberi: 150 cm'den derin, şevsiz kazıda iksa ve merdiven; yağışta kazıda çalışılmaz. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
 }

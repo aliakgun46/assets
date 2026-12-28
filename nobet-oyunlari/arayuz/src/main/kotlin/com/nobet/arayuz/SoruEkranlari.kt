@@ -43,7 +43,7 @@ internal fun SorularEkrani(vm: OyunVM, b: SoruBankasi) = Column(Modifier.fillMax
     UstBar("Soru bankası", vm::anaya)
     Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp), Arrangement.spacedBy(12.dp)) {
         Metin("Her turda en fazla 10 soru gelir. Yanlış yaptıkların öne alınır.", Yazi.govde, r = renk.soluk)
-        if (b.sorular.any { it.uzmanOnayi == null }) Metin("Taslak: soruların tıbbi içeriğini henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
+        if (b.sorular.any { it.uzmanOnayi == null }) Metin("Taslak: soruların içeriğini henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
         val yanlis = b.sorular.count { it.id in vm.yanlisSorular }
         Satir("ipucu", "Yanlışlarım", if (yanlis == 0) "Tekrar edilecek yanlışın yok" else "$yanlis soru seni bekliyor", null, "Yanlışlarımı çalış", yanlis > 0, vm::yanlislariCalis)
         b.konular.forEach { k ->

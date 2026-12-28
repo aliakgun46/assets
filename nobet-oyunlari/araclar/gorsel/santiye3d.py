@@ -73,13 +73,13 @@ def kazi_zemin(goc):
         q=kure(r,(x,y,z),T,(1,random.uniform(.6,1),random.uniform(.5,.9))); q.rotation_euler=(random.random()*3,random.random()*3,0)
 def kazi_gocmesi(f):
     kazi_zemin(f!='cikti')
-    if f=='cikti': k=isci(poz={**OTUR,'spine05':(12,0,0),'head':(8,-10,0),'upperleg01.L':[('x',-100)],'upperleg01.R':[('x',-106)],'lowerleg01.L':[('x',70)],'lowerleg01.R':[('x',84)]},ciltcarp=(.92,.86,.80),leke=((.55,.42,.32),.35)); dik(k,-1.35,-.9,28,z=.03)
+    if f=='cikti': k=isci(poz={**OTUR,'spine05':(12,0,0),'head':(8,-10,0),'upperleg01.L':[('x',-100)],'upperleg01.R':[('x',-106)],'lowerleg01.L':[('x',70)],'lowerleg01.R':[('x',84)]},ciltcarp=(.92,.86,.80),leke=((.55,.42,.32),.35)); dik(k,-2.15,-.45,24,z=.03); bpy.context.view_layer.update(); p=(nokta(k,'pelvis.L',ek(k,'pelvis.L____head'))+nokta(k,'pelvis.R',ek(k,'pelvis.R____head')))/2; h=max(.12,p.z-.13); print('KALCA',p); [kutu((.75,.42,h/4-.006),(p.x,p.y+.05,h/8+i*h/4),mat('istif',renk=(.36,.22,.11),puruz=.8),don=(0,0,24+(i%2)*5-2),pah=.008) for i in range(4)]
     else: k=isci(poz={**AYAKTA,'el.L':'sark','upperarm01.L':[('z',-20),('x',-30)],'upperarm01.R':[('z',22),('x',-26)],'lowerarm01.L':[('x',-52),('y',-18)],'lowerarm01.R':[('x',-46),('y',22)],'head':(-20,-6,0),'neck01':(-8,0,0)},ciltcarp=(.92,.84,.78),leke=((.5,.38,.28),.45),bar=SARI); dik(k,.03,.62,0,z=-DER+.02)
     ekskavator(3.1,7.6,-42 if f=='kotu' else -8)
     if f=='kotu':
         a=isci('middleage_caucasian_male',gom=(.35,.12,.08),poz={**AYAKTA,'spine05':(24,0,0),'spine03':(10,0,0),'upperarm01.R':[('z',20),('x',-46)],'head':(10,0,0)},bar=(.75,.76,.76),goz=.8); dik(a,-1.0,2.3,60)
         b=isci('young_caucasian_male2',gom=(.10,.22,.16),poz={**AYAKTA,'spine05':(16,0,0),'upperarm01.L':[('z',-30),('x',-52)],'head':(14,0,0)},goz=.8); dik(b,.92,1.9,-62)
-    else: serit([(-2.0,-.6),(-2.05,2.2),(-2.1,5.2)]); serit([(1.35,5.6),(-2.1,5.2)])
+    else: serit([(-2.0,-.6),(-2.05,2.2),(-2.1,5.2)] if f!='cikti' else [(-2.0,1.4),(-2.05,3.2),(-2.1,5.2)]); serit([(1.35,5.6),(-2.1,5.2)])
     if f in('destek','cikti'):
         W=mat('kalas',P+'brown_planks_04/brown_planks_04_diff_2k.jpg' if os.path.exists(P+'brown_planks_04/brown_planks_04_diff_2k.jpg') else P+'Wood027_2K-JPG/Wood027_2K_Color.jpg',puruz=.8,carp=(.9,.75,.55)); C_=mat('celik',renk=(.55,.56,.58),puruz=.35,metal=1)
         for y in((1.55,2.65,3.75) if f=='destek' else(-.2,.9,2.0,3.1)):
@@ -90,7 +90,7 @@ def kazi_gocmesi(f):
         for i in range(11): t=i/10.5; arasi((.02,y0-.45+.6*t,.85-2.85*t),(.42,y0-.45+.6*t,.85-2.85*t),.015,al)
     if f=='destek':
         for x,y,d,c in((-1.15,1.15,75,'middleage_caucasian_male'),(1.05,1.0,-80,'young_caucasian_male2')): a=isci(c,gom=(.09,.09,.10),pan=(.09,.09,.10),yel=(.70,.62,.03),bar=(.75,.03,.02),poz={**AYAKTA,'spine05':(26,0,0),'upperarm01.L':[('z',-22),('x',-50)],'upperarm01.R':[('z',22),('x',-50)],'head':(12,0,0)},goz=.8); dik(a,x,y,d)
-    dunya('sunrise.exr',.85,200); gunes((48,0,-28),3.6,(1,.95,.87),4); kamera((.10,-2.55,2.75),(-.02,1.15,-.60),29)
+    dunya('sunrise.exr',.85,200); gunes((48,0,-28),3.6,(1,.95,.87),4); kamera((.10,-2.55,2.75),(-.02,1.15,-.60),29) if f!='cikti' else kamera((-1.90,-4.1,2.9),(-1.80,.55,-.05),34)
     k['yer']=json.dumps(dict(kanal=[0,2.3,-1.2],kenar=[-1.0,2.3,.85],makine=[.6,4.1,1.15])); return k,{}
 def delikli(w,h,kal,mt,boy=9):
     for x,y,a,b in((-(boy+w)/4-0,0,(boy-w)/2,boy),((boy+w)/4,0,(boy-w)/2,boy),(0,(boy+h)/4,w,(boy-h)/2),(0,-(boy+h)/4,w,(boy-h)/2)): kutu((a,b,kal),(x,y,-kal/2),mt,pah=0)
@@ -112,7 +112,7 @@ def kapali_alan_gaz(f):
     if f=='kotu': a=isci('young_caucasian_male2',gom=(.12,.2,.14),poz={**AYAKTA,'spine05':(30,0,0),'spine03':(10,0,0),'upperleg01.L':[('x',-38)],'lowerleg01.L':[('x',52)],'upperarm01.L':[('z',-22),('x',-55)],'upperarm01.R':[('z',22),('x',-48)],'head':(16,0,0)},goz=.8); dik(a,-1.02,.72,88)
     else: serit([(-1.75,1.55),(0,1.62),(1.75,1.5)])
     dunya('courtyard.exr',.9,80); gunes((24,0,-35),2.6,(1,.96,.9),4); alan((0,-.4,-.35),(0,.1,-D),26,.7,(.9,.95,1)); c=kamera((.0,-2.0,3.45) if f in('kotu','dur') else (-.92,-2.0,3.45),(-.05,.10,-.75) if f in('kotu','dur') else (-.95,-.10,-.1),33 if f in('kotu','dur') else 34)
-    k['yer']=json.dumps(dict(aciklik=[-.25,.75,-.1],fan=[.95,-.75,.15]))
+    k['yer']=json.dumps(dict(aciklik=[-.25,.75,-.1],fan=[.47,-.12,.1]))
     def fan():
         o=[]; S=sade('fan',(.85,.30,.02),.4); K=sade('siyah',(.02,.02,.02),.5); once=set(bpy.data.objects); silindir(.21,.32,(.98,-.62,.24),S,don=(90,0,40)); halka(.2,.018,(1.08,-.74,.24),K,(90,0,40)); 
         for i in range(4): arasi((1.08-.13*math.cos(i*.8),-.74-.15*math.cos(i*.8),.24+.19*math.sin(i*.8)),(1.08+.13*math.cos(i*.8),-.74+.15*math.cos(i*.8),.24-.19*math.sin(i*.8)),.006,K)

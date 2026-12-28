@@ -46,7 +46,7 @@ internal fun KutuphaneEkrani(vm: OyunVM, k: Kutuphane) = Column(Modifier.fillMax
         val bolumler = k.bolumler.map { b -> b to b.maddeler.filter { aranan.isEmpty() || it.icerir(aranan) } }.filter { it.second.isNotEmpty() }
         if (bolumler.isEmpty()) Metin("Sonuç yok. Başka bir kelime dene.", Yazi.govde, r = renk.soluk)
         bolumler.forEach { (b, m) -> Blok(b.ad) { m.forEach { x -> BaglantiSatiri(x.baslik, x.ozet) { vm.maddeAc(x.id) } } } }
-        if (k.maddeler.any { it.uzmanOnayi == null }) Metin("Taslak: kartların tıbbi içeriğini henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
+        if (k.maddeler.any { it.uzmanOnayi == null }) Metin("Taslak: kartların içeriğini henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
     }
 }
 
@@ -82,7 +82,7 @@ internal fun MaddeEkrani(vm: OyunVM, m: Madde, geri: () -> Unit) = Column(Modifi
         } }
         val vakalar = m.vakalar.mapNotNull(vm::vakaBul)
         if (vakalar.isNotEmpty()) Blok("Vakada dene") { vakalar.forEach { v -> BaglantiSatiri(v.baslik, v.kategori) { vm.vakaAc(v) } } }
-        if (m.uzmanOnayi == null) Metin("Taslak: bu kartın tıbbi içeriğini henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
+        if (m.uzmanOnayi == null) Metin("Taslak: bu kartın içeriğini henüz bir uzman onaylamadı.", Yazi.kucuk, r = renk.uyari)
         Metin("Kaynak: ${m.kaynak}", Yazi.kucuk, Modifier.padding(bottom = 16.dp), renk.soluk)
     }
 }

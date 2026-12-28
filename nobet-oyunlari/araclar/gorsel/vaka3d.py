@@ -160,7 +160,7 @@ def minibus_triyaj(f):
     k=K[0]; k['kisiler']=[o.name for o in K]; return k,{}
 KARE=dict(ari_sokmasi=['kotu','kapali','iyi'],halisaha_arrest=['kotu','ped','iyi'],spor_hipoglisemi=['kotu','iyi'],otobus_nobet=['kotu','iyi'],motosiklet_kanama=['kotu','iyi'],soba_zehirlenmesi=['kotu','disari','iyi'],gogus_agrisi=['kotu','iyi'],astim_atagi=['kotu','iyi'],kahvalti_inme=['kotu'],minibus_triyaj=['kotu'])
 def alan2(k,ps,en,boy):
-    q=[olcu(p) for p in ps]; cx=sum(a for a,_ in q)/len(q)*360; cy=sum(b for _,b in q)/len(q)*560; w=max((max(a for a,_ in q)-min(a for a,_ in q))*360,en); h=max((max(b for _,b in q)-min(b for _,b in q))*560,boy); cy=min(max(cy,h/2),560-h/2); return [round(x,1) for x in(max(0,cx-w/2),max(0,cy-h/2),min(360,cx+w/2),min(560,cy+h/2))]
+    q=[olcu(p) for p in ps]; cx=sum(a for a,_ in q)/len(q)*360; cy=sum(b for _,b in q)/len(q)*560; w=max((max(a for a,_ in q)-min(a for a,_ in q))*360,en); h=max((max(b for _,b in q)-min(b for _,b in q))*560,boy); cy=min(max(cy,h/2),560-h/2); cx=min(max(cx,w/2),360-w/2); return [round(x,1) for x in(max(0,cx-w/2),max(0,cy-h/2),min(360,cx+w/2),min(560,cy+h/2))]
 def bolgeler(k):
     e=lambda b,u='head':nokta(k,b,ek(k,f'{b}____{u}'))
     if 'kisiler' in k: 
