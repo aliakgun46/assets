@@ -23,7 +23,7 @@ import com.nobet.motor.SoruBankasi
 import com.nobet.motor.SoruTuru
 
 @Composable
-private fun OranCizgisi(oran: Float) = Box(Modifier.fillMaxWidth().height(6.dp).clip(Kose).background(renk.kartUst)) {
+internal fun OranCizgisi(oran: Float) = Box(Modifier.fillMaxWidth().height(6.dp).clip(Kose).background(renk.kartUst)) {
     if (oran > 0) Box(Modifier.fillMaxWidth(oran).fillMaxHeight().clip(Kose).background(renk.iyi))
 }
 
@@ -37,11 +37,6 @@ private fun Satir(isaret: String, ad: String, alt: String, oran: Float?, etiket:
             if (oran != null) OranCizgisi(oran)
         }
     }
-
-/** Ana ekrandaki giriş. */
-@Composable
-internal fun SoruBankasiKarti(vm: OyunVM, b: SoruBankasi) =
-    Satir("soru", "Soru bankası", "${b.sorular.size} sorudan ${vm.bilinen(b.sorular)} tanesini bildin", vm.bilinen(b.sorular) / b.sorular.size.toFloat(), "Soru bankasını aç", tik = vm::sorulariAc)
 
 @Composable
 internal fun SorularEkrani(vm: OyunVM, b: SoruBankasi) = Column(Modifier.fillMaxSize()) {
@@ -97,7 +92,7 @@ internal fun SoruEkrani(vm: OyunVM, t: SoruTuru) = Column(Modifier.fillMaxSize()
 }
 
 @Composable
-internal fun TurSonuEkrani(vm: OyunVM, t: SoruTuru) = Column(Modifier.fillMaxSize()) {
+internal fun TurSonuEkrani(u: UygulamaTanimi, vm: OyunVM, t: SoruTuru) = Column(Modifier.fillMaxSize()) {
     val n = t.dogruSayisi; val toplam = t.sorular.size
     Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), Arrangement.spacedBy(14.dp)) {
         Metin(t.ad, Yazi.dev)
@@ -105,6 +100,7 @@ internal fun TurSonuEkrani(vm: OyunVM, t: SoruTuru) = Column(Modifier.fillMaxSiz
             Metin("$n", Yazi.dev.copy(fontSize = Yazi.dev.fontSize * 2, lineHeight = Yazi.dev.lineHeight * 2), r = barRengi(100.0 * n / toplam))
             Metin("/ $toplam doğru", Yazi.baslik, Modifier.padding(bottom = 14.dp), renk.soluk)
         }
+        YenilikBlogu(u, vm.turYeniligi)
         if (t.yanlislar.isEmpty()) Metin("Hepsini bildin.", Yazi.govde, r = renk.iyi)
         t.yanlislar.forEach { (s, c) -> Blok(s.soru.soru) {
             Metin("Senin cevabın: $c", Yazi.govde, r = renk.kotu)

@@ -22,6 +22,7 @@ val AmbulansNobeti by lazy { UygulamaTanimi(
         ana = Color(0xFFD8323A), anaUstu = Color.White, iyi = Color(0xFF4FD1A5), uyari = Color(0xFFF5B83D), kotu = Color(0xFFFF7A78),
     ),
     sahneler = Sahneler,
+    rutbeler = listOf("Stajyer", "Teknisyen", "Paramedik", "Kıdemli paramedik", "Ekip lideri"),
     yolSahnesi = { z -> yolCiz(z) },
 ) }
 

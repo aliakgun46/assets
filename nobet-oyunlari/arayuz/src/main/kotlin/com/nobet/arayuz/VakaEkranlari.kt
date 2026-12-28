@@ -21,6 +21,7 @@ import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import com.nobet.motor.*
@@ -58,8 +59,16 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
     }
     val hazir = vm.vakalar.filterIsInstance<VakaGirdisi.Hazir>().map { it.vaka }
     val siradaki = hazir.firstOrNull { vm.ilerleme.enIyi(it.id) == null }
-    siradaki?.let { v -> VakaKarti(t, v) { vm.vakaAc(v) } }
-    vm.sorular?.let { SoruBankasiKarti(vm, it) }
+    RutbeSatiri(t, vm)
+    siradaki?.let { v -> VakaKarti(t, v, "Sıradaki vaka") { vm.vakaAc(v) } }
+    vm.gunluk?.let { v -> if (siradaki == null) { VakaKarti(t, v, "Günün vakası") { vm.vakaAc(v) }; Metin(seriMetni(vm), Yazi.govde, r = renk.soluk) } else GunlukSatiri(vm, v) { vm.vakaAc(v) } }
+    // Büyük yazıda kutular yan yana sığmaz.
+    val karolar: @Composable (Modifier) -> Unit = { m ->
+        vm.sorular?.let { b -> Karo("soru", "Soru bankası", "${vm.basari.dogruSoru}/${b.sorular.size} bildin", m, vm::sorulariAc) }
+        vm.kutuphane?.let { k -> Karo("kitap", "Kütüphane", "${k.maddeler.size} bilgi kartı", m, vm::kutuphaneAc) }
+    }
+    if (LocalDensity.current.fontScale > 1.25f) karolar(Modifier.fillMaxWidth())
+    else Row(Modifier.height(IntrinsicSize.Max), Arrangement.spacedBy(12.dp)) { karolar(Modifier.weight(1f).fillMaxHeight()) }
     Metin("Bütün vakalar (${hazir.count { vm.ilerleme.enIyi(it.id) != null }}/${hazir.size} oynandı)", Yazi.baslik)
     vm.vakalar.sortedBy { (it as? VakaGirdisi.Hazir)?.vaka?.kategori ?: "~" }.forEach { g ->
         when (g) {
@@ -74,6 +83,28 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
 }
 
 @Composable
+private fun Karo(isaret: String, ad: String, alt: String, modifier: Modifier, tik: () -> Unit) =
+    Column(modifier.clip(Kose).background(renk.kart).clickable(onClickLabel = "Aç", role = Role.Button, onClick = tik).padding(16.dp), Arrangement.spacedBy(6.dp)) {
+        Icon(simge(isaret), null, Modifier.size(28.dp), renk.metin)
+        Metin(ad, Yazi.alt); Metin(alt, Yazi.kucuk, r = renk.soluk)
+    }
+
+private fun seriMetni(vm: OyunVM): String {
+    val s = vm.basari.seri; val n = s.gecerli(vm.bugun)
+    return if (s.bugunBitti(vm.bugun)) "Bugünkü tamam. Seri: $n gün" else if (n > 0) "$n günlük serini bugün sürdür" else "Bugün tamamla, seriyi başlat"
+}
+
+@Composable
+private fun GunlukSatiri(vm: OyunVM, v: Vaka, tik: () -> Unit) =
+    Row(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).clickable(onClickLabel = "Vakayı aç", role = Role.Button, onClick = tik).padding(16.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+        val bitti = vm.basari.seri.bugunBitti(vm.bugun)
+        Icon(simge(if (bitti) "tamam" else "takvim"), null, Modifier.size(28.dp), if (bitti) renk.iyi else renk.uyari)
+        Column(Modifier.weight(1f), Arrangement.spacedBy(2.dp)) {
+            Metin("Günün vakası", Yazi.kutu, r = renk.soluk); Metin(v.baslik, Yazi.alt); Metin(seriMetni(vm), Yazi.kucuk, r = renk.soluk)
+        }
+    }
+
+@Composable
 private fun VakaSatiri(t: UygulamaTanimi, v: Vaka, enIyi: Int?, tik: () -> Unit) =
     Row(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).clickable(onClickLabel = "Vakayı aç", role = Role.Button, onClick = tik), verticalAlignment = Alignment.CenterVertically) {
         Kapak(t.sahneler[v.sahne], Modifier.size(104.dp, 92.dp), .52f)
@@ -85,12 +116,12 @@ private fun VakaSatiri(t: UygulamaTanimi, v: Vaka, enIyi: Int?, tik: () -> Unit)
     }
 
 @Composable
-private fun VakaKarti(t: UygulamaTanimi, v: Vaka, tik: () -> Unit) =
+private fun VakaKarti(t: UygulamaTanimi, v: Vaka, etiket: String, tik: () -> Unit) =
     Column(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).clickable(onClickLabel = "Vakayı aç", role = Role.Button, onClick = tik)) {
         Kapak(t.sahneler[v.sahne], Modifier.fillMaxWidth().height(230.dp))
         Column(Modifier.padding(16.dp), Arrangement.spacedBy(8.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Etiket("Sıradaki vaka"); Etiket(v.kategori)
+                Etiket(etiket); Etiket(v.kategori)
                 if (v.taslak) Etiket("Taslak", true)
             }
             Metin(v.baslik, Yazi.baslik)

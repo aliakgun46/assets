@@ -142,7 +142,7 @@ private fun DurumBari(ad: String, bar: Double) = Row(
 }
 
 /** Vaka dosyasındaki "ritim" değerine göre monitör eğrisi. [t] saniye, [nabiz] dakikadaki atım. */
-private fun dalga(ritim: String?, t: Float, nabiz: Int): Float = when (ritim) {
+internal fun dalga(ritim: String?, t: Float, nabiz: Int): Float = when (ritim) {
     "vf" -> .28f + .22f * sin(t * 27f) * (.6f + .4f * sin(t * 3.1f)) + .14f * sin(t * 41f + 2 * sin(t * 1.7f)) + .07f * sin(t * 13f)
     // Atriyal fibrilasyon: P dalgası yok, atım aralıkları düzensiz.
     "af" -> atim(((t * nabiz / 60f + .16f * sin(t * 2.3f) + .11f * sin(t * 5.1f)) % 1f).coerceAtLeast(.24f)) + .035f * sin(t * 44f)

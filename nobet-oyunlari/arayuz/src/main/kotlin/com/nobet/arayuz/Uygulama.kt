@@ -23,6 +23,8 @@ class UygulamaTanimi(
     val ad: String, val slogan: String, val barAdi: String, val uyari: String,
     val teslimDugmesi: String, val yolMetni: String, val kayipBasligi: String, val teslimBasligi: String,
     val renkler: Renkler, val sahneler: Map<String, Sahne>,
+    /** Beş basamak, en alttan en üste. */
+    val rutbeler: List<String>,
     val yolSahnesi: DrawScope.(zaman: Float) -> Unit,
 )
 
@@ -41,7 +43,10 @@ fun NobetUygulamasi(t: UygulamaTanimi, vm: OyunVM) = NobetTema(t.renkler) {
             Ekran.Oyun -> { BackHandler { vm.duraklat(true) }; OyunEkrani(t, vm) }
             Ekran.Sorular -> { BackHandler(onBack = vm::anaya); vm.sorular?.let { SorularEkrani(vm, it) } }
             Ekran.Soru -> { BackHandler(onBack = vm::sorulariAc); vm.tur?.let { SoruEkrani(vm, it) } }
-            Ekran.TurSonu -> { BackHandler(onBack = vm::sorulariAc); vm.tur?.let { TurSonuEkrani(vm, it) } }
+            Ekran.TurSonu -> { BackHandler(onBack = vm::sorulariAc); vm.tur?.let { TurSonuEkrani(t, vm, it) } }
+            Ekran.Kutuphane -> { BackHandler(onBack = vm::anaya); vm.kutuphane?.let { KutuphaneEkrani(vm, it) } }
+            is Ekran.MaddeOku -> { BackHandler { vm.maddedenDon(e) }; vm.kutuphane?.maddeler?.find { it.id == e.id }?.let { MaddeEkrani(vm, it) { vm.maddedenDon(e) } } }
+            Ekran.Gelisim -> { BackHandler(onBack = vm::anaya); GelisimEkrani(t, vm) }
             is Ekran.Sonuc -> { BackHandler(onBack = vm::anaya); SonucEkrani(t, vm, e) }
         }
     }

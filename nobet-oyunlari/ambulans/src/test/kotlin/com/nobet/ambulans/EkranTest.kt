@@ -117,7 +117,7 @@ class EkranTest {
         }
         assertEquals(Ekran.TurSonu, vm.ekran); cek("25-tur-sonu")
         val kayit = Ilerleme(r.activity)
-        assertEquals(8, kayit.dogruSorular.size); assertEquals(2, kayit.yanlisSorular.size)
+        assertEquals(8, vm.basari.dogruSoru); assertEquals(8, kayit.dogruSorular.size); assertEquals(2, kayit.yanlisSorular.size)
         // Yanlışlar bilinince listeden düşer.
         r.onNodeWithText("Konular").performClick(); cek("26-sorular-ilerleme")
         r.onNodeWithText("Yanlışlarım").performClick()
@@ -138,12 +138,95 @@ class EkranTest {
         r.runOnUiThread { vm.soruCevapla(vm.tur!!.simdiki.soru.yanlislar[0]) }; cek("28-soru-kucuk-yanlis")
     }
 
+    /** İpuçlarını izleyerek vakayı bitirir. */
+    private fun bitir(id: String, z: Zorluk) = r.runOnUiThread {
+        val v = vm.vakaBul(id)!!
+        vm.zorluk = z; vm.yolaCik(v, v.malzemeler.filter { it.onerilen }.map { it.id }.toSet()); vm.ulastin()
+        repeat(3000) {
+            val o = vm.oyun!!
+            if (vm.ekran !is Ekran.Sonuc) {
+                val s = o.siradaki().islem
+                if (s != null && o.engel(s.id) == null) vm.islem(s.id)
+                else if (s == null && o.durum.surenler.isEmpty() && !o.bekleyenAdim && o.teslimEngeli() == null) vm.teslimEt(v.teslim.secenekler.first { it.dogru }.id)
+                else vm.tik()
+            }
+        }
+        assertTrue(vm.ekran is Ekran.Sonuc)
+    }
+
+    @Test fun `gunun vakasi seri rutbe ve rozet kazandirir`() {
+        r.onNodeWithText("Anladım").performClick()
+        val ilkGun = 20_815L
+        fun gun(n: Long) { r.runOnUiThread { vm.takvim = { n }; vm.anaya() }; r.waitForIdle() }
+        gun(ilkGun)
+        r.onNodeWithText("Bugün tamamla, seriyi başlat").assertExists(); cek("30-ana-gelisim")
+        bitir(vm.gunluk!!.id, Zorluk.ZOR)
+        var s = vm.ekran as Ekran.Sonuc
+        assertEquals(1, s.yeni.seri)
+        assertTrue(s.yeni.rozetler.map { it.id }.containsAll(listOf("ilk", "ipucusuz", "zor"))); cek("31-sonuc-rozet")
+        // Aynı gün tekrar oynamak seriyi ve rozeti ikinci kez vermez.
+        bitir(vm.gunluk!!.id, Zorluk.ZOR)
+        s = vm.ekran as Ekran.Sonuc
+        assertNull(s.yeni.seri); assertTrue(s.yeni.rozetler.isEmpty())
+        gun(ilkGun + 1); bitir(vm.gunluk!!.id, Zorluk.KOLAY)
+        assertEquals("iki vaka 200 puana yaklaşır", 2, (vm.ekran as Ekran.Sonuc).yeni.seri)
+        // Gece yarısını aşan nöbet başladığı güne yazılır.
+        gun(ilkGun + 2)
+        val id = vm.gunluk!!.id
+        r.runOnUiThread { val v = vm.vakaBul(id)!!; vm.zorluk = Zorluk.KOLAY; vm.yolaCik(v, emptySet()); vm.takvim = { ilkGun + 3 }; vm.gorunurluk(false); vm.gorunurluk(true) }
+        assertEquals(ilkGun + 3, vm.bugun)
+        r.runOnUiThread {
+            vm.ulastin()
+            repeat(3000) { if (vm.ekran !is Ekran.Sonuc) { val o = vm.oyun!!; val i = o.siradaki().islem
+                if (i != null && o.engel(i.id) == null) vm.islem(i.id) else if (i == null && o.durum.surenler.isEmpty() && !o.bekleyenAdim && o.teslimEngeli() == null) vm.teslimEt(o.vaka.teslim.secenekler.first { it.dogru }.id) else vm.tik() } }
+        }
+        s = vm.ekran as Ekran.Sonuc
+        assertEquals(3, s.yeni.seri); assertTrue("seri3" in vm.rozetler); assertEquals(1, vm.basari.rutbe)
+        r.onNodeWithText("Ana ekran").performClick(); cek("32-ana-seri")
+        r.onNodeWithText(AmbulansNobeti.rutbeler[1]).performClick(); cek("33-gelisim")
+        r.onNodeWithText("Soru ustası").performScrollTo(); cek("34-gelisim-alt")
+        assertEquals(vm.rozetler, Ilerleme(r.activity).rozetler)
+        gun(ilkGun + 9)
+        r.onNodeWithText("Bugün tamamla, seriyi başlat").assertExists()
+        // Bütün vakalar oynanınca günün vakası büyük karta çıkar.
+        r.runOnUiThread { vm.vakalar.forEach { vm.ilerleme.puanKaydet(it.id, 90) }; vm.vakaAc(vm.vakaBul("inme") ?: vm.gunluk!!) }
+        r.waitForIdle(); r.runOnUiThread { vm.anaya() }; cek("35-ana-hepsi")
+    }
+
+    @Test fun `kutuphane arama madde ve vaka baglantisi`() {
+        r.onNodeWithText("Anladım").performClick()
+        r.onNodeWithText("Kütüphane").performScrollTo().performClick(); cek("40-kutuphane")
+        r.onNodeWithText("Ara").performTextInput("ADRENALİN üçüncü")
+        r.onNodeWithText("Kalp durması").assertExists(); r.onNodeWithText("İnme").assertDoesNotExist(); cek("41-arama")
+        r.onNodeWithText("Kalp durması").performClick(); cek("42-madde")
+        r.onNodeWithContentDescription("Geri").performClick()
+        r.onNodeWithText("Kalp durması").assertExists()
+        r.runOnUiThread { vm.arama = "yokböylebirşey" }
+        r.onNodeWithText("Sonuç yok. Başka bir kelime dene.").assertExists()
+        r.runOnUiThread { vm.arama = "" ; vm.maddeAc("o_ritim") }; cek("43-ritimler")
+        r.runOnUiThread { vm.anaya(); vm.kutuphaneAc(); vm.maddeAc("o_gks") }; cek("44-gks")
+        // Sonuç ekranından açılan kart sonuca geri döner.
+        bitir("gogus_agrisi", Zorluk.KOLAY); r.waitForIdle()
+        r.onNodeWithText("Kalp krizi").performScrollTo(); cek("45-sonuc-kutuphane")
+        r.onNodeWithText("Kalp krizi").performClick(); r.waitForIdle()
+        assertTrue(vm.ekran is Ekran.MaddeOku)
+        r.runOnUiThread { r.activity.onBackPressedDispatcher.onBackPressed() }; r.waitForIdle()
+        assertTrue(vm.ekran is Ekran.Sonuc)
+    }
+
+    @Test @Config(qualifiers = "w320dp-h568dp-xhdpi", fontScale = 1.5f) fun `yeni ekranlar kucuk ekranda`() {
+        cek("50-kucuk-ana0"); r.onNodeWithText("Anladım").performClick()
+        r.onNodeWithText("Kütüphane").performScrollTo(); cek("51-kucuk-ana")
+        r.runOnUiThread { vm.gelisimAc() }; cek("52-kucuk-gelisim")
+        r.runOnUiThread { vm.maddeAc("o_yasam") }; cek("53-kucuk-madde")
+    }
+
     @Test fun `ana ekran oynanan vakalari gosterir`() {
         r.onNodeWithText("Anladım").performClick()
         r.runOnUiThread { vm.ilerleme.puanKaydet("ari_sokmasi", 92); vm.ilerleme.puanKaydet("minibus_triyaj", 48); vm.vakaAc(vm.vakaBul("astim_atagi")!!); }
         r.waitForIdle(); r.runOnUiThread { vm.anaya() }
         cek("16-ana-liste")
-        r.onNodeWithText("Minibüs kazası, beş yaralı").performScrollTo(); cek("17-ana-liste-alt")
+        r.onAllNodesWithText("Minibüs kazası, beş yaralı").onLast().performScrollTo(); cek("17-ana-liste-alt")
     }
 
     @Test fun `teslim ve sonuc`() {

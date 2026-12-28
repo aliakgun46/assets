@@ -84,6 +84,18 @@ class IcerikTest {
         assertEquals(v.id, emptySet<String>(), v.islemler.mapNotNull { it.bolge }.toSet() - bolgeler)
     }
 
+    @Test fun `kutuphane gecerli ve her vakaya baglanir`() {
+        val k = com.nobet.veri.kutuphaneCoz(File("src/main/assets/kutuphane.json").readText())
+        assertNotNull("kutuphane.json okunamadı ya da hatalı", k)
+        val vakaIdleri = vakalar.map { it.id }.toSet()
+        val bagli = k!!.maddeler.flatMap { it.vakalar }.toSet()
+        assertEquals(vakaIdleri, bagli)
+        assertEquals("her vakanın bir acil durum kartı var", vakaIdleri, k.bolumler.first { it.id == "yaklasim" }.maddeler.flatMap { it.vakalar }.toSet())
+        assertTrue((k.bolumler.map { it.simge } + Rozetler.map { it.simge }).all { com.nobet.arayuz.simgeVar(it) })
+        assertEquals(RUTBE_SAYISI, AmbulansNobeti.rutbeler.size)
+        assertNull(com.nobet.veri.kutuphaneCoz("[]"))
+    }
+
     @Test fun `soru bankasi tam ve gecerli`() {
         val b = com.nobet.veri.soruBankasiCoz(File("src/main/assets/sorular.json").readText())
         assertNotNull("sorular.json okunamadı ya da hatalı", b)

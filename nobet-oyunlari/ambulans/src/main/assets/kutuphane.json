@@ -1,0 +1,929 @@
+{
+ "surum": 1,
+ "bolumler": [
+  {
+   "id": "yaklasim",
+   "ad": "Acil durumlar",
+   "simge": "cevre",
+   "maddeler": [
+    {
+     "id": "arrest",
+     "baslik": "Kalp durması",
+     "ozet": "Yanıtsız ve solumayan yetişkin",
+     "vakalar": [
+      "halisaha_arrest"
+     ],
+     "kaynak": "ERC / Resuscitation Council UK 2025",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Yanıt ve solunuma 10 saniyeyi geçmeden bak",
+        "Göğüs basısına başla",
+        "Pedleri yapıştır, ritme bak",
+        "Şok gereken ritimde şok ver, hemen basıya dön",
+        "30 bası 2 soluk oranıyla solut",
+        "Ritme 2 dakikada bir bak",
+        "Üçüncü şoktan sonra adrenalin ve amiodaron ver",
+        "Nabız dönünce 12 derivasyonlu EKG çek"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Şoktan sonra nabız aramak için basıyı durdurma",
+        "Asistolide şok verme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "stemi",
+     "baslik": "Kalp krizi",
+     "ozet": "Baskı tarzında göğüs ağrısı, soğuk ter",
+     "vakalar": [
+      "gogus_agrisi"
+     ],
+     "kaynak": "Akut koroner sendrom kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Dinlendir, monitöre bağla",
+        "İlk 10 dakikada 12 derivasyonlu EKG çek",
+        "Alerji, kanama ve sildenafil kullanımını sor",
+        "Aspirin 300 mg çiğnet",
+        "Anjiyo yapabilen merkeze haber ver"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Hastayı yürütme",
+        "SpO₂ normalse rutin oksijen verme",
+        "Son 24-48 saatte sildenafil aldıysa nitrat verme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "anafilaksi",
+     "baslik": "Anafilaksi",
+     "ozet": "Dakikalar içinde gelişen ağır alerji",
+     "vakalar": [
+      "ari_sokmasi"
+     ],
+     "kaynak": "ERC / Resuscitation Council UK 2025",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Tetikleyiciyi uzaklaştır",
+        "Adrenalin 0,5 mg kas içine, uyluk dış yan",
+        "Yatır, bacaklarını kaldır",
+        "Yüksek akım oksijen ver",
+        "Damar yolu aç, tansiyon düşükse sıvı ver",
+        "5 dakikada düzelme yoksa adrenalini tekrarla"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Döküntü olmadan da görülebilir",
+        "Antihistaminik ve kortizon adrenalinin yerini tutmaz"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Tansiyonu düşük hastayı ayağa kaldırma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "astim",
+     "baslik": "Ağır astım atağı",
+     "ozet": "Tek nefeste cümle kuramayan hasta",
+     "vakalar": [
+      "astim_atagi"
+     ],
+     "kaynak": "BTS/SIGN astım kılavuzu",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Dik oturt",
+        "Oksijen ver, hedef SpO₂ %94-98",
+        "Salbutamol 5 mg ve ipratropium 0,5 mg nebül ver",
+        "Kortikosteroidi erken ver",
+        "Yanıt yetersizse nebülü tekrarla",
+        "Hâlâ ağırsa magnezyum ekle"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Hırıltının kaybolması ve uykuya meyil kötüye gidiştir"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Sırtüstü yatırma",
+        "Sakinleştirici verme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "hipoglisemi",
+     "baslik": "Düşük kan şekeri",
+     "ozet": "Terleme, titreme, bilinç bulanıklığı",
+     "vakalar": [
+      "spor_hipoglisemi"
+     ],
+     "kaynak": "İngiltere ve Queensland hipoglisemi protokolleri",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Bilinci bozuk her hastada kan şekerini ölç",
+        "Bilinç kapalıysa havayolunu koru",
+        "Damardan dekstroz ver",
+        "Damar yolu yoksa glukagon 1 mg kas içine",
+        "10-15 dakika sonra şekeri yeniden ölç",
+        "Uyanınca karbonhidrat yedir"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Bilinci kapalı hastaya ağızdan bir şey verme",
+        "Ölçmeden insülin yapma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "nobet",
+     "baslik": "Durmayan nöbet",
+     "ozet": "5 dakikayı aşan kasılma",
+     "vakalar": [
+      "otobus_nobet"
+     ],
+     "kaynak": "Amerikan Epilepsi Derneği kılavuzu",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Süreyi tut, başını koru",
+        "Çevredeki sert eşyaları uzaklaştır",
+        "Oksijen ver, kan şekerini ölç",
+        "5 dakikayı geçerse midazolam 10 mg kas içine",
+        "Durunca yan yatır, solunumunu izle"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Ağzına hiçbir şey koyma",
+        "Kol ve bacaklarını bastırıp tutma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "inme",
+     "baslik": "İnme",
+     "ozet": "Yüzde kayma, kolda düşme, konuşma bozukluğu",
+     "vakalar": [
+      "kahvalti_inme"
+     ],
+     "kaynak": "İnme kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Yüz, kol ve konuşmaya bak",
+        "Son iyi görüldüğü saati öğren",
+        "Kan şekerini ölç",
+        "İnme merkezine önceden haber ver",
+        "Olay yerinde oyalanmadan yola çık"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Tomografiden önce aspirin verme",
+        "220/120 altındaki tansiyonu düşürme",
+        "Ağızdan bir şey verme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "kanama",
+     "baslik": "Ağır kanama",
+     "ozet": "Fışkıran ya da durmayan dış kanama",
+     "vakalar": [
+      "motosiklet_kanama"
+     ],
+     "kaynak": "Büyük travma kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Olay yerini güvene al",
+        "Kol ya da bacakta turnike tak, saatini yaz",
+        "Havayolu, solunum ve dolaşımı değerlendir",
+        "Traneksamik asidi ilk 3 saatte ver",
+        "Sıvıyı sınırlı ver, hedef sistolik 80-90",
+        "Islak giysiyi çıkar, ısıt"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Kafa travması varsa düşük tansiyon hedefi uygulanmaz"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Turnikeyi sahada gevşetme",
+        "Saplanmış cismi çıkarma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "karbonmonoksit",
+     "baslik": "Karbonmonoksit zehirlenmesi",
+     "ozet": "Aynı ortamda birden çok hasta, baş ağrısı",
+     "vakalar": [
+      "soba_zehirlenmesi"
+     ],
+     "kaynak": "MSD Manual",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Ortamı havalandırmadan girme",
+        "Hastayı temiz havaya çıkar",
+        "Yüksek akım oksijen ver",
+        "COHb değerini ölç",
+        "Hiperbarik merkeze danış",
+        "Evdeki herkesi değerlendir"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Parmak probu normal görünür, yanıltır",
+        "Gebeler daha düşük değerde de etkilenir"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "coklu",
+     "baslik": "Çok yaralılı olay",
+     "ozet": "Yaralı sayısı ekipten fazla",
+     "vakalar": [
+      "minibus_triyaj"
+     ],
+     "kaynak": "START triyaj yöntemi",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Güvenliği sağla",
+        "Yaralı sayısını bildir, destek iste",
+        "Yürüyebilenleri bir yere topla",
+        "Kalanları 30 saniyeyi geçmeden değerlendir",
+        "Kart tak, sıradakine geç",
+        "Önce kırmızıları naklet"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Triyaj bitmeden tek yaralıya takılma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaçlar",
+   "simge": "ilac",
+   "maddeler": [
+    {
+     "id": "i_adrenalin",
+     "baslik": "Adrenalin",
+     "ozet": "Anafilaksi ve kalp durması",
+     "vakalar": [
+      "ari_sokmasi",
+      "halisaha_arrest"
+     ],
+     "kaynak": "ERC / Resuscitation Council UK 2025",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Anafilaksi|0,5 mg kas içine",
+        "Tekrar|5 dakikada düzelmezse",
+        "Kalp durması|1 mg damardan",
+        "Arrestte tekrar|3-5 dakikada bir"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Damarları daraltır, hava yollarını açar, kalbi uyarır"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Nabzı olan hastada hızlı damardan verilmesi tehlikelidir",
+        "Doz ve yol iki durumda farklıdır"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_amiodaron",
+     "baslik": "Amiodaron",
+     "ozet": "Şoka dirençli fibrilasyon",
+     "vakalar": [
+      "halisaha_arrest"
+     ],
+     "kaynak": "ERC / Resuscitation Council UK 2025",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Doz|300 mg damardan",
+        "Zaman|Üçüncü şoktan sonra"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Kalbin elektriksel düzensizliğini baskılar"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Asistolide verilmez"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_aspirin",
+     "baslik": "Aspirin",
+     "ozet": "Kalp krizi şüphesi",
+     "vakalar": [
+      "gogus_agrisi"
+     ],
+     "kaynak": "Akut koroner sendrom kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Doz|300 mg",
+        "Yol|Çiğnetilerek"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Pıhtının büyümesini yavaşlatır"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Aspirin alerjisi ve aktif kanamada verilmez",
+        "İnme şüphesinde tomografiden önce verilmez"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_nitrat",
+     "baslik": "Nitrogliserin",
+     "ozet": "Göğüs ağrısı",
+     "vakalar": [
+      "gogus_agrisi"
+     ],
+     "kaynak": "Akut koroner sendrom kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Yol|Dil altı"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Damarları genişletir, kalbin yükünü azaltır"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Son 24-48 saatte sildenafil benzeri ilaç alanda verilmez",
+        "Tansiyonu düşük hastada verilmez"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_salbutamol",
+     "baslik": "Salbutamol ve ipratropium",
+     "ozet": "Astım atağı",
+     "vakalar": [
+      "astim_atagi"
+     ],
+     "kaynak": "BTS/SIGN astım kılavuzu",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Salbutamol|5 mg nebül",
+        "İpratropium|0,5 mg nebül"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Kasılmış hava yollarını gevşetir"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Çarpıntı ve titreme yapabilir",
+        "Nebül oksijenle çalıştırılır"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_steroid",
+     "baslik": "Metilprednizolon",
+     "ozet": "Astım atağı",
+     "vakalar": [
+      "astim_atagi"
+     ],
+     "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Doz|80 mg damardan"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Hava yolundaki iltihabı azaltır"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Etkisi saatler sonra başlar, bu yüzden erken verilir",
+        "BTS/SIGN kılavuzu prednizolon ya da hidrokortizon önerir. Bu ilaç ve dozu uzman onayı bekliyor"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_magnezyum",
+     "baslik": "Magnezyum sülfat",
+     "ozet": "Yanıt vermeyen ağır astım",
+     "vakalar": [
+      "astim_atagi"
+     ],
+     "kaynak": "BTS/SIGN astım kılavuzu",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Doz|1,2-2 g damardan",
+        "Süre|20 dakikada"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Hava yolu kaslarını gevşetir"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Hızlı verilirse tansiyonu düşürür"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_dekstroz",
+     "baslik": "Dekstroz ve glukagon",
+     "ozet": "Düşük kan şekeri",
+     "vakalar": [
+      "spor_hipoglisemi"
+     ],
+     "kaynak": "İngiltere ve Queensland hipoglisemi protokolleri",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "%10 dekstroz|150-200 ml damardan",
+        "Glukagon|1 mg kas içine"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Dekstroz kana doğrudan şeker verir",
+        "Glukagon karaciğerdeki depoyu boşaltır"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Glukagonun etkisi 15 dakikayı bulabilir",
+        "Karaciğer deposu boşsa glukagon işe yaramayabilir"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_midazolam",
+     "baslik": "Midazolam",
+     "ozet": "Durmayan nöbet",
+     "vakalar": [
+      "otobus_nobet"
+     ],
+     "kaynak": "Amerikan Epilepsi Derneği kılavuzu, RAMPART çalışması",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "40 kg üzeri|10 mg kas içine"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Beyindeki aşırı uyarıyı baskılar"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Solunumu baskılayabilir, balon maske hazır olmalı",
+        "Duran nöbette ek doz verilmez"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_txa",
+     "baslik": "Traneksamik asit",
+     "ozet": "Ağır kanama",
+     "vakalar": [
+      "motosiklet_kanama"
+     ],
+     "kaynak": "Büyük travma kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Doz|1 g damardan yavaş",
+        "Zaman|İlk 3 saatte"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Oluşan pıhtının erimesini önler"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Üç saatten sonra zarar verebilir"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "i_nalokson",
+     "baslik": "Nalokson",
+     "ozet": "Opioid doz aşımı",
+     "vakalar": [],
+     "kaynak": "RCEM 2024 ve İngiltere askerî sağlık kılavuzu",
+     "bloklar": [
+      {
+       "ad": "Oyundaki kullanım",
+       "satirlar": [
+        "Başlangıç|0,4 mg damardan",
+        "Hedef|Solunumun düzelmesi"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Ne yapar",
+       "satirlar": [
+        "Opioidin etkisini geri çevirir"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Etkisi opioidden kısa sürebilir, hasta izlenir",
+        "Solunum yetersizse balon maskeyle solutulur"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "olcu",
+   "ad": "Ölçüler ve ritimler",
+   "simge": "monitor",
+   "maddeler": [
+    {
+     "id": "o_yasam",
+     "baslik": "Normal yaşam bulguları",
+     "ozet": "Dinlenen sağlıklı yetişkin",
+     "vakalar": [],
+     "kaynak": "Cleveland Clinic, MedlinePlus",
+     "bloklar": [
+      {
+       "ad": "Değerler",
+       "satirlar": [
+        "Nabız|60-100 /dk",
+        "Solunum|12-18 /dk",
+        "Tansiyon|90/60 - 120/80 mmHg",
+        "SpO₂|%95-100",
+        "Vücut ısısı|36,5-37,3 °C"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Sporcuda nabız 60'ın altında normal olabilir",
+        "Tek ölçüm yerine değişimin yönüne bak"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "o_gks",
+     "baslik": "Glasgow Koma Skalası",
+     "ozet": "Bilinç puanı, 3-15 arası",
+     "vakalar": [],
+     "kaynak": "MSD Manual, StatPearls",
+     "bloklar": [
+      {
+       "ad": "Göz açma",
+       "satirlar": [
+        "Kendiliğinden|4",
+        "Sesle|3",
+        "Ağrıyla|2",
+        "Yok|1"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Sözel yanıt",
+       "satirlar": [
+        "Yönelimi tam|5",
+        "Konuşuyor, karışık|4",
+        "Uygunsuz sözcükler|3",
+        "Anlamsız sesler|2",
+        "Yok|1"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Motor yanıt",
+       "satirlar": [
+        "Komuta uyuyor|6",
+        "Ağrının yerini buluyor|5",
+        "Ağrıdan çekiyor|4",
+        "Anormal bükülme|3",
+        "Gerilme|2",
+        "Yok|1"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "8 ve altı koma kabul edilir, havayolu tehlikededir"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "o_start",
+     "baslik": "START triyajı",
+     "ozet": "Hızlı yaralı ayırma",
+     "vakalar": [
+      "minibus_triyaj"
+     ],
+     "kaynak": "START triyaj yöntemi (CHEMM, StatPearls)",
+     "bloklar": [
+      {
+       "ad": "Renkler",
+       "satirlar": [
+        "Yeşil|Yürüyebiliyor",
+        "Siyah|Havayolu açılınca da solumuyor",
+        "Kırmızı|Solunum 30'un üzerinde",
+        "Kırmızı|Bilek nabzı yok",
+        "Kırmızı|Basit komuta uymuyor",
+        "Sarı|Kalanlar"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Havayolu açılınca solumaya başlayan yaralı kırmızıdır"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "o_inme",
+     "baslik": "Yüz, kol, konuşma testi",
+     "ozet": "İnmeyi saniyeler içinde tanı",
+     "vakalar": [
+      "kahvalti_inme"
+     ],
+     "kaynak": "İnme kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Nasıl bakılır",
+       "satirlar": [
+        "Yüz|Gülümset, bir taraf kayıyor mu?",
+        "Kol|İki kolu kaldırt, biri düşüyor mu?",
+        "Konuşma|Bir cümle tekrarlat, bozuk mu?",
+        "Zaman|En son ne zaman iyiydi?"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Tek bulgu bile inme şüphesi için yeter"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "o_ritim",
+     "baslik": "Monitör ritimleri",
+     "ozet": "Ekranda gördüğün dalga ne diyor?",
+     "vakalar": [
+      "halisaha_arrest",
+      "gogus_agrisi",
+      "kahvalti_inme"
+     ],
+     "kaynak": "ERC / Resuscitation Council UK 2025",
+     "bloklar": [
+      {
+       "ad": "Normal sinüs ritmi",
+       "satirlar": [
+        "Düzenli, her atımda küçük bir öncü dalga var."
+       ],
+       "tur": "LISTE",
+       "ritim": "sinus",
+       "nabiz": 75
+      },
+      {
+       "ad": "ST yükselmesi",
+       "satirlar": [
+        "Sivri dalgadan sonra çizgi yukarıda kalır. Kalp krizini düşündürür, 12 derivasyonla doğrulanır."
+       ],
+       "tur": "LISTE",
+       "ritim": "st",
+       "nabiz": 85
+      },
+      {
+       "ad": "Atriyal fibrilasyon",
+       "satirlar": [
+        "Atımlar düzensiz aralıklı. Pıhtı ve inme riskini artırır."
+       ],
+       "tur": "LISTE",
+       "ritim": "af",
+       "nabiz": 100
+      },
+      {
+       "ad": "Ventriküler fibrilasyon",
+       "satirlar": [
+        "Düzensiz, kaba dalgalar. Nabız yoktur, şok gerekir."
+       ],
+       "tur": "LISTE",
+       "ritim": "vf",
+       "nabiz": 0
+      },
+      {
+       "ad": "Nabızsız elektriksel aktivite",
+       "satirlar": [
+        "Düzenli dalga var ama nabız yok. Şok verilmez, bası ve adrenalin gerekir."
+       ],
+       "tur": "LISTE",
+       "ritim": "nea",
+       "nabiz": 45
+      },
+      {
+       "ad": "Asistoli",
+       "satirlar": [
+        "Düz çizgi. Şok verilmez. Önce kabloları da kontrol et."
+       ],
+       "tur": "LISTE",
+       "ritim": "sinus",
+       "nabiz": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

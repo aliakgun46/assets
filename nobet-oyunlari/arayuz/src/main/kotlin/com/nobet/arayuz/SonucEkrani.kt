@@ -35,6 +35,7 @@ internal fun SonucEkrani(t: UygulamaTanimi, vm: OyunVM, e: Ekran.Sonuc) {
                 Metin("/ 100", Yazi.baslik, Modifier.padding(bottom = 14.dp), renk.soluk)
                 if (e.rekor) Box(Modifier.padding(bottom = 16.dp)) { Etiket("Yeni rekor", true) }
             }
+            YenilikBlogu(t, e.yeni)
             Blok("Puanın nereden geldi") {
                 Kalem("Zorunlu adımlar", "${p.adimlar} / 50"); Kalem("Doğru sıra", "${p.sira} / 15"); Kalem("Süre", "${p.sure} / 15")
                 Kalem(v.teslim.ad, "${p.teslim} / 10"); Kalem("Olay yeri güvenliği", "${p.guvenlik} / 10")
@@ -56,6 +57,8 @@ internal fun SonucEkrani(t: UygulamaTanimi, vm: OyunVM, e: Ekran.Sonuc) {
                     Metin(a.sure?.let(::saat) ?: "Atlandı", Yazi.kutu, r = renk.soluk)
                 } }
             }
+            val okunacak = vm.kutuphane?.maddeler.orEmpty().filter { v.id in it.vakalar }
+            if (okunacak.isNotEmpty()) Blok("Kütüphanede oku") { okunacak.forEach { m -> BaglantiSatiri(m.baslik, m.ozet) { vm.maddeAc(m.id) } } }
             Metin("Kaynak: ${v.kaynak}", Yazi.kucuk, r = renk.soluk)
         }
         Row(Modifier.padding(16.dp), Arrangement.spacedBy(8.dp)) {
