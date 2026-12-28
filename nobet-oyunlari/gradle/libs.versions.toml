@@ -1,0 +1,26 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.2.21"
+bom = "2025.12.00"
+
+[libraries]
+serialization = "org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0"
+bom = { module = "androidx.compose:compose-bom", version.ref = "bom" }
+ui = { module = "androidx.compose.ui:ui" }
+material3 = { module = "androidx.compose.material3:material3" }
+activity = "androidx.activity:activity-compose:1.11.0"
+viewmodel = "androidx.lifecycle:lifecycle-viewmodel-compose:2.9.4"
+lifecycle = "androidx.lifecycle:lifecycle-runtime-compose:2.9.4"
+junit = "junit:junit:4.13.2"
+robolectric = "org.robolectric:robolectric:4.16.1"
+roborazzi = "io.github.takahirom.roborazzi:roborazzi-compose:1.52.0"
+ui-test = { module = "androidx.compose.ui:ui-test-junit4" }
+ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
+
+[plugins]
+app = { id = "com.android.application", version.ref = "agp" }
+lib = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }

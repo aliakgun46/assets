@@ -1,6 +1,6 @@
 # Nöbet oyunları: tasarım
 
-Durum: onay bekliyor. "Öneri" yazan yerler benim kararım, değiştirilebilir.
+Durum: onaylandı (28 Aralık 2026). Kullanıcı önce Ambulans Nöbeti ile başlanmasını istedi. "Öneri" yazan yerler benim kararım, değiştirilebilir.
 
 ## Amaç
 vaka112.com ile aynı konseptte, daha detaylı Android vaka oyunları yapmak. Her sektör ayrı bir uygulama. İlk iki uygulama İnşaat ve Acil Sağlık.
@@ -26,10 +26,10 @@ Kullanıcı ayrı uygulama istedi. Bunun nasıl yapılacağı (A) benim önerim.
 ## Uygulamalar ve sıra
 | Sıra | Çalışma adı (öneri) | Oyuncunun rolü | Bar | Paket |
 |---|---|---|---|---|
-| 1 | Şantiye Nöbeti | İş güvenliği uzmanı | Şantiye Güvenliği | `com.nobet.santiye` |
-| 2 | Ambulans Nöbeti | Paramedik | Hasta Durumu | `com.nobet.ambulans` |
+| 1 | Ambulans Nöbeti | Paramedik | Hasta Durumu | `com.nobet.ambulans` |
+| 2 | Şantiye Nöbeti | İş güvenliği uzmanı | Şantiye Güvenliği | `com.nobet.santiye` |
 
-Sıra önerisinin nedeni: ücretsiz ve gelişmiş bir ambulans oyunu zaten var; inşaat daha ayrışıyor ve ilaç dozu gibi klinik içerik taşımıyor. Ad ve paket uygunluğu yayından önce kontrol edilecek.
+Sırayı kullanıcı seçti. Ad ve paket uygunluğu yayından önce kontrol edilecek.
 Sonraki sektörler: itfaiye, elektrik ve enerji, oto servis, fabrika ve bakım, mutfak ve gıda, güvenlik ve afet.
 
 ## Oyun akışı
@@ -105,9 +105,9 @@ Bu başlıklar yaygın eğitim konularıdır. Kişi, öykü, metin ve değerler 
 - Her uygulamada açılıştan sonuca bir vaka emülatörde ya da telefonda oynanır.
 
 ## Teslim sırası
-1. Motor ve tek vakayla oynanabilir Şantiye Nöbeti APK'sı. **Burada durulur, oynanış denenir.**
-2. Şantiye Nöbeti'nin kalan 9 vakası, soru bankası (60 soru), kütüphane, rütbe ve rozetler.
-3. Aynı motorla Ambulans Nöbeti.
+1. Motor ve tek vakayla (piknikte arı sokması) oynanabilir Ambulans Nöbeti APK'sı. **Burada durulur, oynanış denenir.**
+2. Ambulans Nöbeti'nin kalan 9 vakası, soru bankası (60 soru), kütüphane, rütbe ve rozetler.
+3. Aynı motorla Şantiye Nöbeti.
 4. Uzman onayı ve Google Play hazırlığı.
 
 ## Yapana bırakılan
