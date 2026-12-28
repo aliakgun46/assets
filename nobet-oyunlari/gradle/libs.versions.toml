@@ -13,7 +13,7 @@ viewmodel = "androidx.lifecycle:lifecycle-viewmodel-compose:2.9.4"
 lifecycle = "androidx.lifecycle:lifecycle-runtime-compose:2.9.4"
 junit = "junit:junit:4.13.2"
 robolectric = "org.robolectric:robolectric:4.16.1"
-roborazzi = "io.github.takahirom.roborazzi:roborazzi-compose:1.52.0"
+roborazzi = "io.github.takahirom.roborazzi:roborazzi:1.52.0"
 ui-test = { module = "androidx.compose.ui:ui-test-junit4" }
 ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
 

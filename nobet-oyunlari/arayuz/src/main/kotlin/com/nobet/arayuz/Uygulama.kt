@@ -1,0 +1,53 @@
+package com.nobet.arayuz
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import com.nobet.motor.OyunDurumu
+
+/** Sahne üzerinde dokunulabilen yer. Koordinatlar sahnenin kendi birimindedir. */
+data class Bolge(val id: String, val ad: String, val alan: Rect)
+
+/** [ciz] tuvali [en] x [boy] birim olarak görür. [zaman] saniye cinsindendir ve yalnızca hareket içindir. */
+class Sahne(val en: Float, val boy: Float, val bolgeler: List<Bolge>, val ciz: DrawScope.(durum: OyunDurumu?, zaman: Float) -> Unit)
+
+/** Bir sektör uygulamasını ortak ekranlardan ayıran her şey. */
+class UygulamaTanimi(
+    val ad: String, val slogan: String, val barAdi: String, val uyari: String,
+    val teslimDugmesi: String, val yolMetni: String, val kayipBasligi: String, val teslimBasligi: String,
+    val renkler: Renkler, val sahneler: Map<String, Sahne>,
+    val yolSahnesi: DrawScope.(zaman: Float) -> Unit,
+)
+
+@Composable
+fun NobetUygulamasi(t: UygulamaTanimi, vm: OyunVM) = NobetTema(t.renkler) {
+    LifecycleResumeEffect(vm) {
+        vm.gorunurluk(true)
+        onPauseOrDispose { vm.gorunurluk(false) }
+    }
+    Box(Modifier.fillMaxSize().background(renk.zemin).safeDrawingPadding()) {
+        when (val e = vm.ekran) {
+            Ekran.Ana -> AnaEkran(t, vm)
+            is Ekran.Brifing -> { BackHandler(onBack = vm::anaya); BrifingEkrani(t, vm, e.vaka) }
+            is Ekran.Hazirlik -> { BackHandler { vm.vakaAc(e.vaka) }; HazirlikEkrani(vm, e.vaka) }
+            Ekran.Yol -> { BackHandler(onBack = vm::ulastin); YolEkrani(t, vm) }
+            Ekran.Oyun -> { BackHandler { vm.duraklat(true) }; OyunEkrani(t, vm) }
+            is Ekran.Sonuc -> { BackHandler(onBack = vm::anaya); SonucEkrani(t, vm, e) }
+        }
+    }
+    if (!vm.uyariGoruldu) AlertDialog(
+        onDismissRequest = {},
+        confirmButton = { TextButton(vm::uyariyiKapat) { Metin("Anladım", Yazi.alt, r = renk.ana) } },
+        title = { Metin("Başlamadan önce", Yazi.baslik) },
+        text = { Metin(t.uyari, Yazi.govde) },
+    )
+}
+
+fun saat(sn: Int) = "%02d:%02d".format(sn / 60, sn % 60)

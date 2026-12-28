@@ -22,15 +22,15 @@
 ### Görev 1: Motor
 **Files:** `motor/src/main/kotlin/com/nobet/motor/{Model,Oyun,Puan}.kt`, test `OyunTest.kt`
 **Produces:** `Oyun(vaka, zorluk, canta, tohum)`; `tik()`, `baslat(id): Baslatma`, `teslimEt(id): Boolean`, `ipucu(): Ipucu?`, `durum: OyunDurumu`, `kayit(): Kayit`, `Oyun.surdur(vaka, kayit): Oyun?`, `puanla(): PuanDokumu`
-- [ ] Testler: bar düşüşü x0,7/1/1,4; sıfırda kayıp; ekip sınırı; çift dokunma; koşul; eksik malzeme süresi; olay bir kez ve tohumla aynı; zararlı işlem -10; kayıpta en fazla 40; kayıt eşitliği; boş teslim < 40
-- [ ] Çalıştır, başarısız gör; uygula; geçir; commit
+- [x] Testler: bar düşüşü x0,7/1/1,4; sıfırda kayıp; ekip sınırı; çift dokunma; koşul; eksik malzeme süresi; olay bir kez ve tohumla aynı; zararlı işlem -10; kayıpta en fazla 40; kayıt eşitliği; boş teslim < 40
+- [x] Çalıştır, başarısız gör; uygula; geçir; commit
 
 ### Görev 2: İçerik ve veri
 **Files:** `ambulans/src/main/assets/vakalar/ari_sokmasi.json`, `veri/.../VakaDeposu.kt`, `veri/.../Ilerleme.kt`, `ambulans/src/test/.../IcerikTest.kt`
-- [ ] Testler: ipuçlarını izleyen oyuncu her zorlukta kazanır (kolay ve ortada puan >= 90, ipucu cezası hariç); hiçbir şey yapmamak kaybettirir; bütün başvurular tanımlı; bozuk dosya listeyi çökertmez
-- [ ] Uygula; geçir; release kapısını dene; commit
+- [x] Testler: ipuçlarını izleyen oyuncu her zorlukta kazanır (kolay ve ortada puan >= 90, ipucu cezası hariç); hiçbir şey yapmamak kaybettirir; bütün başvurular tanımlı; bozuk dosya listeyi çökertmez
+- [x] Uygula; geçir; release kapısını dene; commit
 
 ### Görev 3: Ekranlar ve çizim
 **Files:** `arayuz/.../{Tema,Simgeler,OyunVM,Uygulama,VakaEkranlari,OyunEkrani,SonucEkrani}.kt`, `ambulans/.../{MainActivity,PiknikSahnesi}.kt`, `EkranTest.kt`
-- [ ] Testler: uyarıdan sonuca tam akış; arka planda saat durur; ekran görüntüleri
-- [ ] Uygula; görüntülere bakıp düzelt; `assembleDebug`; APK'yı ver; commit
+- [x] Testler: uyarıdan sonuca tam akış; arka planda saat durur; ekran görüntüleri
+- [x] Uygula; görüntülere bakıp düzelt; `assembleDebug`; APK'yı ver; commit

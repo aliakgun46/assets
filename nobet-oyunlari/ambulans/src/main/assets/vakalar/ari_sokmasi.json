@@ -1,0 +1,1313 @@
+{
+ "id": "ari_sokmasi",
+ "surum": 1,
+ "baslik": "Piknikte arı sokması",
+ "kategori": "Medikal",
+ "anons": "\"Kocamı arı soktu, yüzü şişiyor. Nefes alamıyorum diyor.\"",
+ "yer": "Göl kenarı, piknik alanı",
+ "kisi": "34 yaş, erkek, 80 kg",
+ "ilkBakis": "Örtünün üzerinde sırtüstü yatıyor. Yüzü kızarmış ve şiş, hızlı soluyor. Çevrede arılar uçuyor.",
+ "sahne": "piknik",
+ "baslangicBar": 50,
+ "ekip": 2,
+ "hedefSure": 240,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "arrest",
+     "kpr"
+    ]
+   },
+   "saniyede": 0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "saniyede": 0.3
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "yanitsiz"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "rosc"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "adrenalin",
+     "maske",
+     "bacak",
+     "sivi"
+    ]
+   },
+   "saniyede": -0.14
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "adrenalin",
+     "maske"
+    ]
+   },
+   "saniyede": -0.08
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "adrenalin"
+    ]
+   },
+   "saniyede": -0.04
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "maske"
+    ]
+   },
+   "saniyede": 0.11
+  },
+  {
+   "saniyede": 0.14
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "cevre",
+   "ad": "Olay yeri",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "muayene",
+   "ad": "Muayene",
+   "simge": "stetoskop",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon",
+   "simge": "tansiyon",
+   "taraf": "SOL",
+   "olcum": "ta"
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitör",
+   "simge": "monitor",
+   "taraf": "SOL",
+   "olcum": "nabiz"
+  },
+  {
+   "id": "olcum",
+   "ad": "Şeker, ateş",
+   "simge": "damla",
+   "taraf": "SOL",
+   "olcum": "seker"
+  },
+  {
+   "id": "oksijen",
+   "ad": "Solunum",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu",
+   "simge": "serum",
+   "taraf": "SAG"
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç",
+   "simge": "ilac",
+   "taraf": "SAG"
+  },
+  {
+   "id": "pozisyon",
+   "ad": "Pozisyon",
+   "simge": "hasta",
+   "taraf": "SAG"
+  },
+  {
+   "id": "canlandirma",
+   "ad": "KPR",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Öykü al",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "monitor",
+   "ad": "Monitör ve defibrilatör",
+   "onerilen": true
+  },
+  {
+   "id": "oksijen",
+   "ad": "Oksijen tüpü ve maskeler",
+   "onerilen": true
+  },
+  {
+   "id": "ilac",
+   "ad": "İlaç çantası",
+   "onerilen": true
+  },
+  {
+   "id": "damar",
+   "ad": "Damar yolu seti",
+   "onerilen": true
+  },
+  {
+   "id": "sivi",
+   "ad": "Serumlar",
+   "onerilen": true
+  },
+  {
+   "id": "balon",
+   "ad": "Balon maske",
+   "onerilen": true
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker ölçüm cihazı"
+  },
+  {
+   "id": "atel",
+   "ad": "Atel seti"
+  },
+  {
+   "id": "boyunluk",
+   "ad": "Boyunluk ve sırt tahtası"
+  },
+  {
+   "id": "yanik",
+   "ad": "Yanık seti"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "nabiz",
+   "ad": "Nabız",
+   "birim": "/dk",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "142"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "128"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "108"
+    },
+    {
+     "metin": "94"
+    }
+   ]
+  },
+  {
+   "id": "spo2",
+   "ad": "SpO₂",
+   "birim": "%",
+   "canli": true,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "--"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "maske"
+      ],
+      "barUst": 55
+     },
+     "metin": "97"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "maske"
+      ]
+     },
+     "metin": "94"
+    },
+    {
+     "kosul": {
+      "barUst": 40
+     },
+     "metin": "90"
+    },
+    {
+     "metin": "85"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "ad": "Tansiyon",
+   "birim": "mmHg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "arrest"
+      ]
+     },
+     "metin": "--"
+    },
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "64/34"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "82/46"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "98/60"
+    },
+    {
+     "metin": "114/72"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "GKS",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "9"
+    },
+    {
+     "kosul": {
+      "barAlt": 55
+     },
+     "metin": "13"
+    },
+    {
+     "metin": "15"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 40
+     },
+     "metin": "34"
+    },
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "28"
+    },
+    {
+     "metin": "18"
+    }
+   ]
+  },
+  {
+   "id": "akciger",
+   "ad": "Akciğer",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "Hırıltı"
+    },
+    {
+     "metin": "Rahatladı"
+    }
+   ]
+  },
+  {
+   "id": "seker",
+   "ad": "Şeker",
+   "birim": "mg/dL",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "112"
+    }
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş",
+   "birim": "°C",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "36,6"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kpr",
+   "ad": "Kalp masajına başla, balon maskeyle solut",
+   "grup": "canlandirma",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Kesintisiz göğüs basısı başladı. Bir ekip üyesi masajda kalacak."
+    }
+   ],
+   "bolge": "gogus",
+   "malzeme": "balon",
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ],
+    "hicbiri": [
+     "kpr"
+    ]
+   },
+   "kosulMesaj": "Hastanın nabzı var, kalp masajı gerekmez.",
+   "etki": {
+    "ekle": [
+     "kpr"
+    ],
+    "ekip": -1
+   },
+   "oner": true,
+   "gerekce": "Nabız yok. İlk iş kesintisiz göğüs basısı."
+  },
+  {
+   "id": "ritim",
+   "ad": "Defibrilatörle ritmi değerlendir",
+   "grup": "canlandirma",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Ekranda düzenli elektriksel aktivite var, nabız yok: nabızsız elektriksel aktivite. Şok uygulanmaz."
+    }
+   ],
+   "malzeme": "monitor",
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastanın nabzı var. Ritmi monitörden izle.",
+   "etki": {
+    "ekle": [
+     "ritim"
+    ]
+   },
+   "oner": true,
+   "gerekce": "Şok gerekip gerekmediğini ritim belirler."
+  },
+  {
+   "id": "damar_a",
+   "ad": "Damar yolu aç",
+   "grup": "canlandirma",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Geniş damar yolu açıldı."
+    }
+   ],
+   "malzeme": "damar",
+   "kosul": {
+    "hepsi": [
+     "arrest"
+    ],
+    "hicbiri": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Damar yolu zaten var ya da hastanın nabzı var.",
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "oner": true,
+   "gerekce": "Canlandırma ilaçları damar yolundan verilir."
+  },
+  {
+   "id": "adrenalin_iv1",
+   "ad": "Adrenalin 1 mg damardan (arrest dozu)",
+   "grup": "canlandirma",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Arrest dozunda adrenalin verildi."
+    }
+   ],
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "arrest",
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Bu doz yalnızca nabız yokken ve damar yolu varken verilir.",
+   "etki": {
+    "ekle": [
+     "adrenalin_iv"
+    ]
+   },
+   "oner": true,
+   "gerekce": "Şok uygulanmayan ritimde adrenalin geciktirilmez."
+  },
+  {
+   "id": "sok",
+   "ad": "Şok ver",
+   "grup": "canlandirma",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "malzeme": "monitor",
+   "zarar": {},
+   "zararAciklama": "Bu hastada şok gerektiren bir ritim yok. Masaja ara verildi, zaman kaybedildi.",
+   "zararEtki": {
+    "bar": -6
+   }
+  },
+  {
+   "id": "kkd",
+   "ad": "Eldiven, maske ve gözlük tak",
+   "grup": "cevre",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Koruyucu ekipman takıldı."
+    }
+   ],
+   "disarida": true,
+   "guvenlik": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı.",
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Kan ve vücut sıvısı temasına karşı önce kendini koru."
+  },
+  {
+   "id": "cevre",
+   "ad": "Arıların kaynağını bul, çevreyi boşalt",
+   "grup": "cevre",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Yuva masanın altında. Kalabalık uzaklaştırıldı, hasta ile yuva arasına mesafe kondu."
+    }
+   ],
+   "disarida": true,
+   "guvenlik": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Hastanın yanındasın. Bu adım yaklaşmadan önce yapılmalıydı.",
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Tehlike sürüyorsa ekip de hasta olur."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Hastaya yaklaş",
+   "grup": "cevre",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Hastanın yanındasın."
+    }
+   ],
+   "disarida": true,
+   "oner": true,
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Olay yeri güvenli, hastaya geçebilirsin."
+  },
+  {
+   "id": "birincil",
+   "ad": "Bilinç, havayolu, solunum, dolaşım bak",
+   "grup": "muayene",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Uykulu ama konuşuyor. Dudakları şiş, sesi kısık. Hızlı soluyor, nabzı zayıf ve hızlı. Gövdesinde yaygın kızarıklık var."
+    }
+   ],
+   "bolge": "yuz",
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ],
+   "etki": {
+    "ekle": [
+     "birincil"
+    ]
+   },
+   "zorunlu": true,
+   "sira": 1,
+   "gerekce": "Hayatı tehdit eden sorunu ilk bakışta bulmak için."
+  },
+  {
+   "id": "adrenalin",
+   "ad": "Adrenalin 0,5 mg kas içine, uyluk dış yan",
+   "grup": "ilac",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Adrenalin uyluğun dış yanına yapıldı. Saat not edildi."
+    }
+   ],
+   "bolge": "uyluk",
+   "malzeme": "ilac",
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "adrenalin"
+    ]
+   },
+   "zorunlu": true,
+   "sira": 2,
+   "gerekce": "Anafilakside ilk ilaç kas içine adrenalindir. Gecikmesi hastayı kaybettirir."
+  },
+  {
+   "id": "bacak",
+   "ad": "Bacaklarını yükselt",
+   "grup": "pozisyon",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Çanta bacakların altına kondu, hasta yatar durumda."
+    }
+   ],
+   "bolge": "bacak",
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bacak"
+    ]
+   },
+   "zorunlu": true,
+   "sira": 3,
+   "gerekce": "Tansiyon düşükken kanın kalbe dönüşünü destekler."
+  },
+  {
+   "id": "oksijen",
+   "ad": "Rezervuarlı maskeyle yüksek akım oksijen",
+   "grup": "oksijen",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "15 L/dk oksijen başladı."
+    }
+   ],
+   "bolge": "yuz",
+   "malzeme": "oksijen",
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "maske"
+    ]
+   },
+   "zorunlu": true,
+   "sira": 3,
+   "gerekce": "Solunum sıkıntısı ve şokta yüksek akım oksijen verilir."
+  },
+  {
+   "id": "tansiyon",
+   "ad": "Tansiyon ölç",
+   "grup": "tansiyon",
+   "sure": 18,
+   "sonuc": [
+    {
+     "metin": "Tansiyon ölçüldü."
+    }
+   ],
+   "bolge": "kol",
+   "tekrar": 20,
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "olcumler": [
+    "ta"
+   ],
+   "zorunlu": true,
+   "gerekce": "Şokun derecesini ve tedaviye yanıtı gösterir."
+  },
+  {
+   "id": "monitor",
+   "ad": "Monitörü bağla",
+   "grup": "monitor",
+   "sure": 16,
+   "sonuc": [
+    {
+     "metin": "Elektrotlar ve parmak probu takıldı."
+    }
+   ],
+   "bolge": "gogus",
+   "malzeme": "monitor",
+   "olcumler": [
+    "nabiz",
+    "spo2"
+   ],
+   "etki": {
+    "ekle": [
+     "monitor"
+    ]
+   },
+   "zorunlu": true,
+   "gerekce": "Nabız ve oksijeni sürekli izlemek için."
+  },
+  {
+   "id": "igne",
+   "ad": "Arı iğnesini kazıyarak çıkar",
+   "grup": "pozisyon",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "İğne sol önkoldan çıkarıldı."
+    }
+   ],
+   "bolge": "kol",
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "etki": {
+    "bar": 1,
+    "ekle": [
+     "igne"
+    ]
+   },
+   "oner": true,
+   "gerekce": "İğne içeride kaldıkça zehir verebilir. Adrenalini geciktirmeden çıkar."
+  },
+  {
+   "id": "damar",
+   "ad": "Geniş damar yolu aç",
+   "grup": "damar",
+   "sure": 30,
+   "sonuc": [
+    {
+     "metin": "16G damar yolu açıldı."
+    }
+   ],
+   "bolge": "kol",
+   "malzeme": "damar",
+   "kosul": {
+    "hicbiri": [
+     "damar",
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Damar yolu zaten var ya da önce canlandırma gerekiyor.",
+   "etki": {
+    "ekle": [
+     "damar"
+    ]
+   },
+   "zorunlu": true,
+   "sira": 4,
+   "gerekce": "Hızlı sıvı vermek için geniş damar yolu gerekir."
+  },
+  {
+   "id": "sivi",
+   "ad": "Serum fizyolojik 500-1000 ml hızlı ver",
+   "grup": "damar",
+   "sure": 25,
+   "sonuc": [
+    {
+     "metin": "Sıvı hızlı gidiyor."
+    }
+   ],
+   "malzeme": "sivi",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ]
+   },
+   "kosulMesaj": "Önce damar yolu aç.",
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "sivi"
+    ]
+   },
+   "zorunlu": true,
+   "sira": 5,
+   "gerekce": "Anafilakside damar dışına kaçan sıvı yerine konur."
+  },
+  {
+   "id": "ses",
+   "ad": "Akciğerleri dinle",
+   "grup": "muayene",
+   "sure": 12,
+   "sonuc": [
+    {
+     "kosul": {
+      "barAlt": 78
+     },
+     "metin": "İki akciğerde yaygın hırıltı var."
+    },
+    {
+     "metin": "Hırıltı belirgin azalmış."
+    }
+   ],
+   "bolge": "gogus",
+   "tekrar": 10,
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "olcumler": [
+    "akciger"
+   ],
+   "etki": {
+    "ekle": [
+     "dinlendi"
+    ]
+   },
+   "oner": true,
+   "gerekce": "Hava yollarındaki daralmayı gösterir."
+  },
+  {
+   "id": "nebul",
+   "ad": "Salbutamol 5 mg nebül",
+   "grup": "oksijen",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Maskeye nebül takıldı, salbutamol başladı."
+    }
+   ],
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "dinlendi"
+    ],
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Önce akciğerleri dinle.",
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "nebul"
+    ]
+   },
+   "zarar": {
+    "hicbiri": [
+     "adrenalin"
+    ]
+   },
+   "zararAciklama": "Adrenalinden önce verildi. Nebül şoku düzeltmez, asıl tedaviyi geciktirir.",
+   "zararEtki": {
+    "bar": -2,
+    "ekle": [
+     "nebul"
+    ]
+   },
+   "oner": true,
+   "gerekce": "Adrenaline rağmen hırıltı varsa eklenir."
+  },
+  {
+   "id": "oyku",
+   "ad": "Yakınından öykü al",
+   "grup": "oyku",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "Eşi anlatıyor: 10 dakika önce koluna arı soktu. Beş dakikada kızardı, sesi kısıldı. Çocukken arıya alerjisi çıkmış. Düzenli ilacı yok."
+    }
+   ],
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "zorunlu": true,
+   "gerekce": "Alerjiyi, başlangıç saatini ve kullandığı ilaçları öğren."
+  },
+  {
+   "id": "adrenalin2",
+   "ad": "Adrenalin 0,5 mg kas içine, ikinci doz",
+   "grup": "ilac",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "İkinci doz diğer uyluğa yapıldı."
+    }
+   ],
+   "bolge": "uyluk",
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "adrenalin",
+     "yanitsiz"
+    ],
+    "hicbiri": [
+     "arrest"
+    ],
+    "gecen": {
+     "adrenalin": 300
+    }
+   },
+   "kosulMesaj": "İkinci doz, ilk dozdan 5 dakika sonra düzelme yoksa yapılır.",
+   "etki": {
+    "bar": 10,
+    "ekle": [
+     "adrenalin2"
+    ],
+    "sil": [
+     "yanitsiz"
+    ]
+   },
+   "oner": true,
+   "gerekce": "5 dakikada düzelme yoksa doz tekrarlanır."
+  },
+  {
+   "id": "adrenalin_puse",
+   "ad": "Adrenalin 0,5 mg damardan hızlı",
+   "grup": "ilac",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ],
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Damar yolu yok.",
+   "zarar": {},
+   "zararAciklama": "Nabzı olan hastada damardan hızlı adrenalin ağır ritim bozukluğu yapabilir. Doğru yol kas içi.",
+   "zararEtki": {
+    "bar": -15
+   }
+  },
+  {
+   "id": "adrenalin_az",
+   "ad": "Adrenalin 0,15 mg kas içine",
+   "grup": "ilac",
+   "sure": 15,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "bolge": "uyluk",
+   "malzeme": "ilac",
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "zarar": {},
+   "zararAciklama": "Bu, küçük çocuk dozu. Yetişkinde yetersiz kalır.",
+   "zararEtki": {
+    "bar": 1
+   }
+  },
+  {
+   "id": "antihistaminik",
+   "ad": "Feniramin 45,5 mg damardan",
+   "grup": "ilac",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Antihistaminik verildi. Kaşıntı ve döküntüye etki eder."
+    }
+   ],
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ],
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Damar yolu yok.",
+   "zarar": {
+    "hicbiri": [
+     "adrenalin"
+    ]
+   },
+   "zararAciklama": "Adrenalinden önce verildi. Antihistaminik şoku ve hava yolu şişliğini düzeltmez.",
+   "zararEtki": {
+    "bar": -3
+   }
+  },
+  {
+   "id": "steroid",
+   "ad": "Metilprednizolon 80 mg damardan",
+   "grup": "ilac",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Kortikosteroid verildi. Etkisi saatler sonra başlar, ilk dakikalarda fark yaratmaz."
+    }
+   ],
+   "malzeme": "ilac",
+   "kosul": {
+    "hepsi": [
+     "damar"
+    ],
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Damar yolu yok.",
+   "zarar": {
+    "hicbiri": [
+     "adrenalin"
+    ]
+   },
+   "zararAciklama": "Adrenalinden önce verildi. Etkisi saatler sürer, ilk tedavinin yerini tutmaz.",
+   "zararEtki": {
+    "bar": -3
+   }
+  },
+  {
+   "id": "kaldir",
+   "ad": "Ayağa kaldırıp ambulansa yürüt",
+   "grup": "pozisyon",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "zarar": {},
+   "zararAciklama": "Tansiyonu düşük hastayı ayağa kaldırmak ani kalp durmasına yol açabilir. Sedyeyle taşı.",
+   "zararEtki": {
+    "bar": -14
+   }
+  },
+  {
+   "id": "seker",
+   "ad": "Kan şekeri ölç",
+   "grup": "olcum",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Kan şekeri normal."
+    }
+   ],
+   "malzeme": "seker",
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "olcumler": [
+    "seker"
+   ]
+  },
+  {
+   "id": "ates",
+   "ad": "Ateş ölç",
+   "grup": "olcum",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Ateş normal."
+    }
+   ],
+   "kosul": {
+    "hicbiri": [
+     "arrest"
+    ]
+   },
+   "kosulMesaj": "Hastada nabız yok. Önce canlandırma.",
+   "olcumler": [
+    "ates"
+   ]
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "ekip_sokuldu",
+   "kosul": {
+    "hepsi": [
+     "yaklasti"
+    ],
+    "hicbiri": [
+     "cevre"
+    ]
+   },
+   "metin": "Yuva hâlâ açıkta. Ekip arkadaşını arı soktu, geri çekildi. Bir kişi eksiksin.",
+   "etki": {
+    "ekip": -1
+   }
+  },
+  {
+   "id": "yanitsiz_zor",
+   "kosul": {
+    "gecen": {
+     "adrenalin": 150
+    },
+    "hicbiri": [
+     "adrenalin2",
+     "arrest"
+    ],
+    "zorluklar": [
+     "ZOR"
+    ]
+   },
+   "metin": "Tansiyon yine düşüyor. Döküntü geri geldi.",
+   "etki": {
+    "ekle": [
+     "yanitsiz"
+    ]
+   }
+  },
+  {
+   "id": "yanitsiz_orta",
+   "kosul": {
+    "gecen": {
+     "adrenalin": 200
+    },
+    "hicbiri": [
+     "adrenalin2",
+     "arrest"
+    ],
+    "zorluklar": [
+     "ORTA"
+    ]
+   },
+   "olasilik": 0.5,
+   "metin": "İlk doza yanıt zayıf. Tansiyon yeniden düşüyor.",
+   "etki": {
+    "ekle": [
+     "yanitsiz"
+    ]
+   }
+  },
+  {
+   "id": "kusma",
+   "kosul": {
+    "sureMin": 90,
+    "hicbiri": [
+     "bacak",
+     "arrest"
+    ]
+   },
+   "olasilik": 0.6,
+   "metin": "Hasta oturmaya çalıştı, başı döndü.",
+   "etki": {
+    "bar": -4
+   }
+  },
+  {
+   "id": "arrest",
+   "kosul": {
+    "hepsi": [
+     "yaklasti"
+    ],
+    "barAlt": 15
+   },
+   "metin": "Hasta yanıt vermiyor, nabız alınamıyor!",
+   "etki": {
+    "ekle": [
+     "arrest"
+    ],
+    "sil": [
+     "yanitsiz"
+    ]
+   }
+  },
+  {
+   "id": "rosc",
+   "kosul": {
+    "hepsi": [
+     "arrest",
+     "kpr"
+    ],
+    "gecen": {
+     "adrenalin_iv": 40
+    }
+   },
+   "metin": "Nabız geri geldi. Hasta kendiliğinden solumaya başladı.",
+   "etki": {
+    "bar": 25,
+    "ekip": 1,
+    "ekle": [
+     "rosc"
+    ],
+    "sil": [
+     "arrest",
+     "kpr"
+    ]
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Hastaneye hangi ön tanıyı bildiriyorsun?",
+  "aciklama": "Bulgularını düşün: başlangıç hızı, cilt, solunum, tansiyon.",
+  "kosul": {
+   "hicbiri": [
+    "arrest"
+   ]
+  },
+  "kosulMesaj": "Nabız yokken nakil başlatılmaz. Canlandırmaya devam et.",
+  "secenekler": [
+   {
+    "id": "anafilaksi",
+    "metin": "Anafilaktik şok",
+    "dogru": true,
+    "aciklama": "Sokmadan dakikalar sonra cilt, solunum ve dolaşım birlikte bozuldu. Bu tablo anafilaksidir."
+   },
+   {
+    "id": "senkop",
+    "metin": "Vazovagal bayılma",
+    "aciklama": "Bayılmada nabız genellikle yavaştır, döküntü ve hırıltı olmaz."
+   },
+   {
+    "id": "astim",
+    "metin": "Astım atağı",
+    "aciklama": "Hırıltı var, ama yaygın döküntü ve düşük tansiyon tek başına astımla açıklanmaz."
+   },
+   {
+    "id": "mi",
+    "metin": "Kalp krizi",
+    "aciklama": "Göğüs ağrısı yok; ani döküntü ve dudak şişliği alerjik nedeni gösterir."
+   }
+  ]
+ },
+ "kaynak": "Resuscitation Council UK / ERC 2025 özel durumlar kılavuzu (adrenalin 500 mikrogram IM, 5 dakikada tekrar). Sıvı, nebül ve destek ilaç dozları ile T.C. Sağlık Bakanlığı algoritmasına uygunluk uzman onayı bekliyor."
+}
