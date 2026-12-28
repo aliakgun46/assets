@@ -226,7 +226,7 @@ class OyunVM(app: Application) : AndroidViewModel(app) {
     private fun yenile(): Yenilik {
         val eski = basari.rutbe
         basari = ilerleme.basari(hazirIdler, soruIdler)
-        val yeni = Rozetler.filter { it.id !in rozetler && it.kazanildi(basari) }
+        val yeni = rozetler(basari).filter { it.id !in rozetler && it.kazanildi(basari) }
         if (yeni.isNotEmpty()) { ilerleme.rozetler = rozetler + yeni.map { it.id }; rozetler = ilerleme.rozetler }
         return Yenilik(basari.rutbe.takeIf { it > eski }, yeni)
     }

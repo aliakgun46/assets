@@ -1,0 +1,681 @@
+{
+ "id": "kazi_gocmesi",
+ "surum": 1,
+ "baslik": "Kanal kazısında göçük",
+ "kategori": "Kazı",
+ "anons": "\"Kanalın yan duvarı çöktü. Murat beline kadar toprağın altında, çıkamıyor!\"",
+ "yer": "Altyapı şantiyesi, yağmur suyu kanalı",
+ "kisi": "29 yaş, boru döşeme işçisi",
+ "ilkBakis": "Kanal yaklaşık 2 metre derin, yan duvarlar dik ve desteksiz. İşçi beline kadar gömülü, konuşuyor. Ekskavatör kenarda çalışıyor, iki arkadaşı kanala inmek üzere.",
+ "sahne": "kazi_gocmesi",
+ "baslangicBar": 56,
+ "ekip": 4,
+ "hedefSure": 300,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "itfaiye"
+    ]
+   },
+   "saniyede": 0.02
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "durdu",
+     "uzak"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "saniyede": 0.22
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "sayim",
+   "ad": "Sayım",
+   "simge": "ekip",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kurtarma",
+   "ad": "Kurtarma",
+   "simge": "kurtarma",
+   "taraf": "SAG"
+  },
+  {
+   "id": "enerji",
+   "ad": "Enerji, vana",
+   "simge": "simsek",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "iksa",
+   "ad": "İksa panoları",
+   "onerilen": true
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni",
+   "onerilen": true
+  },
+  {
+   "id": "liste",
+   "ad": "Personel listesi",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "maske",
+   "ad": "Toz maskesi"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "derinlik",
+   "ad": "Kanal derinliği",
+   "birim": "m",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "2,1"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "Açık, ağrılı"
+    },
+    {
+     "metin": "Açık"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "cikti"
+      ]
+     },
+     "metin": "20"
+    },
+    {
+     "kosul": {
+      "barAlt": 40
+     },
+     "metin": "28"
+    },
+    {
+     "metin": "24"
+    }
+   ]
+  },
+  {
+   "id": "sayi",
+   "ad": "Eksik kişi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sayildi"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "durdur",
+   "ad": "Ekskavatörü ve çevredeki işi durdur",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Makine durdu, operatör kabinden indi. Kamyonlar bekletiliyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Titreşim ve kenardaki ağırlık ikinci bir göçmeyi tetikleyebilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "makine"
+  },
+  {
+   "id": "uzak",
+   "ad": "Herkesi kanal kenarından uzaklaştır, şerit çek",
+   "grup": "saha",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "İki işçi kanala inmeden durduruldu. Çevreye şerit çekildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "uzak"
+    ]
+   },
+   "gerekce": "Göçükte yardıma koşanlar da ikinci göçmede toprak altında kalabilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "serit",
+   "bolge": "kenar"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Göçmeyen taraftan, uçtan yaklaş",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Kanalın ucundasın. Zemin burada sağlam görünüyor, işçiyle göz teması kurdun."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Makine durdu ve kenar boşaldı. Kenara basmadan sağlam uçtan yaklaş.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: göçük, gömülü işçi var",
+   "grup": "bildir",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "112'ye adres, derinlik, bir kişinin beline kadar gömülü olduğu ve bilincinin açık olduğu söylendi. Kurtarma ekibi ve ambulans yola çıktı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "Göçükten çıkarmak donanımlı kurtarma ekibinin işidir. Her dakika önemlidir.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "konus",
+   "ad": "İşçiyle konuş, durumunu öğren",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Bacaklarımı hissediyorum ama kıpırdatamıyorum.\" Bilinci açık, soluyor. Göğsünün üstünde toprak yok."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "konustu"
+    ]
+   },
+   "gerekce": "Bilinç ve solunumu izler, paniği azaltır. Göğsü sıkışan kişi hızla kötüleşir.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "sayim",
+   "ad": "Ekipten kimse eksik mi, say",
+   "grup": "sayim",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Listedeki yedi kişi tamam. Toprak altında başka kimse yok."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "sayildi"
+    ]
+   },
+   "gerekce": "Görünmeyen ikinci bir kişi kalmadığından emin ol.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "liste",
+   "olcumler": [
+    "sayi"
+   ]
+  },
+  {
+   "id": "hat",
+   "ad": "Yakındaki gaz, su ve elektrik hatlarını sor",
+   "grup": "enerji",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kanala paralel bir su hattı var, vanası kapatıldı. Gaz ve elektrik hattı yok."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "hat"
+    ]
+   },
+   "gerekce": "Kırılan hat kanalı suyla doldurabilir ya da patlama ve çarpılma tehlikesi yaratır.",
+   "zorunlu": true,
+   "sira": 4
+  },
+  {
+   "id": "hazirla",
+   "ad": "İksa panolarını ve merdiveni kenardan uzağa hazırla",
+   "grup": "kurtarma",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Panolar ve merdiven kurtarma ekibinin alabileceği yere kondu."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "hazir"
+    ]
+   },
+   "gerekce": "Kurtarma ekibi kanalı desteklemeden kimse içeri girmez. Malzemenin hazır olması süreyi kısaltır.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "iksa"
+  },
+  {
+   "id": "karsila",
+   "ad": "Yolu aç, kurtarma ekibini karşıla",
+   "grup": "bildir",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Ekibe gömülü kişi, derinlik, zemin ve kapatılan hat anlatıldı. Kanal iki yandan destekleniyor."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "itfaiye"
+    ]
+   },
+   "gerekce": "Doğru bilgi ekibin güvenli ve hızlı başlamasını sağlar.",
+   "zorunlu": true,
+   "sira": 5,
+   "kosul": {
+    "gecen": {
+     "bildirildi": 70
+    },
+    "hepsi": [
+     "bildirildi"
+    ]
+   },
+   "kosulMesaj": "Kurtarma ekibi henüz gelmedi. Bu arada diğer adımları tamamla."
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşlarından nasıl olduğunu öğren",
+   "grup": "oyku",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Sabah yağmur yağmış. İksa panoları gelmiş ama \"iş kısa\" denip kurulmamış. Çıkan toprak kanalın kenarına yığılmış."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Kök neden ve ikinci göçme tehlikesi için gerekir.",
+   "zorunlu": true
+  },
+  {
+   "id": "ilk",
+   "ad": "İşçiyi yatır, ilk yardım ver, ambulansa teslim et",
+   "grup": "kisi",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Sıcak tutuldu, bacakları zorlanmadı. Ne kadar süre gömülü kaldığı sağlık ekibine söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "ilkyardim"
+    ]
+   },
+   "gerekce": "Uzun süre sıkışan kişi iyi görünse de kötüleşebilir. Süreyi mutlaka bildir.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "ilkyardim",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi henüz çıkarılmadı."
+  },
+  {
+   "id": "kapat",
+   "ad": "Kanalı kapat, işi durdurma kararını yaz",
+   "grup": "onlem",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Kanala giriş yasaklandı, karar tutanağa geçti. Kolluğa haber verildi, SGK bildirimi başlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Aynı kanalda ikinci kaza böyle önlenir. Kaza kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 8,
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "Önce işçinin çıkarılması gerekir."
+  },
+  {
+   "id": "atla",
+   "ad": "Kanala in, kürekle kaz",
+   "grup": "kurtarma",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Desteksiz kanala giren kurtarıcı ikinci göçmede gömülür. Sen de olay yerinde kazazede olursun.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "kanal",
+   "kosul": {
+    "hicbiri": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi çıkarıldı."
+  },
+  {
+   "id": "kepce",
+   "ad": "Ekskavatörle toprağı al",
+   "grup": "kurtarma",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kepçe hem işçiyi yaralar hem duvarı yeniden göçertir.",
+   "zararEtki": {
+    "bar": -28
+   },
+   "bolge": "makine",
+   "kosul": {
+    "hicbiri": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi çıkarıldı."
+  },
+  {
+   "id": "cek",
+   "ad": "Kollarından halatla çek",
+   "grup": "kurtarma",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Sıkışan gövdeyi zorla çekmek ağır yaralanmaya yol açar. Önce çevresindeki toprak boşaltılır.",
+   "zararEtki": {
+    "bar": -18
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi çıkarıldı."
+  },
+  {
+   "id": "su",
+   "ad": "Ağzına su ver, sigara uzat",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Ameliyat gerekebilir. Ağızdan bir şey verilmez, dudak ıslatılabilir.",
+   "zararEtki": {
+    "bar": -4
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "derinlik",
+   "ad": "Kanalın derinliğini öğren",
+   "grup": "oyku",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Projede 2,1 metre. Duvarlar dik, şev verilmemiş."
+    }
+   ],
+   "olcumler": [
+    "derinlik"
+   ]
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "catlak",
+   "kosul": {
+    "sureMin": 55,
+    "hicbiri": [
+     "itfaiye"
+    ]
+   },
+   "metin": "Kenarda yeni bir çatlak açıldı, toprak dökülüyor. Kimse yaklaşmasın!",
+   "olasilik": 0.7,
+   "etki": {
+    "bar": -3
+   }
+  },
+  {
+   "id": "ikinci",
+   "kosul": {
+    "sureMin": 30,
+    "hicbiri": [
+     "uzak"
+    ]
+   },
+   "metin": "Kenardaki işçilerden biri kaydı, son anda tutuldu!",
+   "etki": {
+    "bar": -10,
+    "ekip": -1
+   }
+  },
+  {
+   "id": "cikis",
+   "kosul": {
+    "gecen": {
+     "itfaiye": 35
+    },
+    "hepsi": [
+     "itfaiye"
+    ]
+   },
+   "metin": "Kurtarma ekibi kanalı destekledi, toprağı elle boşalttı. İşçi çıkarıldı!",
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "cikti"
+    ]
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Kazıya yeniden başlamak için ne gerekir?",
+  "aciklama": "Derinliği ve duvarların durumunu hatırla.",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "Toprağın kuruması için bir gün beklemek",
+    "aciklama": "Kuru toprak da göçer. Beklemek desteğin yerini tutmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "İşçilere daha dikkatli çalışmalarını söylemek",
+    "aciklama": "Uyarı tek başına önlem değildir. Tehlike kaynağında giderilir."
+   },
+   {
+    "id": "y2",
+    "metin": "Baret ve reflektörlü yelek kontrolü",
+    "aciklama": "Gereklidir ama göçen toprağa karşı korumaz."
+   },
+   {
+    "id": "dogru",
+    "metin": "İksa ya da uygun şev, merdiven ve yetkili kişinin kontrolü",
+    "dogru": true,
+    "aciklama": "1,5 metreden derin, şev verilmemiş kazı desteklenmeden kimse içine inmez. Giriş ve çıkış merdivenle yapılır."
+   }
+  ]
+ },
+ "kaynak": "ÇSGB kazı işleri rehberi: 150 cm'den derin, şevsiz kazıda iksa ve merdiven; yağışta kazıda çalışılmaz. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

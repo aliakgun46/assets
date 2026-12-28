@@ -31,7 +31,7 @@ import kotlinx.coroutines.delay
 /** [oran] 1 ise sahnenin tam genişliği, küçükse ortasına yakınlaşmış hâli görünür. */
 @Composable
 fun Kapak(s: Sahne?, modifier: Modifier, oran: Float = 1f) = Canvas(modifier.clipToBounds()) {
-    if (s != null) { val k = size.width / (s.en * oran); translate(-s.en * (1 - oran) / 2 * k, if (oran < 1) -40f * k else 0f) { scale(k, k, Offset.Zero) { s.ciz(this, null, 0f) } } }
+    if (s != null) { val k = size.width / (s.en * oran); translate(-s.en * (1 - oran) / 2 * k, if (oran < 1) -40f * k else 0f) { scale(k, k, Offset.Zero) { val kucuk = s.kucuk; if (oran < 1 && kucuk != null) kucuk(this) else s.ciz(this, null, 0f) } } }
 }
 
 @Composable
@@ -146,7 +146,7 @@ internal fun BrifingEkrani(t: UygulamaTanimi, vm: OyunVM, v: Vaka) = Column(Modi
     Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp), Arrangement.spacedBy(16.dp)) {
         Metin(v.baslik, Yazi.dev)
         Metin(v.anons, Yazi.alt, r = renk.uyari)
-        Bilgi("Yer", v.yer); Bilgi("Hasta", v.kisi); Bilgi("İlk bakışta", v.ilkBakis)
+        Bilgi("Yer", v.yer); Bilgi(t.kisiBasligi, v.kisi); Bilgi("İlk bakışta", v.ilkBakis)
         Metin("Zorluk", Yazi.kutu, r = renk.soluk)
         Zorluk.entries.forEach { z ->
             val secili = vm.zorluk == z
@@ -157,7 +157,7 @@ internal fun BrifingEkrani(t: UygulamaTanimi, vm: OyunVM, v: Vaka) = Column(Modi
                 Metin(when (z) {
                     Zorluk.KOLAY -> "Sınırsız ipucu, hazır çanta"
                     Zorluk.ORTA -> "3 ipucu, her biri 3 puan. Çantayı sen seçersin"
-                    Zorluk.ZOR -> "İpucu yok, hasta daha hızlı kötüleşir"
+                    Zorluk.ZOR -> t.zorAciklama
                 }, Yazi.kucuk, r = renk.soluk)
             }
         }

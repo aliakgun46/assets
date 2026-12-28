@@ -1,0 +1,708 @@
+{
+ "id": "kapali_alan_gaz",
+ "surum": 1,
+ "baslik": "Depo içinde bayılan işçi",
+ "kategori": "Kapalı alan",
+ "anons": "\"Yeraltı su deposuna temizliğe indi, ses vermiyor. Arkadaşı da peşinden inmek istiyor!\"",
+ "yer": "Konut şantiyesi, yeraltı su deposu",
+ "kisi": "34 yaş, yalıtım işçisi",
+ "ilkBakis": "Açıklıktan bakınca dipte yatan işçi görünüyor, hareketsiz. Üzerinde emniyet kemeri ve yukarı bağlı halat var. Keskin bir boya kokusu geliyor. Arkadaşı merdivene ayağını atmış.",
+ "sahne": "kapali_alan_gaz",
+ "baslangicBar": 58,
+ "ekip": 3,
+ "hedefSure": 170,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "cikti",
+     "soluyor"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "fan"
+    ]
+   },
+   "saniyede": 0.14
+  },
+  {
+   "saniyede": 0.24
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "olcum",
+   "ad": "Ölçüm",
+   "simge": "oksijen",
+   "taraf": "SOL",
+   "olcum": "o2"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "hava",
+   "ad": "Havalandırma",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "kurtarma",
+   "ad": "Kurtarma",
+   "simge": "kurtarma",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "onlem",
+   "ad": "Önlem",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "olcer",
+   "ad": "Dört gazlı ölçüm cihazı",
+   "onerilen": true
+  },
+  {
+   "id": "fan",
+   "ad": "Hava fanı ve hortumu",
+   "onerilen": true
+  },
+  {
+   "id": "ucayak",
+   "ad": "Üçayak ve vinç",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "maske",
+   "ad": "Toz maskesi"
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "o2",
+   "ad": "Oksijen",
+   "birim": "%",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "temiz"
+      ]
+     },
+     "metin": "20,7"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "fan"
+      ]
+     },
+     "metin": "19,1"
+    },
+    {
+     "metin": "16,8"
+    }
+   ]
+  },
+  {
+   "id": "lel",
+   "ad": "Yanıcı gaz",
+   "birim": "% LEL",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "temiz"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "fan"
+      ]
+     },
+     "metin": "6"
+    },
+    {
+     "metin": "14"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "soluyor"
+      ]
+     },
+     "metin": "Açık"
+    },
+    {
+     "metin": "Yanıt yok"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "soluyor"
+      ]
+     },
+     "metin": "18"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "cikti"
+      ]
+     },
+     "metin": "Yüzeyel"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "dur",
+   "ad": "Kimseyi içeri sokma, arkadaşını durdur",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı merdivenden geri çekildi. Açıklığın başına bir gözcü kondu."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "dur"
+    ]
+   },
+   "gerekce": "Kapalı alan ölümlerinde kurtarmaya giren de sık sık ölür. İçeri plansız kimse girmez.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "aciklik"
+  },
+  {
+   "id": "kaynak",
+   "ad": "Kıvılcım çıkaran işi ve motorları durdur",
+   "grup": "saha",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yakındaki taşlama durdu, jeneratör uzaklaştırıldı. Çevreye şerit çekildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kaynak"
+    ]
+   },
+   "gerekce": "Boya ve astar buharı yanıcıdır. Jeneratör egzozu da depoya dolabilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "serit"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Açıklığın başına geç",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Rüzgârı arkana alıp açıklığın yanında durdun. Başını içeri sokmuyorsun."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Giriş durduruldu ve kıvılcım kaynakları kapandı. Dışarıdan çalışabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: kapalı alanda bilinçsiz işçi",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "112'ye kapalı alan, kimyasal buhar ve bir bilinçsiz kişi olduğu söylendi. Hava tüplü solunum cihazı olan itfaiye ekibi istendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "bildirildi"
+    ]
+   },
+   "gerekce": "İçeri ancak hava beslemeli solunum cihazı olan eğitimli ekip girebilir.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "olc",
+   "ad": "Havayı dışarıdan ölç: üst, orta, dip",
+   "grup": "olcum",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Cihaz ipiyle indirildi. Dipte oksijen %16,8, yanıcı gaz alt patlama sınırının %14'ü. Alarm çalıyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "olculdu"
+    ]
+   },
+   "gerekce": "Gaz gözle ve kokuyla anlaşılmaz. Bazı buharlar dipte birikir, bu yüzden üç seviyede ölçülür.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "olcer",
+   "bolge": "aciklik",
+   "olcumler": [
+    "o2",
+    "lel"
+   ]
+  },
+  {
+   "id": "fan",
+   "ad": "Temiz hava üflemeye başla",
+   "grup": "hava",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Fan temiz hava tarafına kondu, hortum dibe uzatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "fan"
+    ]
+   },
+   "gerekce": "Temiz hava dipteki buharı seyreltir ve içerideki kişinin yaşama şansını artırır.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "fan",
+   "bolge": "fan"
+  },
+  {
+   "id": "cek",
+   "ad": "Üçayak ve vinçle, içeri girmeden yukarı çek",
+   "grup": "kurtarma",
+   "sure": 20,
+   "sonuc": [
+    {
+     "metin": "Halat vince bağlandı. İşçi yavaşça açıklıktan çıkarıldı ve temiz havaya taşındı."
+    }
+   ],
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "cikti"
+    ]
+   },
+   "gerekce": "Kemeri ve halatı bağlı kişi kimse içeri girmeden çıkarılabilir. En güvenli kurtarma budur.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "ucayak",
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "cikti"
+    ],
+    "hepsi": [
+     "dur",
+     "fan"
+    ]
+   },
+   "kosulMesaj": "Önce kimsenin girmediğinden emin ol ve temiz hava üfle."
+  },
+  {
+   "id": "bak",
+   "ad": "Bilincine ve solunumuna bak",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Yanıt vermiyor ama göğsü kalkıyor. Solunumu yüzeyel."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "Solunumu yoksa hemen kalp masajı gerekir. Varsa havayolu korunur.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi hâlâ içeride. İçeri girme.",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "yan",
+   "ad": "Yan yatır, solunumunu izle",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yan pozisyona alındı, birkaç dakika içinde gözlerini açtı. Ambulansa teslim edildi."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "soluyor"
+    ]
+   },
+   "gerekce": "Soluyan ama bilinci kapalı kişide dil ve kusma havayolunu tıkayabilir.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "ilkyardim",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "cikti",
+     "bakildi"
+    ]
+   },
+   "kosulMesaj": "Önce bilinç ve solunuma bak."
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşından ne yapıldığını öğren",
+   "grup": "oyku",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "İçeride solvent bazlı astar sürüyormuş. Hava ölçülmemiş, giriş izni yazılmamış, dışarıda gözcü yokmuş."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Ne solunduğunu sağlık ekibi, neyin eksik olduğunu sen bilmek zorundasın.",
+   "zorunlu": true
+  },
+  {
+   "id": "tekrar",
+   "ad": "Havayı yeniden ölç",
+   "grup": "olcum",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Oksijen %20,7, yanıcı gaz sıfır. Fan durursa değerler yeniden bozulabilir."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "tekrar"
+    ]
+   },
+   "gerekce": "Tek ölçüm yetmez. Havalandırmanın işe yaradığı ölçülerek doğrulanır.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "olcer",
+   "kosul": {
+    "hepsi": [
+     "temiz"
+    ]
+   },
+   "kosulMesaj": "Havalandırma için biraz daha zaman gerekiyor.",
+   "olcumler": [
+    "o2",
+    "lel"
+   ]
+  },
+  {
+   "id": "kapat",
+   "ad": "Depoyu kilitle, girişi yasakla",
+   "grup": "onlem",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kapak kilitlendi, uyarı asıldı. Kolluğa haber verildi, SGK bildirimi başlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "İzin, ölçüm ve gözcü olmadan kimse yeniden girmemeli.",
+   "zorunlu": true,
+   "sira": 8,
+   "kosul": {
+    "hepsi": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "Önce işçinin çıkarılması gerekir."
+  },
+  {
+   "id": "in",
+   "ad": "Toz maskesi takıp içeri in",
+   "grup": "kurtarma",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Toz maskesi buharı tutmaz, eksik oksijeni tamamlamaz. Birkaç soluğun ardından sen de bayılırsın.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "malzeme": "maske",
+   "kosul": {
+    "hicbiri": [
+     "cikti"
+    ]
+   },
+   "kosulMesaj": "İşçi çıkarıldı."
+  },
+  {
+   "id": "oksijen",
+   "ad": "Kaynak oksijenini içeri ver",
+   "grup": "hava",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Saf oksijen ortamı çok kolay tutuşur hâle getirir. Havalandırma her zaman temiz havayla yapılır.",
+   "zararEtki": {
+    "bar": -24
+   }
+  },
+  {
+   "id": "koku",
+   "ad": "Kokuya bak, hafifse güvenli say",
+   "grup": "olcum",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Birçok gaz kokusuzdur, bazıları da koku duyusunu köreltir. Yalnız ölçüme güven.",
+   "zararEtki": {
+    "bar": -8
+   }
+  },
+  {
+   "id": "isik",
+   "ad": "İçeriye çakmakla ışık tut",
+   "grup": "olcum",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yanıcı buhar tutuşur ve patlar. Yalnız kıvılcım çıkarmayan fener kullanılır.",
+   "zararEtki": {
+    "bar": -32
+   },
+   "bolge": "aciklik"
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "temiz_",
+   "kosul": {
+    "gecen": {
+     "fan": 45
+    },
+    "hepsi": [
+     "fan"
+    ]
+   },
+   "metin": "Ölçüm cihazının alarmı sustu, hava düzeliyor.",
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "temiz"
+    ]
+   }
+  },
+  {
+   "id": "ikinci",
+   "kosul": {
+    "sureMin": 25,
+    "hicbiri": [
+     "dur"
+    ]
+   },
+   "metin": "Arkadaşı kimse görmeden merdivenden indi, başı döndü. Zorlukla geri çıktı!",
+   "etki": {
+    "bar": -14,
+    "ekip": -1
+   }
+  },
+  {
+   "id": "panik",
+   "kosul": {
+    "sureMin": 50,
+    "hicbiri": [
+     "cikti"
+    ],
+    "hepsi": [
+     "yaklasti"
+    ]
+   },
+   "metin": "Çevredekiler \"Bir şey yapın, içeri girin!\" diye bağırıyor.",
+   "olasilik": 0.7,
+   "etki": {
+    "bar": -1
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Depoya yeniden girişe hangi durumda izin verirsin?",
+  "aciklama": "Ölçüm değerini ve eksik olanları hatırla.",
+  "secenekler": [
+   {
+    "id": "y1",
+    "metin": "İşçi toz maskesi takarsa",
+    "aciklama": "Toz maskesi gaz ve buhara karşı korumaz."
+   },
+   {
+    "id": "y2",
+    "metin": "İki kişi birlikte girerse",
+    "aciklama": "İkisi birden etkilenir. Biri mutlaka dışarıda kalmalıdır."
+   },
+   {
+    "id": "dogru",
+    "metin": "Hava ölçülmüş, havalandırma sürüyor, yazılı izin ve dışarıda gözcü var",
+    "dogru": true,
+    "aciklama": "Oksijen %19,5 ile %23,5 arasında, zararlı gaz sınırların altında olmalı. Gözcü sürekli bağlantıda kalır."
+   },
+   {
+    "id": "y0",
+    "metin": "Koku geçince",
+    "aciklama": "Koku güvenilir bir ölçü değildir. Oksijen eksikliğinin kokusu yoktur."
+   }
+  ]
+ },
+ "kaynak": "OSHA 1910.146: oksijen %19,5-23,5, girişten önce ölçüm, dışarıda gözcü, içeri girmeden kurtarma. 6331 sayılı Kanun md. 14: iş kazası kolluğa derhal, SGK'ya en geç 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu iş güvenliği uzmanı onayı bekliyor."
+}

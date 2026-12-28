@@ -75,7 +75,7 @@ internal fun OyunEkrani(t: UygulamaTanimi, vm: OyunVM) {
             DarYazi { GrupSutunu(v, Taraf.SAG, d, ::ac) }
         }
         EkipSatiri(d)
-        SonKayit(d) { kayitAcik = true }
+        SonKayit(d, t.ilkIpucu) { kayitAcik = true }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             v.gruplar.filter { it.taraf == Taraf.ALT }.forEach { g ->
                 YanDugme(g.ad, Modifier.weight(1f)) { ac(g.ad, v.islemler.filter { it.grup == g.id }) }
@@ -103,7 +103,7 @@ internal fun OyunEkrani(t: UygulamaTanimi, vm: OyunVM) {
         AlertDialog(vm::mesajiKapat, { TextButton(vm::mesajiKapat) { Metin("Tamam", Yazi.alt, r = renk.ana) } }, text = { Metin(m, Yazi.govde) })
     }
     if (vm.teslimSoruluyor) AlertDialog(
-        vm::teslimVazgec, { TextButton(vm::teslimVazgec) { Metin("Hastaya dön", Yazi.alt, r = renk.soluk) } },
+        vm::teslimVazgec, { TextButton(vm::teslimVazgec) { Metin(t.geriDon, Yazi.alt, r = renk.soluk) } },
         title = { Metin(v.teslim.soru, Yazi.baslik) },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) {
@@ -246,11 +246,11 @@ private fun turRengi(t: KayitTuru) = when (t) { KayitTuru.BILGI -> renk.soluk; K
 private fun turAdi(t: KayitTuru) = when (t) { KayitTuru.BILGI -> "Bilgi"; KayitTuru.IYI -> "Yapıldı"; KayitTuru.ZARAR -> "Hata"; KayitTuru.OLAY -> "Olay" }
 
 @Composable
-private fun SonKayit(d: OyunDurumu, tik: () -> Unit) {
+private fun SonKayit(d: OyunDurumu, ilk: String, tik: () -> Unit) {
     val s = d.satirlar.lastOrNull()
     Column(Modifier.fillMaxWidth().heightIn(min = 62.dp).clip(Kose).background(renk.kart).clickable(onClickLabel = "Kaydı aç", role = Role.Button, onClick = tik)
         .semantics { liveRegion = LiveRegionMode.Polite }.padding(horizontal = 12.dp, vertical = 8.dp), Arrangement.Center) {
-        if (s == null) Metin("Önce olay yerini değerlendir. Hastaya dokunarak ya da düğmelerden işlem seç.", Yazi.kucuk, r = renk.soluk)
+        if (s == null) Metin(ilk, Yazi.kucuk, r = renk.soluk)
         else {
             Metin("${turAdi(s.tur)} · ${saat(s.sure)}", Yazi.kutu, r = turRengi(s.tur))
             Metin(s.metin, Yazi.kucuk, satir = 3)

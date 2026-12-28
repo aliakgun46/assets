@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="uygulama_adi">Şantiye Nöbeti</string>
+    <color name="zemin">#17181A</color>
+    <style name="Tema" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">@color/zemin</item></style>
+</resources>

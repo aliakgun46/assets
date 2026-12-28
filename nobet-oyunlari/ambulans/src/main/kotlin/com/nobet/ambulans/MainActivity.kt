@@ -16,6 +16,7 @@ val AmbulansNobeti by lazy { UygulamaTanimi(
     slogan = "Anons geldi. Kararları sen ver.",
     barAdi = "Hasta durumu",
     uyari = "Bu oyun eğitim amaçlıdır. Resmî bir kurum uygulaması ya da tıbbi cihaz değildir, gerçek hastada karar vermek için kullanılmaz. Gerçek acil durumda 112'yi ara.",
+    kisiBasligi = "Hasta", geriDon = "Hastaya dön", zorAciklama = "İpucu yok, hasta daha hızlı kötüleşir", ilkIpucu = "Önce olay yerini değerlendir. Hastaya dokunarak ya da düğmelerden işlem seç.",
     teslimDugmesi = "Hastaneye naklet", yolMetni = "Yoldasın", kayipBasligi = "Müdahale yetişmedi", teslimBasligi = "Nakil başladı",
     renkler = Renkler(
         zemin = Color(0xFF0B1728), kart = Color(0xFF15253C), kartUst = Color(0xFF223650), metin = Color(0xFFF4F7FB), soluk = Color(0xFFA9B9CE),
@@ -29,6 +30,7 @@ val AmbulansNobeti by lazy { UygulamaTanimi(
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Gorseller.ac = assets::open
         val koyu = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
         enableEdgeToEdge(koyu, koyu)
         val vm: OyunVM by viewModels { viewModelFactory { initializer { OyunVM(application) } } }

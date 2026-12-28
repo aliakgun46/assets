@@ -92,7 +92,7 @@ Bu başlıklar yaygın eğitim konularıdır. Kişi, öykü, metin ve değerler 
 - `:motor` saf Kotlin oyun kuralları, Android'e bağımlı değil. `:arayuz` ortak ekranlar. `:veri` kayıt ve içerik okuma. `:santiye` ve `:ambulans` uygulamalar: tema, çizim, vaka dosyaları.
 - Vakalar JSON dosyasıdır: başlangıç durumu, ölçümler, işlemler, olaylar, adımlar, puan, kaynak. Sektöre özgü ad ve grup içerikten gelir, motorda sektör adı geçmez.
 - İlerleme telefonda saklanır. İnternet izni istenmez.
-- Görseller özgün, katmanlı vektör çizimdir; hasta ve saha görünümü duruma göre değişir. İnşaat sarı-antrasit, ambulans kırmızı-lacivert.
+- Görseller özgün, fotoğrafa yakın 3B görüntüdür (Blender Cycles, `araclar/gorsel`). Durum değişince başka kare gösterilir, takılan malzeme ayrı katman olarak eklenir. Hazır fotoğraf ve başka oyundan görsel kullanılmaz. İnşaat sarı-antrasit, ambulans kırmızı-lacivert.
 - Dokunma alanı en az 48dp, ekran okuyucu etiketleri var, renk tek başına bilgi taşımaz, sesler kapatılabilir.
 
 ## Hata durumları

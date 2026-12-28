@@ -17,7 +17,7 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
 import com.nobet.motor.Basari
 import com.nobet.motor.RUTBE_SAYISI
-import com.nobet.motor.Rozetler
+import com.nobet.motor.rozetler
 import com.nobet.motor.sonrakiRutbePuani
 
 /** Bulunulan rütbeden sonrakine ne kadar yol alındığı. */
@@ -41,7 +41,7 @@ internal fun RutbeSatiri(t: UygulamaTanimi, vm: OyunVM) =
         Column(Modifier.weight(1f), Arrangement.spacedBy(6.dp)) {
             Metin(t.rutbeler[vm.basari.rutbe], Yazi.alt)
             OranCizgisi(rutbeOrani(vm.basari))
-            Metin("${kalanMetni(t, vm.basari)} · ${vm.rozetler.size}/${Rozetler.size} rozet", Yazi.kucuk, r = renk.soluk)
+            Metin("${kalanMetni(t, vm.basari)} · ${vm.rozetler.size}/${rozetler(vm.basari).size} rozet", Yazi.kucuk, r = renk.soluk)
         }
     }
 
@@ -74,8 +74,8 @@ internal fun GelisimEkrani(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fill
             } }
             Metin("Rütbeler oyuna özeldir, meslekî unvan değildir.", Yazi.kucuk, r = renk.soluk)
         }
-        Metin("Rozetler (${vm.rozetler.size}/${Rozetler.size})", Yazi.baslik)
-        Rozetler.sortedBy { it.id !in vm.rozetler }.forEach { x ->
+        Metin("Rozetler (${vm.rozetler.size}/${rozetler(vm.basari).size})", Yazi.baslik)
+        rozetler(vm.basari).sortedBy { it.id !in vm.rozetler }.forEach { x ->
             val var_ = x.id in vm.rozetler; val hedef = x.hedef(b); val deger = x.deger(b).coerceAtMost(hedef)
             Row(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).semantics(true) { stateDescription = if (var_) "Kazanıldı" else "$hedef üzerinden $deger" }.padding(14.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
                 RozetSimgesi(x.simge, var_)

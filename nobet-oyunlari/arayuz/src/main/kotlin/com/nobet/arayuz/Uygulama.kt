@@ -16,11 +16,13 @@ import com.nobet.motor.OyunDurumu
 data class Bolge(val id: String, val ad: String, val alan: Rect)
 
 /** [ciz] tuvali [en] x [boy] birim olarak görür. [zaman] saniye cinsindendir ve yalnızca hareket içindir. */
-class Sahne(val en: Float, val boy: Float, val bolgeler: List<Bolge>, val ciz: DrawScope.(durum: OyunDurumu?, zaman: Float) -> Unit)
+class Sahne(val en: Float, val boy: Float, val bolgeler: List<Bolge>, val kucuk: (DrawScope.() -> Unit)? = null, val ciz: DrawScope.(durum: OyunDurumu?, zaman: Float) -> Unit)
 
 /** Bir sektör uygulamasını ortak ekranlardan ayıran her şey. */
 class UygulamaTanimi(
     val ad: String, val slogan: String, val barAdi: String, val uyari: String,
+    /** Brifingde ve teslim penceresinde geçen sektör sözleri. */
+    val kisiBasligi: String, val geriDon: String, val zorAciklama: String, val ilkIpucu: String,
     val teslimDugmesi: String, val yolMetni: String, val kayipBasligi: String, val teslimBasligi: String,
     val renkler: Renkler, val sahneler: Map<String, Sahne>,
     /** Beş basamak, en alttan en üste. */

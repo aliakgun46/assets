@@ -11,6 +11,7 @@ import org.junit.Test
 @org.robolectric.annotation.Config(sdk = [35])
 /** Her vaka dosyası için geçerli olması gereken kurallar. */
 class IcerikTest {
+    init { com.nobet.arayuz.Gorseller.ac = { File("src/main/assets/$it").inputStream() } }
     private val vakalar = File("src/main/assets/vakalar").listFiles()!!.filter { it.extension == "json" }.map {
         when (val g = vakaCoz(it.name, it.readText())) {
             is VakaGirdisi.Hazir -> g.vaka
@@ -82,6 +83,16 @@ class IcerikTest {
         assertNotNull("${v.id} sahnesi yok", sahne)
         val bolgeler = sahne!!.bolgeler.map { it.id }.toSet()
         assertEquals(v.id, emptySet<String>(), v.islemler.mapNotNull { it.bolge }.toSet() - bolgeler)
+    }
+
+    @Test fun `her karenin ve malzemenin gorseli var`() {
+        val g = com.nobet.arayuz.Gorseller.oku()
+        assertEquals(vakalar.map { it.sahne }.toSet(), g.keys)
+        val beklenen = g.flatMap { (id, s) -> s.kareler.flatMap { (k, kare) -> listOf("$id-$k") + kare.parcalar.map { "$id-$k-${it.ad}" } } } + "yol"
+        assertEquals(beklenen.sorted(), File("src/main/assets/gorsel").listFiles()!!.filter { it.extension == "webp" }.map { it.nameWithoutExtension }.sorted())
+        beklenen.forEach { ad -> assertNotNull("$ad açılmıyor", android.graphics.BitmapFactory.decodeFile("src/main/assets/gorsel/$ad.webp")) }
+        // Bölgeler her karede ekranda görünür ve parmakla dokunulacak kadar büyük olmalı.
+        g.forEach { (id, s) -> s.kareler.values.first().bolgeler.forEach { (b, r) -> assertTrue("$id $b", r[2] - r[0] >= 48 && r[3] - r[1] >= 48) } }
     }
 
     @Test fun `kutuphane gecerli ve her vakaya baglanir`() {

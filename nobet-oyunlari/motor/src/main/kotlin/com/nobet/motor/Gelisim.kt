@@ -54,7 +54,7 @@ class Rozet(val id: String, val ad: String, val aciklama: String, val simge: Str
 val Rozetler = listOf(
     Rozet("ilk", "İlk nöbet", "Bir vakayı tamamla", "tamam", 1) { it.biten.size },
     Rozet("guvenli", "Önce güvenlik", "3 farklı vakada olay yeri güvenliğini eksiksiz sağla", "cevre", 3) { it.guvenli.size },
-    Rozet("temiz", "Zarar verme", "5 farklı vakayı zararlı müdahale yapmadan tamamla", "hasta", 5) { it.temiz.size },
+    Rozet("temiz", "Zarar verme", "5 farklı vakayı zararlı müdahale yapmadan tamamla", "tamam", 5) { it.temiz.size },
     Rozet("ipucusuz", "Kendi kararım", "Orta ya da Zor seviyede ipucu almadan bir vaka tamamla", "ipucu", 1) { it.ipucusuz.size },
     Rozet("kusursuz", "Kusursuz", "Bir vakadan 100 puan al", "rozet", 1) { b -> b.puanlar.values.count { it == 100 } },
     Rozet("butun", "Tam kadro", "Bütün vakaları tamamla", "ekip", { it.vakaSayisi }) { it.biten.size },
@@ -65,3 +65,11 @@ val Rozetler = listOf(
     Rozet("soru30", "Çalışkan", "30 soruyu doğru bil", "soru", 30) { it.dogruSoru },
     Rozet("soruhepsi", "Soru ustası", "Bütün soruları doğru bil", "kitap", { it.soruSayisi }) { it.dogruSoru },
 )
+
+private val SoruRozetleri = setOf("soru30", "soruhepsi")
+/** Uygulamada ulaşılabilecek rozetler: soru bankası ya da yeterli vaka yoksa ilgili rozet gösterilmez. */
+fun rozetler(b: Basari): List<Rozet> = Rozetler.filter { r ->
+    if (r.id in SoruRozetleri) b.soruSayisi >= r.hedef(b) && b.soruSayisi > 0
+    else if (r.id in setOf("temiz", "zor5", "guvenli")) b.vakaSayisi >= r.hedef(b)
+    else true
+}
