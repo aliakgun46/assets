@@ -200,7 +200,7 @@ private fun GrupSutunu(v: Vaka, taraf: Taraf, d: OyunDurumu, ac: (String, List<I
                 Metin(g.ad, Yazi.kutu, hiza = TextAlign.Center)
                 g.olcum?.let { o ->
                     val olcum = v.olcumler.first { it.id == o }
-                    Metin(d.olculen[o] ?: "--", Yazi.sayi, r = if (d.olculen[o] == "0") renk.kotu else if (o in d.olculen) renk.iyi else renk.soluk)
+                    Metin(d.olculen[o] ?: "--", Yazi.sayi, r = d.olculen[o].let { v -> if (v == null) renk.soluk else if (v == "0") renk.kotu else if (v.any(Char::isDigit)) renk.iyi else renk.metin })
                     Metin(olcum.birim, Yazi.kutu.copy(fontSize = Yazi.kutu.fontSize * .85f), r = renk.soluk)
                 }
             }

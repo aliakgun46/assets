@@ -29,7 +29,7 @@ val Sahneler: Map<String, Sahne> by lazy {
         saha("kalip_acilmasi") { d -> if (d.var_("coktu_")) "coktu" else if (d.var_("ust") && d.var_("alt")) "bos" else "kotu" },
         saha("cati_kenari") { d -> if (d.var_("indi")) "indi" else if (d.var_("sepet")) "sepet" else if (d.var_("kenar")) "uzak" else "kotu" },
         saha("is_makinesi_yaya") { d -> if (d.var_("ortulu")) "iyi" else if (d.var_("takoz") && d.var_("dur")) "guvenli" else "kotu" },
-        saha("sicak_carpmasi") { d -> if (d.var_("sogudu")) "iyi" else if (d.var_("golge")) "golge" else "kotu" },
+        saha("sicak_carpmasi") { d -> if (d.var_("sogudu")) "iyi" else if (d.var_("buz")) "buz" else if (d.var_("golge")) "golge" else "kotu" },
     )
 }
 

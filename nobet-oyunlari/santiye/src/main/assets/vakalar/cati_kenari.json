@@ -425,7 +425,12 @@
      "indi"
     ]
    },
-   "kosulMesaj": "İşçi hâlâ havada."
+   "kosulMesaj": "İşçi hâlâ havada.",
+   "olcumler": [
+    "bilinc",
+    "solunum",
+    "asili"
+   ]
   },
   {
    "id": "oyku",

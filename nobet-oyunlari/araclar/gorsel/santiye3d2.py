@@ -238,8 +238,8 @@ def sicak_carpmasi(f):
             y=j*.22
             if y>1.0: arasi((-3,y,.05),(3,y,.05),.007,DM,n=10)
             else: arasi((-3,y,.05),(-.64,y,.05),.007,DM,n=10); arasi((.64,y,.05),(3,y,.05),.007,DM,n=10)
-    pz={**YAT,'head':(-6,16,4)}; S_=dict(kotu=(1.10,.72,.66),golge=(1.08,.78,.72),iyi=(1,.93,.89))[f]
-    k=isci('young_caucasian_male',gom=(.34,.36,.40) if f=='kotu' else (.20,.23,.28),pan=(.16,.18,.22),poz=pz,goz={'kotu':.45,'golge':.45,'iyi':1}[f],ciltcarp=S_,ter=.35,yel=TURUNCU if f=='kotu' else None,bar=None)
+    pz={**YAT,'head':(-6,16,4)}; S_=dict(kotu=(1.10,.72,.66),golge=(1.08,.78,.72),buz=(1.05,.84,.78),iyi=(1,.93,.89))[f]
+    k=isci('young_caucasian_male',gom=(.34,.36,.40) if f=='kotu' else (.20,.23,.28),pan=(.16,.18,.22),poz=pz,goz={'kotu':.45,'golge':.45,'buz':.45,'iyi':1}[f],ciltcarp=S_,ter=.35,yel=TURUNCU if f=='kotu' else None,bar=None)
     if f!='kotu': ortu(.95,2.2,(0,-.05),sade('hasir',(.06,.20,.34),.85,kabar=.6,kabar_olcek=300),z=.010,kirisik=.006)
     bas(k,.0,-.05,-3,.0 if f=='kotu' else .012)
     if f=='kotu':
@@ -247,16 +247,16 @@ def sicak_carpmasi(f):
         dunya('courtyard.exr',.75,80); gunes((22,0,-30),6.0,(1,.90,.70),.8)
     else:
         BZ=mat('buz',renk=(.35,.62,.85),puruz=.25,kabar=.5,kabar_olcek=25); s=lambda b:nokta(k,b,ek(k,b+'____head'))
-        for y_,d in(('L',.07),('R',-.07)): p=s('upperarm01.'+y_); q=kure(.075,(p.x+d,p.y-.10,.10),BZ,(.8,1.25,.45))
-        p=(s('upperleg01.L')+s('upperleg01.R'))/2; dg=bpy.context.evaluated_depsgraph_get(); ok,c,*_=bpy.context.scene.ray_cast(dg,(p.x,p.y-.02,1.2),(0,0,-1)); kure(.075,(p.x,p.y-.02,c.z+.015),BZ,(1.25,.85,.4))
-        b=s('head'); e=(s('eye.L')+s('eye.R'))/2; battaniye(e.x-.085,e.x+.085,e.y+.028,e.y+.105,sade('bez',(.82,.86,.88),.8,kabar=.5,kabar_olcek=400),n=34,pay=.006)
+        for y_,d in(('L',.07),('R',-.07)) if f!='golge' else (): p=s('upperarm01.'+y_); q=kure(.075,(p.x+d,p.y-.10,.10),BZ,(.8,1.25,.45))
+        p=(s('upperleg01.L')+s('upperleg01.R'))/2; dg=bpy.context.evaluated_depsgraph_get(); ok,c,*_=bpy.context.scene.ray_cast(dg,(p.x,p.y-.02,1.2),(0,0,-1)); f!='golge' and kure(.075,(p.x,p.y-.02,c.z+.015),BZ,(1.25,.85,.4))
+        b=s('head'); e=(s('eye.L')+s('eye.R'))/2; f!='golge' and battaniye(e.x-.085,e.x+.085,e.y+.028,e.y+.105,sade('bez',(.82,.86,.88),.8,kabar=.5,kabar_olcek=400),n=34,pay=.006)
         silindir(.15,.26,(.60,.72,.13),sade('kova',(.10,.32,.55),.45),r2=.17); silindir(.155,.01,(.60,.72,.235),cam('su',(.80,.92,1),.55,.03)); [kutu((.05,.05,.05),(.60+random.uniform(-.09,.09),.72+random.uniform(-.09,.09),.245),cam('b%d'%i,(.9,.96,1),.5,.05),don=(random.random()*90,random.random()*90,0),pah=.008) for i in range(9)]
         silindir(.04,.24,(-.60,.55,.12),cam('sise',(.75,.88,.95),.5),pah=.012); silindir(.02,.03,(-.60,.55,.255),sade('kapak',(.03,.20,.55),.5)); silindir(.04,.24,(-.68,.42,.12),cam('sise2',(.75,.88,.95),.5),pah=.012)
         for x in(-1.0,1.0): arasi((x,1.75,0),(x,1.75,3),.025,celik())
-        ekip(-.86,.05,84) if f=='golge' else usta(-.86,.05,84)
+        ekip(-.86,.05,84) if f in('golge','buz') else usta(-.86,.05,84)
         dunya('courtyard.exr',.85,80); gunes((22,0,-30),.8,(1,.94,.85),25)
     kamera((.0,-1.85,3.45),(.0,.30,.05),30); k['yer']=json.dumps(dict(cevre=[.55,.70,.15])); return k,{}
-SK2=dict(iskele_cokmesi=['kotu','guvenli','cikti'],vinc_yuk=['kotu','bos','indi'],elektrik_carpmasi=['kotu','kesik','iyi'],kalip_acilmasi=['kotu','bos','coktu'],cati_kenari=['kotu','uzak','sepet','indi'],is_makinesi_yaya=['kotu','guvenli','iyi'],sicak_carpmasi=['kotu','golge','iyi'])
+SK2=dict(iskele_cokmesi=['kotu','guvenli','cikti'],vinc_yuk=['kotu','bos','indi'],elektrik_carpmasi=['kotu','kesik','iyi'],kalip_acilmasi=['kotu','bos','coktu'],cati_kenari=['kotu','uzak','sepet','indi'],is_makinesi_yaya=['kotu','guvenli','iyi'],sicak_carpmasi=['kotu','golge','buz','iyi'])
 def sb2(k):
     r={a:alan2(k,[Vector(p)],80,80) for a,p in json.loads(k['yer']).items()}
     if 'yok' not in k: r['isci']=alan2(k,[nokta(k,b,ek(k,b+'____head')) for b in('head','spine03')],90,110)

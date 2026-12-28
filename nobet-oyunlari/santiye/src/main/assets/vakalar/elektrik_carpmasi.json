@@ -420,7 +420,11 @@
      "dondu"
     ]
    },
-   "kosulMesaj": "Henüz kendiliğinden solumuyor. Masajı sürdür."
+   "kosulMesaj": "Henüz kendiliğinden solumuyor. Masajı sürdür.",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
   },
   {
    "id": "oyku",

@@ -176,10 +176,10 @@
        "yika2"
       ]
      },
-     "metin": "Daha iyi görüyor"
+     "metin": "Görüyor"
     },
     {
-     "metin": "Gözünü açamıyor"
+     "metin": "Gözü kapalı"
     }
    ]
   },
@@ -469,7 +469,10 @@
      "bildirildi"
     ]
    },
-   "kosulMesaj": "Yıkama henüz yeterince sürmedi, sağlık ekibi yolda."
+   "kosulMesaj": "Yıkama henüz yeterince sürmedi, sağlık ekibi yolda.",
+   "olcumler": [
+    "bilinc"
+   ]
   },
   {
    "id": "oyku",
