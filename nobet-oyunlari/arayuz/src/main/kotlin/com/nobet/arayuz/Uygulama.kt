@@ -39,6 +39,9 @@ fun NobetUygulamasi(t: UygulamaTanimi, vm: OyunVM) = NobetTema(t.renkler) {
             is Ekran.Hazirlik -> { BackHandler { vm.vakaAc(e.vaka) }; HazirlikEkrani(vm, e.vaka) }
             Ekran.Yol -> { BackHandler(onBack = vm::ulastin); YolEkrani(t, vm) }
             Ekran.Oyun -> { BackHandler { vm.duraklat(true) }; OyunEkrani(t, vm) }
+            Ekran.Sorular -> { BackHandler(onBack = vm::anaya); vm.sorular?.let { SorularEkrani(vm, it) } }
+            Ekran.Soru -> { BackHandler(onBack = vm::sorulariAc); vm.tur?.let { SoruEkrani(vm, it) } }
+            Ekran.TurSonu -> { BackHandler(onBack = vm::sorulariAc); vm.tur?.let { TurSonuEkrani(vm, it) } }
             is Ekran.Sonuc -> { BackHandler(onBack = vm::anaya); SonucEkrani(t, vm, e) }
         }
     }

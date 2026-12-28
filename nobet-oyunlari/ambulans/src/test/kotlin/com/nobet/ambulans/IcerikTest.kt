@@ -84,6 +84,17 @@ class IcerikTest {
         assertEquals(v.id, emptySet<String>(), v.islemler.mapNotNull { it.bolge }.toSet() - bolgeler)
     }
 
+    @Test fun `soru bankasi tam ve gecerli`() {
+        val b = com.nobet.veri.soruBankasiCoz(File("src/main/assets/sorular.json").readText())
+        assertNotNull("sorular.json okunamadı ya da hatalı", b)
+        assertEquals(60, b!!.sorular.size)
+        b.konular.forEach { k -> assertEquals(k.id, 10, b.sorular.count { it.konu == k.id }); assertTrue(k.simge, com.nobet.arayuz.simgeVar(k.simge)) }
+        // Doğru şık uzunluğundan anlaşılmasın.
+        val enUzun = b.sorular.count { s -> s.dogru.length > s.yanlislar.maxOf { it.length } }
+        assertTrue("$enUzun soruda doğru şık en uzun", enUzun <= 21)
+        assertNull(com.nobet.veri.soruBankasiCoz("{bozuk"))
+    }
+
     @Test fun `bozuk dosya cokertmez`() {
         assertTrue(vakaCoz("x", "{bozuk") is VakaGirdisi.Bozuk)
         assertTrue(vakaCoz("x", "{}") is VakaGirdisi.Bozuk)

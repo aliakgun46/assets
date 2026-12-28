@@ -102,6 +102,42 @@ class EkranTest {
         }
     }
 
+    @Test fun `soru bankasi turu`() {
+        r.onNodeWithText("Anladım").performClick()
+        r.onNodeWithText("Soru bankası").performScrollTo(); cek("20-ana-soru")
+        r.onNodeWithText("Soru bankası").performClick(); cek("21-sorular")
+        r.onNodeWithText("Kalp ve dolaşım").performClick()
+        r.onNodeWithText("Sonraki soru").assertIsNotEnabled(); cek("22-soru")
+        repeat(10) { n ->
+            val s = vm.tur!!.simdiki
+            r.onNodeWithText(if (n < 2) s.soru.yanlislar[0] else s.soru.dogru).performScrollTo().performClick()
+            r.onNodeWithText(s.soru.aciklama).assertExists()
+            if (n == 0) cek("23-yanlis"); if (n == 2) cek("24-dogru")
+            r.onNodeWithText(if (n == 9) "Sonucu gör" else "Sonraki soru").performClick()
+        }
+        assertEquals(Ekran.TurSonu, vm.ekran); cek("25-tur-sonu")
+        val kayit = Ilerleme(r.activity)
+        assertEquals(8, kayit.dogruSorular.size); assertEquals(2, kayit.yanlisSorular.size)
+        // Yanlışlar bilinince listeden düşer.
+        r.onNodeWithText("Konular").performClick(); cek("26-sorular-ilerleme")
+        r.onNodeWithText("Yanlışlarım").performClick()
+        assertEquals(kayit.yanlisSorular, vm.tur!!.sorular.map { it.soru.id }.toSet())
+        repeat(2) { n -> r.onNodeWithText(vm.tur!!.simdiki.soru.dogru).performScrollTo().performClick(); r.onNodeWithText(if (n == 1) "Sonucu gör" else "Sonraki soru").performClick() }
+        assertTrue(kayit.yanlisSorular.isEmpty())
+        r.onNodeWithText("Yeni tur").performClick()
+        assertEquals(Ekran.Sorular, vm.ekran)
+        r.onNodeWithText("Karışık 10 soru").performClick()
+        r.waitForIdle(); assertEquals(Ekran.Soru, vm.ekran)
+        r.runOnUiThread { r.activity.onBackPressedDispatcher.onBackPressed() }; r.waitForIdle()
+        assertEquals(Ekran.Sorular, vm.ekran)
+    }
+
+    @Test @Config(qualifiers = "w320dp-h568dp-xhdpi", fontScale = 1.5f) fun `soru kucuk ekranda buyuk yaziyla`() {
+        r.onNodeWithText("Anladım").performClick()
+        r.runOnUiThread { vm.turBaslat("travma") }; cek("27-soru-kucuk")
+        r.runOnUiThread { vm.soruCevapla(vm.tur!!.simdiki.soru.yanlislar[0]) }; cek("28-soru-kucuk-yanlis")
+    }
+
     @Test fun `ana ekran oynanan vakalari gosterir`() {
         r.onNodeWithText("Anladım").performClick()
         r.runOnUiThread { vm.ilerleme.puanKaydet("ari_sokmasi", 92); vm.ilerleme.puanKaydet("minibus_triyaj", 48); vm.vakaAc(vm.vakaBul("astim_atagi")!!); }

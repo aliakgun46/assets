@@ -1,6 +1,6 @@
 {
  "id": "spor_hipoglisemi",
- "surum": 1,
+ "surum": 2,
  "baslik": "Spor salonunda bayılma",
  "kategori": "Medikal",
  "anons": "\"Antrenmandan sonra saçmalamaya başladı, sonra yere yığıldı.\"",
@@ -449,7 +449,7 @@
   },
   {
    "id": "glikoz",
-   "ad": "%10 dekstroz 200 ml damardan hızlı",
+   "ad": "%10 dekstroz 200 ml damardan",
    "grup": "ilac",
    "sure": 18,
    "sonuc": [
@@ -810,5 +810,5 @@
    }
   ]
  },
- "kaynak": "Genel hipoglisemi yaklaşımı (damardan 15-20 g glikoz, alternatif glukagon 1 mg IM). Dekstroz derişimi ve hacmi kaynakla doğrulanamadı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+ "kaynak": "Genel hipoglisemi yaklaşımı (damardan 15-20 g glikoz, alternatif glukagon 1 mg IM). %10 dekstroz 150-200 ml İngiltere protokolleriyle karşılaştırıldı; protokoller 10-15 dakikada verir, oyunda süre kısaltıldı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
 }

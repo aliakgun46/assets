@@ -15,7 +15,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 
 @Composable
-private fun Blok(ad: String, icerik: @Composable ColumnScope.() -> Unit) =
+internal fun Blok(ad: String, icerik: @Composable ColumnScope.() -> Unit) =
     Column(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).padding(16.dp), Arrangement.spacedBy(10.dp)) { Metin(ad, Yazi.alt); icerik() }
 
 @Composable

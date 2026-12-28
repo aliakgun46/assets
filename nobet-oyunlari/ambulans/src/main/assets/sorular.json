@@ -1,0 +1,817 @@
+{
+ "surum": 1,
+ "konular": [
+  {
+   "id": "kalp",
+   "ad": "Kalp ve dolaşım",
+   "simge": "kalp"
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum ve havayolu",
+   "simge": "oksijen"
+  },
+  {
+   "id": "travma",
+   "ad": "Travma ve kanama",
+   "simge": "bandaj"
+  },
+  {
+   "id": "noroloji",
+   "ad": "Bilinç ve sinir sistemi",
+   "simge": "kisi"
+  },
+  {
+   "id": "cevre",
+   "ad": "Zehirlenme ve çevre",
+   "simge": "alev"
+  },
+  {
+   "id": "triyaj",
+   "ad": "Olay yeri ve triyaj",
+   "simge": "cevre"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "kalp_01",
+   "konu": "kalp",
+   "soru": "Yetişkinde göğüs basısı hangi hızda yapılır?",
+   "dogru": "Dakikada 100-120",
+   "yanlislar": [
+    "Dakikada 60-80",
+    "Dakikada 80-100",
+    "Dakikada 130-150"
+   ],
+   "aciklama": "Yavaş bası yeterli kan akımı sağlamaz. Çok hızlı basıda kalp dolmaya vakit bulamaz.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "kalp_02",
+   "konu": "kalp",
+   "soru": "Yetişkinde bası derinliği ne olmalı?",
+   "dogru": "5-6 cm",
+   "yanlislar": [
+    "2-3 cm",
+    "3-4 cm",
+    "8-9 cm"
+   ],
+   "aciklama": "Sığ bası kanı ilerletmez, aşırı derin bası yaralanmayı artırır.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "kalp_03",
+   "konu": "kalp",
+   "soru": "Monitörde ventriküler fibrilasyon var, nabız yok. En etkili tedavi nedir?",
+   "dogru": "Erken şok",
+   "yanlislar": [
+    "Atropin",
+    "Damardan sıvı",
+    "Göğse yumruk"
+   ],
+   "aciklama": "Fibrilasyonu durduran tedavi defibrilasyondur. Her dakika gecikme şansı azaltır.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "kalp_04",
+   "konu": "kalp",
+   "soru": "Şok verildikten hemen sonra ne yapılır?",
+   "dogru": "Basıya devam edilir",
+   "yanlislar": [
+    "Nabız kontrol edilir",
+    "Bir dakika beklenir",
+    "EKG çekilir"
+   ],
+   "aciklama": "Şok başarılı olsa bile kalp hemen güçlü atmaz. İki dakika bası yapıp sonra ritme bakılır.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "kalp_05",
+   "konu": "kalp",
+   "soru": "Asistolide hangisi yapılmaz?",
+   "dogru": "Şok vermek",
+   "yanlislar": [
+    "Göğüs basısı",
+    "Adrenalin vermek",
+    "Nedeni araştırmak"
+   ],
+   "aciklama": "Asistoli şok gerektirmeyen bir ritimdir. Bası, adrenalin ve geri döndürülebilir nedenler öne çıkar.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "kalp_06",
+   "konu": "kalp",
+   "soru": "Şok gerektiren ritimde amiodaron ne zaman verilir?",
+   "dogru": "Üçüncü şoktan sonra",
+   "yanlislar": [
+    "İlk şoktan önce",
+    "İlk şoktan sonra",
+    "Nabız dönünce"
+   ],
+   "aciklama": "Üç şoka rağmen süren fibrilasyonda adrenalin ve amiodaron verilir.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "kalp_07",
+   "konu": "kalp",
+   "soru": "Göğüs ağrısı olan hastada 12 derivasyonlu EKG ne zaman çekilir?",
+   "dogru": "İlk 10 dakikada",
+   "yanlislar": [
+    "Hastaneye varınca",
+    "Ağrı geçince",
+    "Aspirin etkisini gösterince"
+   ],
+   "aciklama": "ST yükselmesini erken görmek hastayı doğrudan anjiyo merkezine yönlendirir.",
+   "kaynak": "Akut koroner sendrom kılavuzları"
+  },
+  {
+   "id": "kalp_08",
+   "konu": "kalp",
+   "soru": "Kalp krizi şüphesinde aspirin nasıl verilir?",
+   "dogru": "300 mg çiğnetilerek",
+   "yanlislar": [
+    "100 mg yutturularak",
+    "300 mg dil altına",
+    "1000 mg suyla"
+   ],
+   "aciklama": "Çiğnenen aspirin daha hızlı emilir. Önce alerji ve aktif kanama sorulur.",
+   "kaynak": "Akut koroner sendrom kılavuzları"
+  },
+  {
+   "id": "kalp_09",
+   "konu": "kalp",
+   "soru": "Hangi ilacı yeni almış hastaya nitrogliserin verilmez?",
+   "dogru": "Sildenafil",
+   "yanlislar": [
+    "Parasetamol",
+    "Metformin",
+    "Omeprazol"
+   ],
+   "aciklama": "İkisi birlikte tansiyonu tehlikeli biçimde düşürür. Son 24-48 saat mutlaka sorulur.",
+   "kaynak": "Akut koroner sendrom kılavuzları"
+  },
+  {
+   "id": "kalp_10",
+   "konu": "kalp",
+   "soru": "Kalp krizi şüpheli hastada SpO₂ %96. Oksijen için ne yaparsın?",
+   "dogru": "Rutin vermem, izlerim",
+   "yanlislar": [
+    "Maskeyle 15 L veririm",
+    "Nazal 2 L veririm",
+    "Balon maskeyle solutrum"
+   ],
+   "aciklama": "Oksijeni normal olan hastada ek oksijenin yararı gösterilmemiştir. %90'ın altında verilir.",
+   "kaynak": "Akut koroner sendrom kılavuzları"
+  },
+  {
+   "id": "solunum_01",
+   "konu": "solunum",
+   "soru": "Tam tıkanan yetişkin öksüremiyor ama bilinci açık. İlk hamle?",
+   "dogru": "5 sırt vuruşu",
+   "yanlislar": [
+    "5 kurtarıcı soluk",
+    "Ağza körlemesine parmak",
+    "Su içirmek"
+   ],
+   "aciklama": "Önce 5 sırt vuruşu, işe yaramazsa 5 karın basısı yapılır ve sırayla sürdürülür.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "solunum_02",
+   "konu": "solunum",
+   "soru": "Tıkanma sırasında hasta bilincini kaybetti. Ne yaparsın?",
+   "dogru": "KPR'ye başlarım",
+   "yanlislar": [
+    "Karın basısına devam ederim",
+    "Yan yatırıp beklerim",
+    "Oturtup sırtına vururum"
+   ],
+   "aciklama": "Bilinci kapanan hastada KPR'ye başlanır. Her soluktan önce ağza bakılır, görünen cisim alınır.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "solunum_03",
+   "konu": "solunum",
+   "soru": "Ağır astım atağında hedef SpO₂ aralığı nedir?",
+   "dogru": "%94-98",
+   "yanlislar": [
+    "%80-85",
+    "%88-92",
+    "%85-90"
+   ],
+   "aciklama": "%88-92 hedefi karbondioksit tutma riski olan KOAH hastaları içindir.",
+   "kaynak": "BTS/SIGN astım kılavuzu"
+  },
+  {
+   "id": "solunum_04",
+   "konu": "solunum",
+   "soru": "Astım atağında hırıltı kayboldu, hasta uykuya meyilli. Bu ne demek?",
+   "dogru": "Solunum yetmezliği yaklaşıyor",
+   "yanlislar": [
+    "Atak geçiyor",
+    "İlaç etkisini gösterdi",
+    "Hasta sakinleşti"
+   ],
+   "aciklama": "Hava girişi çok azalınca hırıltı bile duyulmaz. Sessiz akciğer kötüye gidiştir.",
+   "kaynak": "BTS/SIGN astım kılavuzu"
+  },
+  {
+   "id": "solunum_05",
+   "konu": "solunum",
+   "soru": "Astım atağında ilk seçilecek ilaç hangisi?",
+   "dogru": "Salbutamol nebül",
+   "yanlislar": [
+    "Diazepam",
+    "Antibiyotik",
+    "Furosemid"
+   ],
+   "aciklama": "Hava yollarını hızla açar. Ağır atakta ipratropium da eklenir.",
+   "kaynak": "BTS/SIGN astım kılavuzu"
+  },
+  {
+   "id": "solunum_06",
+   "konu": "solunum",
+   "soru": "Anafilakside ilk ilaç ve yolu nedir?",
+   "dogru": "Adrenalin, kas içine",
+   "yanlislar": [
+    "Antihistaminik, ağızdan",
+    "Kortizon, damardan",
+    "Adrenalin, cilt altına"
+   ],
+   "aciklama": "Şüphe anında uyluğun dış yanına 0,5 mg yapılır. Diğer ilaçlar onu geciktirmemeli.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "solunum_07",
+   "konu": "solunum",
+   "soru": "Anafilakside ilk adrenaline yanıt yok. İkinci doz ne zaman?",
+   "dogru": "5 dakika sonra",
+   "yanlislar": [
+    "30 dakika sonra",
+    "1 saat sonra",
+    "Hastaneye varınca"
+   ],
+   "aciklama": "Beş dakikada düzelme yoksa aynı doz kas içine tekrarlanır.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "solunum_08",
+   "konu": "solunum",
+   "soru": "Hangi hastada çene itme, baş geri çekmeye tercih edilir?",
+   "dogru": "Boyun yaralanması şüphesinde",
+   "yanlislar": [
+    "Astım atağında",
+    "Kalp krizinde",
+    "Hipoglisemide"
+   ],
+   "aciklama": "Çene itme havayolunu boynu fazla oynatmadan açar.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "solunum_09",
+   "konu": "solunum",
+   "soru": "Balon maskeyle solutmanın yeterli olduğunu en iyi ne gösterir?",
+   "dogru": "Göğsün yükselmesi",
+   "yanlislar": [
+    "Balonun sert olması",
+    "Karnın şişmesi",
+    "Maskenin buğulanması"
+   ],
+   "aciklama": "Karın şişiyorsa hava mideye gidiyordur. Soluk, göğüs yükselecek kadar ve yavaş verilir.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "solunum_10",
+   "konu": "solunum",
+   "soru": "KOAH hastasında başlangıç oksijen hedefi nedir?",
+   "dogru": "SpO₂ %88-92",
+   "yanlislar": [
+    "SpO₂ %98-100",
+    "SpO₂ %75-80",
+    "SpO₂ %94-98"
+   ],
+   "aciklama": "Fazla oksijen bu hastalarda karbondioksit birikimini artırabilir.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "travma_01",
+   "konu": "travma",
+   "soru": "Bacaktan fışkırır tarzda kanama var. İlk müdahale?",
+   "dogru": "Turnike",
+   "yanlislar": [
+    "Boyunluk",
+    "Oksijen maskesi",
+    "Damar yolu"
+   ],
+   "aciklama": "Hayatı tehdit eden dış kanama önce durdurulur. Dakikalar içinde ölüme götürebilir.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_02",
+   "konu": "travma",
+   "soru": "Turnike takınca mutlaka ne kaydedilir?",
+   "dogru": "Takıldığı saat",
+   "yanlislar": [
+    "Hastanın kilosu",
+    "Turnikenin markası",
+    "Yaranın rengi"
+   ],
+   "aciklama": "Hastanedeki ekip dokunun ne kadar süre kansız kaldığını bilmelidir.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_03",
+   "konu": "travma",
+   "soru": "Karna saplanmış bıçak için doğrusu hangisi?",
+   "dogru": "Yerinde sabitlemek",
+   "yanlislar": [
+    "Hemen çekmek",
+    "Döndürüp gevşetmek",
+    "Kısaltmak için bükmek"
+   ],
+   "aciklama": "Cisim kanayan damarı tıkıyor olabilir. Çıkarmak kanamayı başlatır.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_04",
+   "konu": "travma",
+   "soru": "Traneksamik asit travmada en geç ne zaman başlanmalı?",
+   "dogru": "İlk 3 saatte",
+   "yanlislar": [
+    "İlk 12 saatte",
+    "İlk 24 saatte",
+    "Ameliyattan sonra"
+   ],
+   "aciklama": "Ne kadar erken verilirse o kadar yararlıdır. Üç saatten sonra zarar verebilir.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_05",
+   "konu": "travma",
+   "soru": "Göğüste hava emen açık yara var. Ne yaparsın?",
+   "dogru": "Kapatır, yakından izlerim",
+   "yanlislar": [
+    "Gazlı bezle doldururum",
+    "Açık bırakır, taşırım",
+    "Yarayı suyla yıkarım"
+   ],
+   "aciklama": "Yara kapatılır, tercihen valfli örtü kullanılır. Basınçlı pnömotoraks gelişirse örtü kaldırılır.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_06",
+   "konu": "travma",
+   "soru": "Travma hastasında ağır nefes darlığı, tek tarafta ses yok, tansiyon düşüyor. Ne düşünürsün?",
+   "dogru": "Basınçlı pnömotoraks",
+   "yanlislar": [
+    "Panik atak",
+    "Astım atağı",
+    "Mide kanaması"
+   ],
+   "aciklama": "Biriken hava akciğeri ve kalbi sıkıştırır. Bekletilmeden basınç boşaltılmalıdır.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_07",
+   "konu": "travma",
+   "soru": "Yüksekten düşen hastada leğen kemiği kırığı şüphesi var. Hangisi uygun?",
+   "dogru": "Pelvik kemer takmak",
+   "yanlislar": [
+    "Leğeni bastırıp sallamak",
+    "Hastayı oturtmak",
+    "Bacakları ayırıp germek"
+   ],
+   "aciklama": "Kemer kanama alanını daraltır. Leğeni tekrar tekrar bastırmak kanamayı artırır.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_08",
+   "konu": "travma",
+   "soru": "Kanamalı şok hastası neden ısıtılır?",
+   "dogru": "Üşüyünce kan pıhtılaşmaz",
+   "yanlislar": [
+    "Tansiyonu düşürmek için",
+    "Ağrıyı kesmek için",
+    "Uykuya dalması için"
+   ],
+   "aciklama": "Soğuma pıhtılaşmayı bozar. Islak giysi çıkarılır, hasta örtülür.",
+   "kaynak": "Büyük travma kılavuzları (NICE temelli hastane öncesi öneriler)"
+  },
+  {
+   "id": "travma_09",
+   "konu": "travma",
+   "soru": "Kopan parmak nasıl taşınır?",
+   "dogru": "Poşette, buza değdirmeden",
+   "yanlislar": [
+    "Doğrudan buzun içinde",
+    "Alkol dolu kapta",
+    "Pamuğa sarılı, sıcakta"
+   ],
+   "aciklama": "Nemli steril beze sarılıp kapalı poşete, poşet de buzlu suya konur. Buza değen doku donar.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "travma_10",
+   "konu": "travma",
+   "soru": "Taze ve küçük bir yanıkta ilk yapılacak nedir?",
+   "dogru": "Akan serin suya tutmak",
+   "yanlislar": [
+    "Diş macunu sürmek",
+    "Buz koymak",
+    "Kabarcığı patlatmak"
+   ],
+   "aciklama": "Serin su yanığın ilerlemesini ve ağrıyı azaltır. Buz dokuya ek zarar verir.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "noroloji_01",
+   "konu": "noroloji",
+   "soru": "İnmeyi hızla tanımak için hangi üçüne bakılır?",
+   "dogru": "Yüz, kol, konuşma",
+   "yanlislar": [
+    "Nabız, ateş, cilt",
+    "Göz, kulak, diz",
+    "Karın, sırt, bacak"
+   ],
+   "aciklama": "Yüzde kayma, kolda düşme ve konuşma bozukluğundan biri bile inme şüphesi için yeter.",
+   "kaynak": "İnme kılavuzları"
+  },
+  {
+   "id": "noroloji_02",
+   "konu": "noroloji",
+   "soru": "İnme şüphesinde yakınlara sorulacak en kritik soru?",
+   "dogru": "En son ne zaman iyiydi?",
+   "yanlislar": [
+    "Ne yemişti?",
+    "Kaç kilo?",
+    "Daha önce ameliyat oldu mu?"
+   ],
+   "aciklama": "Pıhtı açıcı tedaviye bu saate göre karar verilir.",
+   "kaynak": "İnme kılavuzları"
+  },
+  {
+   "id": "noroloji_03",
+   "konu": "noroloji",
+   "soru": "İnme şüphesinde neden kan şekeri ölçülür?",
+   "dogru": "Düşük şeker inmeyi taklit eder",
+   "yanlislar": [
+    "Şeker inmeyi tedavi eder",
+    "İğne hastayı uyandırır",
+    "Yalnızca kayıt için"
+   ],
+   "aciklama": "Hipoglisemi de tek taraflı güçsüzlük yapabilir ve hızla düzeltilebilir.",
+   "kaynak": "İnme kılavuzları"
+  },
+  {
+   "id": "noroloji_04",
+   "konu": "noroloji",
+   "soru": "İnme hastasında tansiyon 180/100. Sahada ne yaparsın?",
+   "dogru": "Düşürmem, izlerim",
+   "yanlislar": [
+    "Dil altı ilaç veririm",
+    "Damardan düşürürüm",
+    "Tuzlu ayran veririm"
+   ],
+   "aciklama": "Beyin kan akımını korumak için tansiyon yükselir. Çok yüksek değilse sahada düşürülmez.",
+   "kaynak": "İnme kılavuzları"
+  },
+  {
+   "id": "noroloji_05",
+   "konu": "noroloji",
+   "soru": "Kasılan hastada hangisi yanlıştır?",
+   "dogru": "Ağzına sert cisim koymak",
+   "yanlislar": [
+    "Başını desteklemek",
+    "Çevresini boşaltmak",
+    "Süreyi tutmak"
+   ],
+   "aciklama": "Dişler kırılabilir, parça havayolunu tıkayabilir. Dil yutulmaz.",
+   "kaynak": "Amerikan Epilepsi Derneği kılavuzu"
+  },
+  {
+   "id": "noroloji_06",
+   "konu": "noroloji",
+   "soru": "Nöbet kaç dakikayı geçince ilaçla durdurulur?",
+   "dogru": "5 dakika",
+   "yanlislar": [
+    "1 dakika",
+    "20 dakika",
+    "30 dakika"
+   ],
+   "aciklama": "Beş dakikayı aşan nöbet kendiliğinden durmayabilir ve beyne zarar verebilir.",
+   "kaynak": "Amerikan Epilepsi Derneği kılavuzu"
+  },
+  {
+   "id": "noroloji_07",
+   "konu": "noroloji",
+   "soru": "Nöbet geçiren yetişkinde damar yolu yok. Uygun ilaç yolu?",
+   "dogru": "Kas içine midazolam",
+   "yanlislar": [
+    "Ağızdan diazepam",
+    "Kas içine diazepam",
+    "Damar yolu bulana dek beklemek"
+   ],
+   "aciklama": "Kas içi midazolam hızlı emilir. Kas içi diazepamın emilimi yavaş ve düzensizdir.",
+   "kaynak": "Amerikan Epilepsi Derneği kılavuzu"
+  },
+  {
+   "id": "noroloji_08",
+   "konu": "noroloji",
+   "soru": "Şekeri 40, bilinci kapalı hastaya ne verilir?",
+   "dogru": "Damardan şeker",
+   "yanlislar": [
+    "Ağızdan şekerli su",
+    "Cilt altına insülin",
+    "Dil altına küp şeker"
+   ],
+   "aciklama": "Bilinci kapalı hasta yutamaz. Damar yolu yoksa kas içine glukagon yapılır.",
+   "kaynak": "İngiltere ve Queensland hipoglisemi protokolleri"
+  },
+  {
+   "id": "noroloji_09",
+   "konu": "noroloji",
+   "soru": "Glukagonun etkisi yaklaşık ne kadar sürede görülür?",
+   "dogru": "10-15 dakika",
+   "yanlislar": [
+    "10-15 saniye",
+    "1-2 saat",
+    "4-6 saat"
+   ],
+   "aciklama": "Etkisi damardan şekere göre yavaştır. Karaciğer deposu boşsa işe yaramayabilir.",
+   "kaynak": "İngiltere ve Queensland hipoglisemi protokolleri"
+  },
+  {
+   "id": "noroloji_10",
+   "konu": "noroloji",
+   "soru": "GKS'de bir hastanın alabileceği en düşük puan kaçtır?",
+   "dogru": "3",
+   "yanlislar": [
+    "0",
+    "1",
+    "5"
+   ],
+   "aciklama": "Göz, söz ve hareketin her birinden en az 1 puan alınır.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "cevre_01",
+   "konu": "cevre",
+   "soru": "Karbonmonoksit zehirlenmesinde parmak probu neden yanıltır?",
+   "dogru": "SpO₂'yi normal gösterir",
+   "yanlislar": [
+    "Nabzı göstermez",
+    "SpO₂'yi hep sıfır gösterir",
+    "Yalnızca çocukta çalışır"
+   ],
+   "aciklama": "Cihaz karbonmonoksitli hemoglobini oksijenli sanır. Değer iyi görünse de oksijen verilir.",
+   "kaynak": "MSD Manual, karbonmonoksit zehirlenmesi"
+  },
+  {
+   "id": "cevre_02",
+   "konu": "cevre",
+   "soru": "Sobalı evde üç kişi baş ağrısı ve bulantıyla yatıyor. İlk düşünce?",
+   "dogru": "Karbonmonoksit",
+   "yanlislar": [
+    "Migren",
+    "Grip",
+    "Besin alerjisi"
+   ],
+   "aciklama": "Aynı ortamda birden çok kişinin aynı anda hastalanması zehirli gaz düşündürür.",
+   "kaynak": "MSD Manual, karbonmonoksit zehirlenmesi"
+  },
+  {
+   "id": "cevre_03",
+   "konu": "cevre",
+   "soru": "Karbonmonoksit zehirlenmesinde temel tedavi nedir?",
+   "dogru": "Yüksek akım oksijen",
+   "yanlislar": [
+    "Aktif kömür",
+    "Bol su içirmek",
+    "Ağrı kesici"
+   ],
+   "aciklama": "Yüksek oksijen, karbonmonoksitin kandan atılmasını birkaç kat hızlandırır.",
+   "kaynak": "MSD Manual, karbonmonoksit zehirlenmesi"
+  },
+  {
+   "id": "cevre_04",
+   "konu": "cevre",
+   "soru": "Toplu iğne başı gözbebeği, bilinç kapalı, solunum yavaş. Neyi düşündürür?",
+   "dogru": "Opioid doz aşımı",
+   "yanlislar": [
+    "Hipoglisemi",
+    "Panik atak",
+    "Sıcak çarpması"
+   ],
+   "aciklama": "Bu üç bulgu birlikte opioid zehirlenmesinin tipik tablosudur.",
+   "kaynak": "Dünya Sağlık Örgütü, opioid doz aşımı bilgi notu"
+  },
+  {
+   "id": "cevre_05",
+   "konu": "cevre",
+   "soru": "Opioid zehirlenmesinin karşıt ilacı hangisi?",
+   "dogru": "Nalokson",
+   "yanlislar": [
+    "Atropin",
+    "Glukagon",
+    "Salbutamol"
+   ],
+   "aciklama": "Naloksonun etkisi opioidden kısa sürebilir. Hasta uyansa da izlenir, gerekirse solutulur.",
+   "kaynak": "Dünya Sağlık Örgütü, opioid doz aşımı bilgi notu"
+  },
+  {
+   "id": "cevre_06",
+   "konu": "cevre",
+   "soru": "Tarım ilacı bulaşmış hastaya yaklaşırken ilk adım?",
+   "dogru": "Korunup giysisini çıkarmak",
+   "yanlislar": [
+    "Ağızdan solunum yapmak",
+    "Süt içirmek",
+    "Çıplak elle ovmak"
+   ],
+   "aciklama": "Zehir ciltten de geçer. Ekip korunur, giysi çıkarılır, cilt bol suyla yıkanır.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "cevre_07",
+   "konu": "cevre",
+   "soru": "Çamaşır suyu içen hastada hangisi yapılmaz?",
+   "dogru": "Kusturmak",
+   "yanlislar": [
+    "Zehir danışmayı aramak",
+    "Ağzını çalkalatmak",
+    "Şişeyi yanında götürmek"
+   ],
+   "aciklama": "Yakıcı madde geri çıkarken yemek borusunu ikinci kez yakar. Zehir Danışma hattı 114'tür.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "cevre_08",
+   "konu": "cevre",
+   "soru": "Boğulan ve solumayan hastada KPR nasıl başlar?",
+   "dogru": "5 solukla",
+   "yanlislar": [
+    "3 şokla",
+    "10 dakika basıyla",
+    "Karnı bastırıp suyu boşaltarak"
+   ],
+   "aciklama": "Sorun oksijensizliktir. Önce 5 soluk verilir, ardından standart KPR'ye geçilir.",
+   "kaynak": "ERC / Resuscitation Council UK 2025 kılavuzları"
+  },
+  {
+   "id": "cevre_09",
+   "konu": "cevre",
+   "soru": "Sıcakta çalışan işçinin bilinci bulanık, ateşi 41 °C. En önemli tedavi?",
+   "dogru": "Hemen soğutmak",
+   "yanlislar": [
+    "Ateş düşürücü vermek",
+    "Örtüp terletmek",
+    "Sıcak çay içirmek"
+   ],
+   "aciklama": "Sıcak çarpmasında bekletmeden, tüm vücut soğutulur. Ateş düşürücü ilaç işe yaramaz.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "cevre_10",
+   "konu": "cevre",
+   "soru": "Yılan ısırığında hangisi doğrudur?",
+   "dogru": "Bölgeyi hareketsiz tutmak",
+   "yanlislar": [
+    "Yarayı kesip emmek",
+    "Buz bastırmak",
+    "Yılanı yakalamaya çalışmak"
+   ],
+   "aciklama": "Hareket zehrin yayılmasını hızlandırır. Kesme, emme ve buz dokuya zarar verir.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "triyaj_01",
+   "konu": "triyaj",
+   "soru": "Olay yerine ilk varan ekibin ilk işi nedir?",
+   "dogru": "Çevre güvenliğini sağlamak",
+   "yanlislar": [
+    "En ağır yaralıya koşmak",
+    "Damar yolu açmak",
+    "Yakınlardan öykü almak"
+   ],
+   "aciklama": "Yaralanan ekip kimseye yardım edemez. Güvenlik her müdahaleden önce gelir.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "triyaj_02",
+   "konu": "triyaj",
+   "soru": "START yönteminde ilk ayırma nasıl yapılır?",
+   "dogru": "Yürüyebilenler çağrılır",
+   "yanlislar": [
+    "Yaşlılar seçilir",
+    "Tansiyon ölçülür",
+    "Bağıranlar alınır"
+   ],
+   "aciklama": "Yürüyebilen yaralılar yeşil sayılır. Geri kalanlar tek tek değerlendirilir.",
+   "kaynak": "START triyaj yöntemi (CHEMM, StatPearls)"
+  },
+  {
+   "id": "triyaj_03",
+   "konu": "triyaj",
+   "soru": "START'ta dakikada 36 soluyan yaralı hangi renktir?",
+   "dogru": "Kırmızı",
+   "yanlislar": [
+    "Yeşil",
+    "Sarı",
+    "Siyah"
+   ],
+   "aciklama": "Solunum 30'un üzerindeyse yaralı kırmızıdır.",
+   "kaynak": "START triyaj yöntemi (CHEMM, StatPearls)"
+  },
+  {
+   "id": "triyaj_04",
+   "konu": "triyaj",
+   "soru": "Solumayan yaralının havayolunu açtın, solumaya başladı. Rengi?",
+   "dogru": "Kırmızı",
+   "yanlislar": [
+    "Siyah",
+    "Sarı",
+    "Yeşil"
+   ],
+   "aciklama": "Havayolu açılınca soluyan yaralı hemen tedavi edilirse kurtarılabilir.",
+   "kaynak": "START triyaj yöntemi (CHEMM, StatPearls)"
+  },
+  {
+   "id": "triyaj_05",
+   "konu": "triyaj",
+   "soru": "Havayolu açılmasına rağmen solumayan yetişkin yaralı hangi renktir?",
+   "dogru": "Siyah",
+   "yanlislar": [
+    "Kırmızı",
+    "Sarı",
+    "Yeşil"
+   ],
+   "aciklama": "Çok yaralılı olayda kaynak kurtarılabilecek yaralılara ayrılır.",
+   "kaynak": "START triyaj yöntemi (CHEMM, StatPearls)"
+  },
+  {
+   "id": "triyaj_06",
+   "konu": "triyaj",
+   "soru": "Yürüyemiyor; solunumu 18, bilek nabzı var, söyleneni yapıyor. Rengi?",
+   "dogru": "Sarı",
+   "yanlislar": [
+    "Kırmızı",
+    "Yeşil",
+    "Siyah"
+   ],
+   "aciklama": "Solunum, dolaşım ve bilinç yeterli. Tedavisi kısa süre bekleyebilir.",
+   "kaynak": "START triyaj yöntemi (CHEMM, StatPearls)"
+  },
+  {
+   "id": "triyaj_07",
+   "konu": "triyaj",
+   "soru": "START'ta bilinç nasıl değerlendirilir?",
+   "dogru": "Basit komutla",
+   "yanlislar": [
+    "Tansiyonla",
+    "Kan şekeriyle",
+    "Işık refleksiyle"
+   ],
+   "aciklama": "\"Elimi sık\" gibi basit bir komutu yapamayan yaralı kırmızıdır.",
+   "kaynak": "START triyaj yöntemi (CHEMM, StatPearls)"
+  },
+  {
+   "id": "triyaj_08",
+   "konu": "triyaj",
+   "soru": "Trafik kazasında araçtan yakıt sızıyor. İlk adım?",
+   "dogru": "Uzaklaştırıp itfaiyeyi çağırmak",
+   "yanlislar": [
+    "Motoru çalıştırmak",
+    "Yakıtı elle silmek",
+    "Araç içinde muayene etmek"
+   ],
+   "aciklama": "Kıvılcım kaynakları uzak tutulur. Güvenli alan kurulmadan çalışılmaz.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "triyaj_09",
+   "konu": "triyaj",
+   "soru": "Elektrik çarpan kişi hâlâ kabloya değiyor. Ne yaparsın?",
+   "dogru": "Önce elektriği keserim",
+   "yanlislar": [
+    "Elinden çekerim",
+    "Üzerine su dökerim",
+    "Hemen nabzına bakarım"
+   ],
+   "aciklama": "Akım kesilmeden dokunan kurtarıcı da çarpılır.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  },
+  {
+   "id": "triyaj_10",
+   "konu": "triyaj",
+   "soru": "Eldivenini çıkardıktan sonra ne yaparsın?",
+   "dogru": "Ellerimi temizlerim",
+   "yanlislar": [
+    "Yeni eldiveni hemen takarım",
+    "Aynı eldiveni saklarım",
+    "Bir şey yapmam"
+   ],
+   "aciklama": "Eldiven delinebilir, çıkarırken el kirlenebilir. Eldiven el temizliğinin yerini tutmaz.",
+   "kaynak": "Genel acil tıp bilgisi. Güncel kılavuzla karşılaştırılmadı"
+  }
+ ]
+}

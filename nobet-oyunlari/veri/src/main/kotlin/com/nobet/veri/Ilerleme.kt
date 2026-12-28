@@ -18,6 +18,15 @@ class Ilerleme(context: Context) {
         return rekor
     }
 
+    val dogruSorular: Set<String> get() = p.getStringSet("soru_dogru", null).orEmpty().toSet()
+    val yanlisSorular: Set<String> get() = p.getStringSet("soru_yanlis", null).orEmpty().toSet()
+
+    /** Sorunun son cevabı geçerlidir: bilinen soru yanlış yapılırsa yeniden çalışılacaklara döner. */
+    fun soruKaydet(id: String, dogru: Boolean) = p.edit {
+        putStringSet("soru_dogru", if (dogru) dogruSorular + id else dogruSorular - id)
+        putStringSet("soru_yanlis", if (dogru) yanlisSorular - id else yanlisSorular + id)
+    }
+
     var ses: Boolean
         get() = p.getBoolean("ses", true)
         set(v) = p.edit { putBoolean("ses", v) }

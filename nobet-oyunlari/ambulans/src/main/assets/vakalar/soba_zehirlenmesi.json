@@ -1,6 +1,6 @@
 {
  "id": "soba_zehirlenmesi",
- "surum": 1,
+ "surum": 2,
  "baslik": "Sobalı evde baş ağrısı",
  "kategori": "Zehirlenme",
  "anons": "\"Annemle babam uyanamıyor. Ben de çok kötüyüm, başım çatlıyor.\"",
@@ -803,5 +803,5 @@
    }
   ]
  },
- "kaynak": "Genel karbonmonoksit yaklaşımı (normal SpO₂ yanıltır, yüksek akım oksijen, hiperbarik merkeze danışma). Aramada resmî bir kılavuzla doğrulanamadı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
+ "kaynak": "Genel karbonmonoksit yaklaşımı (normal SpO₂ yanıltır, yüksek akım oksijen, hiperbarik merkeze danışma). MSD Manual ile karşılaştırıldı; resmî bir hastane öncesi kılavuz bulunamadı. İçeriğin T.C. Sağlık Bakanlığı algoritmasına uygunluğu uzman onayı bekliyor."
 }

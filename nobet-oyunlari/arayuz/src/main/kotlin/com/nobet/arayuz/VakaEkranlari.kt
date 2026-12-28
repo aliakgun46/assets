@@ -59,6 +59,7 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
     val hazir = vm.vakalar.filterIsInstance<VakaGirdisi.Hazir>().map { it.vaka }
     val siradaki = hazir.firstOrNull { vm.ilerleme.enIyi(it.id) == null }
     siradaki?.let { v -> VakaKarti(t, v) { vm.vakaAc(v) } }
+    vm.sorular?.let { SoruBankasiKarti(vm, it) }
     Metin("Bütün vakalar (${hazir.count { vm.ilerleme.enIyi(it.id) != null }}/${hazir.size} oynandı)", Yazi.baslik)
     vm.vakalar.sortedBy { (it as? VakaGirdisi.Hazir)?.vaka?.kategori ?: "~" }.forEach { g ->
         when (g) {
@@ -98,7 +99,7 @@ private fun VakaKarti(t: UygulamaTanimi, v: Vaka, tik: () -> Unit) =
     }
 
 @Composable
-private fun UstBar(ad: String, geri: () -> Unit) = Row(Modifier.fillMaxWidth().padding(12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+internal fun UstBar(ad: String, geri: () -> Unit) = Row(Modifier.fillMaxWidth().padding(12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
     SimgeDugme("geri", "Geri", tik = geri)
     Metin(ad, Yazi.baslik)
 }

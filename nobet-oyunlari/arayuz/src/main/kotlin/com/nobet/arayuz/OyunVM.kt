@@ -11,6 +11,7 @@ import androidx.lifecycle.viewModelScope
 import com.nobet.motor.*
 import com.nobet.veri.Ilerleme
 import com.nobet.veri.VakaGirdisi
+import com.nobet.veri.soruBankasiYukle
 import com.nobet.veri.vakalariYukle
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -22,15 +23,20 @@ sealed interface Ekran {
     data class Hazirlik(val vaka: Vaka) : Ekran
     data object Yol : Ekran
     data object Oyun : Ekran
+    data object Sorular : Ekran
+    data object Soru : Ekran
+    data object TurSonu : Ekran
     data class Sonuc(val puan: PuanDokumu, val rekor: Boolean) : Ekran
 }
 
 /** Ekrandaki vaka saati gerçek sürenin 3 katı hızla akar. */
 private const val TIK_MS = 1000L / 3
+private const val YANLISLAR = "yanlislar"
 
 class OyunVM(app: Application) : AndroidViewModel(app) {
     val ilerleme = Ilerleme(app)
     val vakalar: List<VakaGirdisi> = vakalariYukle(app)
+    val sorular: SoruBankasi? = soruBankasiYukle(app)
 
     var ekran by mutableStateOf<Ekran>(Ekran.Ana); private set
     var durum by mutableStateOf<OyunDurumu?>(null); private set
@@ -43,6 +49,9 @@ class OyunVM(app: Application) : AndroidViewModel(app) {
     var zorluk by mutableStateOf(Zorluk.KOLAY)
     var ses by mutableStateOf(ilerleme.ses); private set
     var uyariGoruldu by mutableStateOf(ilerleme.uyariGoruldu); private set
+    var tur by mutableStateOf<SoruTuru?>(null); private set
+    var dogruSorular by mutableStateOf(ilerleme.dogruSorular); private set
+    var yanlisSorular by mutableStateOf(ilerleme.yanlisSorular); private set
     var yarimKalan by mutableStateOf(gecerliKayit()); private set
 
     val saatIsliyor get() = gorunur && ekran == Ekran.Oyun && !duraklatildi && !teslimSoruluyor && mesaj == null
@@ -148,6 +157,34 @@ class OyunVM(app: Application) : AndroidViewModel(app) {
     fun teslimEt(id: String) {
         val o = oyun ?: return
         if (o.teslimEt(id)) { durum = o.durum; bitir() }
+    }
+
+    fun bilinen(s: List<Soru>) = s.count { it.id in dogruSorular }
+    fun sorulariAc() { tur = null; ekran = Ekran.Sorular }
+
+    /** [konu] null ise bütün konulardan, [YANLISLAR] ise yalnızca yanlış yapılanlardan soru gelir. */
+    fun turBaslat(konu: String?) {
+        val b = sorular ?: return
+        val havuz = when (konu) { null -> b.sorular; YANLISLAR -> b.sorular.filter { it.id in yanlisSorular }; else -> b.sorular.filter { it.konu == konu } }
+        if (havuz.isEmpty()) { sorulariAc(); return }
+        val ad = when (konu) { null -> "Karışık"; YANLISLAR -> "Yanlışlarım"; else -> b.konular.first { it.id == konu }.ad }
+        tur = SoruTuru.kur(ad, konu, havuz, dogruSorular, yanlisSorular, Random.nextLong())
+        ekran = Ekran.Soru
+    }
+    fun yanlislariCalis() = turBaslat(YANLISLAR)
+
+    fun soruCevapla(secenek: String) {
+        val t = tur ?: return
+        val yeni = t.cevapla(secenek)
+        if (yeni === t) return
+        tur = yeni
+        ilerleme.soruKaydet(t.simdiki.soru.id, secenek == t.simdiki.soru.dogru)
+        dogruSorular = ilerleme.dogruSorular; yanlisSorular = ilerleme.yanlisSorular
+    }
+
+    fun sonrakiSoru() {
+        val t = tur ?: return
+        if (t.sonSoru && t.cevap != null) ekran = Ekran.TurSonu else tur = t.sonraki()
     }
 
     private fun bitir() {
