@@ -1,0 +1,817 @@
+{
+ "surum": 1,
+ "konular": [
+  {
+   "id": "yuksek",
+   "ad": "Yüksekte çalışma",
+   "simge": "cevre"
+  },
+  {
+   "id": "kazi",
+   "ad": "Kazı, kalıp ve kapalı alan",
+   "simge": "kurtarma"
+  },
+  {
+   "id": "makine",
+   "ad": "Kaldırma ve iş makineleri",
+   "simge": "baret"
+  },
+  {
+   "id": "enerji",
+   "ad": "Elektrik ve yangın",
+   "simge": "simsek"
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım",
+   "simge": "kalp"
+  },
+  {
+   "id": "haklar",
+   "ad": "Haklar ve kurallar",
+   "simge": "kitap"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "yuksek_01",
+   "konu": "yuksek",
+   "soru": "Döşeme kenarında ilk tercih edilecek önlem hangisi?",
+   "dogru": "Korkuluk",
+   "yanlislar": [
+    "Emniyet kemeri",
+    "Uyarı levhası",
+    "Deneyimli işçi"
+   ],
+   "aciklama": "Korkuluk herkesi aynı anda korur ve kişinin dikkatine bağlı değildir. Kemer, toplu koruma kurulamıyorsa kullanılır.",
+   "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5"
+  },
+  {
+   "id": "yuksek_02",
+   "konu": "yuksek",
+   "soru": "Ana korkuluk çalışma yüzeyinden en az ne kadar yüksekte olmalı?",
+   "dogru": "1 metre",
+   "yanlislar": [
+    "50 santimetre",
+    "70 santimetre",
+    "85 santimetre"
+   ],
+   "aciklama": "Daha alçak korkuluk bel hizasının altında kalır ve düşmeyi önlemez.",
+   "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5"
+  },
+  {
+   "id": "yuksek_03",
+   "konu": "yuksek",
+   "soru": "Topuk levhası en az kaç santimetre yüksekte olmalı?",
+   "dogru": "15",
+   "yanlislar": [
+    "5",
+    "8",
+    "10"
+   ],
+   "aciklama": "Topuk levhası alet ve malzemenin aşağıdaki kişinin üstüne düşmesini önler.",
+   "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5"
+  },
+  {
+   "id": "yuksek_04",
+   "konu": "yuksek",
+   "soru": "Cephe iskelesi kullanılırken en az ne sıklıkla kontrol edilir?",
+   "dogru": "Haftada bir",
+   "yanlislar": [
+    "Ayda bir",
+    "Üç ayda bir",
+    "Yalnız ilk kurulduğunda"
+   ],
+   "aciklama": "İskele ayrıca ilk kullanımdan önce, değişiklikten ve sert rüzgârdan sonra da kontrol edilir.",
+   "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5"
+  },
+  {
+   "id": "yuksek_05",
+   "konu": "yuksek",
+   "soru": "Malzeme geçirmek için iskelenin duvar bağlantısını sökmek isteyen ustaya ne dersin?",
+   "dogru": "Sökme, iskele ekibini çağır",
+   "yanlislar": [
+    "Sök, akşama geri tak",
+    "Yalnız bir tanesini sök",
+    "Yerine tel bağla"
+   ],
+   "aciklama": "Duvar bağlantısı iskeleyi ayakta tutar. Değişikliği yalnız iskele ekibi yapar, ardından iskele yeniden kontrol edilir.",
+   "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5"
+  },
+  {
+   "id": "yuksek_06",
+   "konu": "yuksek",
+   "soru": "Seyyar merdiven çıkılan katı en az ne kadar geçmeli?",
+   "dogru": "Yaklaşık 1 metre",
+   "yanlislar": [
+    "10 santimetre",
+    "30 santimetre",
+    "Aynı hizada bitmeli"
+   ],
+   "aciklama": "Üstte tutunacak yer kalmazsa iniş ve çıkışta denge kaybolur.",
+   "kaynak": "OSHA taşınabilir merdiven bilgi kartı"
+  },
+  {
+   "id": "yuksek_07",
+   "konu": "yuksek",
+   "soru": "Dayama merdivenin ayağı 4 metrelik çalışma boyunda duvardan ne kadar açılır?",
+   "dogru": "1 metre",
+   "yanlislar": [
+    "20 santimetre",
+    "2 metre",
+    "3 metre"
+   ],
+   "aciklama": "Kural 4'e 1'dir. Daha dik duran merdiven geriye devrilir, daha yatık olan kayar.",
+   "kaynak": "OSHA taşınabilir merdiven bilgi kartı"
+  },
+  {
+   "id": "yuksek_08",
+   "konu": "yuksek",
+   "soru": "Merdivende \"üç nokta teması\" ne demektir?",
+   "dogru": "İki ayak bir el ya da iki el bir ayak temasta",
+   "yanlislar": [
+    "Merdiven üç ayrı yerden sağlam bağlı",
+    "Merdiveni aşağıdan üç kişi birlikte tutuyor",
+    "Her üç basamakta bir durup dinleniliyor"
+   ],
+   "aciklama": "Elinde malzemeyle çıkan kişi bu teması koruyamaz. Malzeme ayrıca çekilir.",
+   "kaynak": "OSHA taşınabilir merdiven bilgi kartı"
+  },
+  {
+   "id": "yuksek_09",
+   "konu": "yuksek",
+   "soru": "Emniyet kemeriyle düşüp asılı kalan işçi için doğrusu hangisi?",
+   "dogru": "Hemen kurtarmak",
+   "yanlislar": [
+    "Kemer tuttuğu için beklemek",
+    "Kıpırdamamasını söylemek",
+    "Halatı aşağıdan kesmek"
+   ],
+   "aciklama": "Hareketsiz asılı kalmak dakikalar içinde bayıltabilir. Kurtarma planı işe başlamadan hazır olmalıdır.",
+   "kaynak": "OSHA SHIB 03-24-2004, HSE RR708"
+  },
+  {
+   "id": "yuksek_10",
+   "konu": "yuksek",
+   "soru": "Bir düşüşü tutan emniyet kemeri ne yapılır?",
+   "dogru": "Kullanımdan çekilir",
+   "yanlislar": [
+    "Yıkanıp asılır",
+    "Ters çevrilip kullanılır",
+    "Yalnız hafif işçiye verilir"
+   ],
+   "aciklama": "Düşüşün yükü dikişleri ve halatı gözle görülmeyecek biçimde zayıflatabilir.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "kazi_01",
+   "konu": "kazi",
+   "soru": "Kendini tutamayan zeminde kazı yapılacak. Göçüğü ne önler?",
+   "dogru": "İksa ya da uygun şev",
+   "yanlislar": [
+    "Baret ve çelik burunlu bot",
+    "Kenara uyarı levhası",
+    "Daha hızlı kazmak"
+   ],
+   "aciklama": "Göçük saniyeler içinde olur. Koruma kazıyla birlikte ilerler, sonradan eklenmez.",
+   "kaynak": "ÇSGB yapı sektörü iş güvenliği el kitabı"
+  },
+  {
+   "id": "kazi_02",
+   "konu": "kazi",
+   "soru": "El kitabına göre şevsiz kazıda hangi derinlikten sonra yan yüzler desteklenir?",
+   "dogru": "1,5 metre",
+   "yanlislar": [
+    "3 metre",
+    "4 metre",
+    "5 metre"
+   ],
+   "aciklama": "Zemin kendini tutamıyorsa daha sığ kazıda da destek gerekir.",
+   "kaynak": "ÇSGB yapı sektörü iş güvenliği el kitabı"
+  },
+  {
+   "id": "kazi_03",
+   "konu": "kazi",
+   "soru": "Kazıdan çıkan toprak kenardan en az ne kadar uzağa konur?",
+   "dogru": "60 santimetre",
+   "yanlislar": [
+    "Tam kenara",
+    "10 santimetre",
+    "20 santimetre"
+   ],
+   "aciklama": "Kenardaki yığın hem duvara yük bindirir hem de kanala geri düşer. Zemin zayıfsa daha uzağa konur.",
+   "kaynak": "OSHA 1926.651 kazı kuralları"
+  },
+  {
+   "id": "kazi_04",
+   "konu": "kazi",
+   "soru": "Gece sağanak yağdı. Sabah kanala inmeden önce ne yapılır?",
+   "dogru": "Yetkili kişi kazıyı kontrol eder",
+   "yanlislar": [
+    "İşçiler çizmeyle iner",
+    "Su kendiliğinden çekilsin diye bir saat beklenir",
+    "İlk işçi inip bakar"
+   ],
+   "aciklama": "Su toprağın dayanımını azaltır. Kazı her gün iş başında ve koşul değişince kontrol edilir.",
+   "kaynak": "OSHA 1926.651 kazı kuralları"
+  },
+  {
+   "id": "kazi_05",
+   "konu": "kazi",
+   "soru": "Kanalda göçük oldu, işçi beline kadar gömülü. Hangisi yapılmaz?",
+   "dogru": "Desteksiz kanala atlamak",
+   "yanlislar": [
+    "Kenardaki yükü uzaklaştırmak",
+    "112'yi aramak",
+    "İşçiyle konuşmak"
+   ],
+   "aciklama": "İkinci göçük kurtarmaya inenleri de gömer. Önce kenar ve duvarlar güvene alınır.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "kazi_06",
+   "konu": "kazi",
+   "soru": "Kapalı alana girmeden önce ilk ölçülen hangisidir?",
+   "dogru": "Oksijen",
+   "yanlislar": [
+    "Sıcaklık",
+    "Nem",
+    "Gürültü"
+   ],
+   "aciklama": "Yanıcı gaz ölçerlerin çoğu yeterli oksijen olmadan doğru göstermez. Sıra oksijen, yanıcı gaz, zehirli gazdır.",
+   "kaynak": "OSHA 1910.146 ve 1915.12 kapalı alan kuralları"
+  },
+  {
+   "id": "kazi_07",
+   "konu": "kazi",
+   "soru": "Kapalı alanda oksijen oranı en az kaç olmalı?",
+   "dogru": "%19,5",
+   "yanlislar": [
+    "%12",
+    "%15",
+    "%17"
+   ],
+   "aciklama": "Bunun altı oksijen yetersizliğidir. %23,5'in üstü de yangını hızlandırdığı için tehlikelidir.",
+   "kaynak": "OSHA 1910.146 ve 1915.12 kapalı alan kuralları"
+  },
+  {
+   "id": "kazi_08",
+   "konu": "kazi",
+   "soru": "Rögarda bayılan arkadaşını gören işçi ne yapmalı?",
+   "dogru": "İçeri girmeden yardım çağırmalı",
+   "yanlislar": [
+    "Nefesini tutup inmeli",
+    "Ağzını ıslak bezle kapatıp inmeli",
+    "Beline ip bağlayıp hemen inmeli"
+   ],
+   "aciklama": "Aynı hava ikinci kişiyi de bayıltır. Kapalı alan kazalarında kurtarmaya giren kişi de sık sık hayatını kaybeder.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "kazi_09",
+   "konu": "kazi",
+   "soru": "Kapalı alanda çalışılırken dışarıda kim bulunur?",
+   "dogru": "Yalnız bu işle görevli gözcü",
+   "yanlislar": [
+    "O sırada boşta kalan herhangi biri",
+    "Kimse gerekmez",
+    "Alanın anahtarını tutan depo görevlisi"
+   ],
+   "aciklama": "Gözcü içeridekilerle bağı korur, kurtarma ekibini çağırır ve içeri girmez.",
+   "kaynak": "OSHA 1910.146 ve 1915.12 kapalı alan kuralları"
+  },
+  {
+   "id": "kazi_10",
+   "konu": "kazi",
+   "soru": "Kalıp iskelesi ne zaman kontrol edilir?",
+   "dogru": "Dökümden önce, dökümde ve sonrasında",
+   "yanlislar": [
+    "Yalnız kalıp ilk kurulduğunda, bir kez",
+    "Yalnız beton donunca",
+    "Bir dikme bükülünce"
+   ],
+   "aciklama": "Yük döküm sırasında değişir. Hasarlı dikme görülürse hemen güçlendirilir ya da döküm durur.",
+   "kaynak": "OSHA 1926.703 kalıp ve destek kuralları"
+  },
+  {
+   "id": "makine_01",
+   "konu": "makine",
+   "soru": "Asılı yükün altından ne zaman geçilebilir?",
+   "dogru": "Hiçbir zaman",
+   "yanlislar": [
+    "Yük hafifse",
+    "Baret takılıysa",
+    "Vinç duruyorsa"
+   ],
+   "aciklama": "Sapan, kanca ya da fren her an bozulabilir. Yükün altı ve geçiş yolu boş tutulur.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "makine_02",
+   "konu": "makine",
+   "soru": "Vinç operatörüne kaç kişi işaret verir?",
+   "dogru": "Bir",
+   "yanlislar": [
+    "İki",
+    "Üç",
+    "Yakındaki herkes"
+   ],
+   "aciklama": "Farklı işaretler operatörü yanıltır. \"Dur\" işareti bunun dışındadır, onu gören herkes verebilir.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "makine_03",
+   "konu": "makine",
+   "soru": "Kule vinçte rüzgâr sınırı nereden öğrenilir?",
+   "dogru": "Vincin kılavuzundan",
+   "yanlislar": [
+    "Operatörün hissinden",
+    "Bayrağın sallanmasından",
+    "Komşu şantiyeden"
+   ],
+   "aciklama": "Sınır vince ve yüke göre değişir. Geniş yüzeyli yük daha düşük rüzgârda savrulur.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "makine_04",
+   "konu": "makine",
+   "soru": "Etiketi okunmayan sapanla ne yapılır?",
+   "dogru": "Kullanımdan çekilir",
+   "yanlislar": [
+    "Hafif yükte kullanılır",
+    "Çift kat yapılır",
+    "Yeni etiket elle yazılır"
+   ],
+   "aciklama": "Taşıma kapasitesi bilinmeyen sapan güvenli değildir. Ortada bırakılmaz, imha edilir.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "makine_05",
+   "konu": "makine",
+   "soru": "Yük rüzgârda dönmeye başladı. İşçi elle tutmak istiyor. Ne dersin?",
+   "dogru": "Uzaklaş, yükü bırak",
+   "yanlislar": [
+    "İki kişi tutun",
+    "Eldiven tak, tut",
+    "Ucundan it"
+   ],
+   "aciklama": "Asılı yük insanı savurur ya da duvarla arasında ezer. Hareket operatörle durdurulur.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "makine_06",
+   "konu": "makine",
+   "soru": "Geri giden iş makinesinde manevracı gözden kayboldu. Operatör ne yapar?",
+   "dogru": "Hemen durur",
+   "yanlislar": [
+    "Yavaşlayıp sürdürür",
+    "Korna çalıp sürdürür",
+    "Aynadan bakıp sürdürür"
+   ],
+   "aciklama": "Manevracı görünmüyorsa makinenin arkasında olabilir.",
+   "kaynak": "OSHA Preventing Backovers, NIOSH"
+  },
+  {
+   "id": "makine_07",
+   "konu": "makine",
+   "soru": "Makinelerle yayaların çarpışmasını en iyi ne önler?",
+   "dogru": "Yollarını ayırmak",
+   "yanlislar": [
+    "Parlak yelek",
+    "Hız levhası",
+    "Korna çalmak"
+   ],
+   "aciklama": "Yelek kör noktadaki kişiyi göstermez. En güçlü önlem insanla makineyi aynı yere sokmamaktır.",
+   "kaynak": "OSHA Preventing Backovers, NIOSH"
+  },
+  {
+   "id": "makine_08",
+   "konu": "makine",
+   "soru": "Ekskavatör operatörüne bir şey söyleyeceksin. Nasıl yaklaşırsın?",
+   "dogru": "Göz teması kurup durmasını bekleyerek",
+   "yanlislar": [
+    "Arkadan sessizce dolaşarak",
+    "Kaldırılmış kolun altından hızla geçerek",
+    "Paletin yanından koşarak"
+   ],
+   "aciklama": "Makinenin arkası ve kolun dönüş alanı kör noktadır. Kepçe yere inmeden yaklaşılmaz.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "makine_09",
+   "konu": "makine",
+   "soru": "İş makinesi yaralının yanında duruyor. İlk iş hangisi?",
+   "dogru": "Motoru kapattırmak",
+   "yanlislar": [
+    "Makineyi ileri aldırmak",
+    "Yaralıyı çekmek",
+    "Kepçeyi kaldırtmak"
+   ],
+   "aciklama": "Makine kıpırdarsa yaralı ikinci kez ezilir. Motor kapanır, takoz konur, sonra yaklaşılır.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "makine_10",
+   "konu": "makine",
+   "soru": "Kule vinç yükseltildi. Yeniden çalışmadan önce ne gerekir?",
+   "dogru": "Yetkili kişinin kontrolü",
+   "yanlislar": [
+    "Operatörün onayı",
+    "Boşta bir tur dönmesi",
+    "Bir gün beklemek"
+   ],
+   "aciklama": "Yükseltme ve değişiklik vincin dengesini etkiler. Kontrol edilip belgelenmeden yük kaldırılmaz.",
+   "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği"
+  },
+  {
+   "id": "enerji_01",
+   "konu": "enerji",
+   "soru": "İşçi elektrik akımına kapılmış, kabloyu bırakamıyor. İlk iş nedir?",
+   "dogru": "Elektriği kesmek",
+   "yanlislar": [
+    "Kolundan çekmek",
+    "Üstüne su dökmek",
+    "Nabzına bakmak"
+   ],
+   "aciklama": "Akım sürerken dokunan kişi de çarpılır. Şalter indirilir ya da fiş güvenli yerden çekilir.",
+   "kaynak": "ERC / Resuscitation Council UK kılavuzları"
+  },
+  {
+   "id": "enerji_02",
+   "konu": "enerji",
+   "soru": "Panoda bakım yapılacak. Şalteri indirdikten sonra ne yapılır?",
+   "dogru": "Kilit ve etiket takılır",
+   "yanlislar": [
+    "Kapağı açık bırakılır",
+    "Yakındaki arkadaşa haber verilir",
+    "Hemen işe başlanır"
+   ],
+   "aciklama": "Başka biri şalteri bilmeden kaldırabilir. Kilidin anahtarı çalışan kişide kalır.",
+   "kaynak": "EN 50110-1 ve HSE güvenli enerji kesme kılavuzları"
+  },
+  {
+   "id": "enerji_03",
+   "konu": "enerji",
+   "soru": "Enerjinin kesildiği nasıl anlaşılır?",
+   "dogru": "Ölçerek",
+   "yanlislar": [
+    "Lambaya bakarak",
+    "Dinleyerek",
+    "Elin tersiyle dokunarak"
+   ],
+   "aciklama": "Ölçü aleti önce çalışan bir kaynakta denenir. Temassız kalem tek başına yeterli değildir.",
+   "kaynak": "EN 50110-1 ve HSE güvenli enerji kesme kılavuzları"
+  },
+  {
+   "id": "enerji_04",
+   "konu": "enerji",
+   "soru": "Kaçak akım rölesi sürekli atıyor. Ne yapılır?",
+   "dogru": "Arıza aranır",
+   "yanlislar": [
+    "Röle iptal edilir",
+    "Daha büyüğü takılır",
+    "Bantla sabitlenir"
+   ],
+   "aciklama": "Röle atıyorsa bir yerde kaçak vardır. İptal etmek son korumayı kaldırır.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "enerji_05",
+   "konu": "enerji",
+   "soru": "Uzatma kablosunun dışı soyulmuş. Doğrusu hangisi?",
+   "dogru": "Kullanımdan çekmek",
+   "yanlislar": [
+    "Bantlayıp kullanmak",
+    "Kuru yerde kullanmak",
+    "Eldivenle kullanmak"
+   ],
+   "aciklama": "Bant ıslaklığa ve sürtünmeye dayanmaz. Hasarlı kablo kesilip ayrılır, sağlamı verilir.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "enerji_06",
+   "konu": "enerji",
+   "soru": "Elektrik panosu yanıyor. Hangi söndürücü uygundur?",
+   "dogru": "Karbondioksitli",
+   "yanlislar": [
+    "Su",
+    "Köpük",
+    "Islak battaniye"
+   ],
+   "aciklama": "Su ve köpük akımı iletebilir. Olabiliyorsa önce enerji kesilir.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "enerji_07",
+   "konu": "enerji",
+   "soru": "Kaynak yapılacak yerin çevresinde yanıcı malzeme ne kadar uzağa alınır?",
+   "dogru": "En az 11 metre",
+   "yanlislar": [
+    "En az 1 metre",
+    "En az 3 metre",
+    "En az 5 metre"
+   ],
+   "aciklama": "Kıvılcımlar uzağa sıçrar ve boşluklardan alt kata düşer. Taşınamayan malzeme yanmaz örtüyle kapatılır.",
+   "kaynak": "OSHA 1926.352 ve NFPA 51B sıcak çalışma kuralları"
+  },
+  {
+   "id": "enerji_08",
+   "konu": "enerji",
+   "soru": "Kaynak bitti. Yangın gözcüsü ne yapar?",
+   "dogru": "En az 30-60 dakika daha bekler",
+   "yanlislar": [
+    "Kaynakçıyla birlikte hemen ayrılır",
+    "Beş dakika bekler",
+    "Söndürücüyü depoya götürür"
+   ],
+   "aciklama": "Kıvılcım talaş ve yalıtımın içinde gizlice yanabilir. OSHA 30, NFPA 51B 60 dakika ister.",
+   "kaynak": "OSHA 1926.352 ve NFPA 51B sıcak çalışma kuralları"
+  },
+  {
+   "id": "enerji_09",
+   "konu": "enerji",
+   "soru": "Yangın tüpünü kullanırken nereye sıkılır?",
+   "dogru": "Alevin dibine",
+   "yanlislar": [
+    "Alevin ucuna",
+    "Dumana",
+    "Tavana"
+   ],
+   "aciklama": "Yanan madde söndürülmeden alev geri gelir. Arkanda her zaman açık bir çıkış bırak.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "enerji_10",
+   "konu": "enerji",
+   "soru": "Vinç ya da mikser havai hatta değdi, operatör kabinde. Ne yapmalı?",
+   "dogru": "İçeride kalıp hattın kesilmesini beklemeli",
+   "yanlislar": [
+    "Merdivenden normal biçimde inmeli",
+    "Bir eli makinede yere basmalı",
+    "Dışarıdan biri elini uzatmalı"
+   ],
+   "aciklama": "Yere ve makineye aynı anda dokunan kişiden akım geçer. Yangın gibi bir zorunluluk yoksa kabinden çıkılmaz.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "ilkyardim_01",
+   "konu": "ilkyardim",
+   "soru": "Yüksekten düşen işçi sırtının ağrıdığını söylüyor. Ne yaparsın?",
+   "dogru": "Kıpırdatmam, başını sabit tutarım",
+   "yanlislar": [
+    "Oturtup su veririm",
+    "Ayağa kaldırıp denerim",
+    "Kucaklayıp araca taşırım"
+   ],
+   "aciklama": "Omurga yaralanmasında hareket felce yol açabilir. Yangın gibi yeni bir tehlike yoksa yerinde tutulur.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "ilkyardim_02",
+   "konu": "ilkyardim",
+   "soru": "Bacaktan fışkırır gibi kan geliyor. İlk iş nedir?",
+   "dogru": "Üstüne sıkıca bastırmak",
+   "yanlislar": [
+    "Yarayı yıkamak",
+    "Buz koymak",
+    "Pamuk sarmak"
+   ],
+   "aciklama": "Doğrudan baskı kanamayı en hızlı azaltan yoldur. Durmuyorsa eğitimli kişi turnike uygular.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "ilkyardim_03",
+   "konu": "ilkyardim",
+   "soru": "Yetişkinde kalp masajı hangi hızda yapılır?",
+   "dogru": "Dakikada 100-120",
+   "yanlislar": [
+    "Dakikada 40-60",
+    "Dakikada 60-80",
+    "Dakikada 140-160"
+   ],
+   "aciklama": "Bası 5-6 cm derinlikte yapılır, her basıdan sonra göğsün geri kalkmasına izin verilir.",
+   "kaynak": "ERC / Resuscitation Council UK kılavuzları"
+  },
+  {
+   "id": "ilkyardim_04",
+   "konu": "ilkyardim",
+   "soru": "OED şok vermeden önce ne söylersin?",
+   "dogru": "\"Kimse dokunmasın\"",
+   "yanlislar": [
+    "\"Bacaklarını tutun\"",
+    "\"Üstüne su dökün\"",
+    "\"Masaja devam\""
+   ],
+   "aciklama": "Şok sırasında dokunan kişi de çarpılabilir. Şoktan hemen sonra masaja dönülür.",
+   "kaynak": "ERC / Resuscitation Council UK kılavuzları"
+  },
+  {
+   "id": "ilkyardim_05",
+   "konu": "ilkyardim",
+   "soru": "Sıcakta çalışan işçi saçmalıyor, vücudu çok sıcak. Bu neyi gösterir?",
+   "dogru": "Sıcak çarpmasını",
+   "yanlislar": [
+    "Basit yorgunluğu",
+    "Soğuk algınlığını",
+    "Açlığı"
+   ],
+   "aciklama": "Sıcakta bilinç bulanıklığı acildir. 112 aranır ve beklemeden soğutmaya başlanır.",
+   "kaynak": "NIOSH/CDC sıcak hastalıkları ilk yardımı"
+  },
+  {
+   "id": "ilkyardim_06",
+   "konu": "ilkyardim",
+   "soru": "Sıcak çarpmasında en etkili ilk yardım hangisi?",
+   "dogru": "Soğuk suyla hızla soğutmak",
+   "yanlislar": [
+    "Ateş düşürücü vermek",
+    "Tuz tableti vermek",
+    "Örtüp terletmek"
+   ],
+   "aciklama": "Ateş düşürücü ilaç işe yaramaz. Bilinci bulanık kişiye ağızdan bir şey verilmez.",
+   "kaynak": "MedlinePlus, sıcak acilleri"
+  },
+  {
+   "id": "ilkyardim_07",
+   "konu": "ilkyardim",
+   "soru": "Göze taze beton sıçradı. Ne yapılır?",
+   "dogru": "Hemen bol suyla yıkanır",
+   "yanlislar": [
+    "Bezle silinir",
+    "Sirkeyle yıkanır",
+    "Göz bantlanıp beklenir"
+   ],
+   "aciklama": "Islak çimento güçlü bir bazdır. Yıkama uzun sürer ve kesilmeden sağlık ekibine teslim edilir.",
+   "kaynak": "Çimento güvenlik bilgi formları"
+  },
+  {
+   "id": "ilkyardim_08",
+   "konu": "ilkyardim",
+   "soru": "Avuca demir çubuk saplandı ve hâlâ içeride. Ne yaparsın?",
+   "dogru": "Çıkarmam, sabitlerim",
+   "yanlislar": [
+    "Hızla çekerim",
+    "Ucundan oynatırım",
+    "Daha içeri iterim"
+   ],
+   "aciklama": "Saplanan cisim damarı tıkıyor olabilir. Çıkarılırsa ağır kanama başlar.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "ilkyardim_09",
+   "konu": "ilkyardim",
+   "soru": "Asılı kalan işçi yere indirildi. Nasıl yatırılır?",
+   "dogru": "Düz yatırılır",
+   "yanlislar": [
+    "Çömeltilir",
+    "Ayakta tutulur",
+    "Oturtulup beklenir"
+   ],
+   "aciklama": "Olağan ilk yardım uygulanır. Bilinci kapalı ama soluyorsa yan yatırılır.",
+   "kaynak": "OSHA SHIB 03-24-2004, HSE RR708"
+  },
+  {
+   "id": "ilkyardim_10",
+   "konu": "ilkyardim",
+   "soru": "Parmağı kopan işçinin parmağı nasıl taşınır?",
+   "dogru": "Temiz beze sarılı, poşette, buz üstünde",
+   "yanlislar": [
+    "Doğrudan buzun içinde",
+    "Alkol dolu kavanozda",
+    "Suyun içinde"
+   ],
+   "aciklama": "Buza ya da sıvıya doğrudan değen doku zarar görür ve dikilme şansı azalır.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "haklar_01",
+   "konu": "haklar",
+   "soru": "İşveren iş kazasını SGK'ya kaç gün içinde bildirir?",
+   "dogru": "Üç iş günü",
+   "yanlislar": [
+    "On iş günü",
+    "Bir ay",
+    "Yıl sonunda"
+   ],
+   "aciklama": "Kolluğa ise hemen haber verilir. Geç bildirim para cezası doğurur.",
+   "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu"
+  },
+  {
+   "id": "haklar_02",
+   "konu": "haklar",
+   "soru": "Ciddi ve yakın tehlike var, önlem alınmıyor. İşçinin hangi hakkı vardır?",
+   "dogru": "Çalışmaktan kaçınmak",
+   "yanlislar": [
+    "Yalnız dilekçe vermek",
+    "Daha hızlı çalışmak",
+    "Yalnız işten ayrılmak"
+   ],
+   "aciklama": "Önce kurula ya da işverene başvurulur. Tehlike önlenemeyecek kadar yakınsa işçi doğrudan güvenli yere gider.",
+   "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 13"
+  },
+  {
+   "id": "haklar_03",
+   "konu": "haklar",
+   "soru": "Çok tehlikeli sınıfta temel İSG eğitimi en az kaç ders saatidir?",
+   "dogru": "16",
+   "yanlislar": [
+    "4",
+    "8",
+    "12"
+   ],
+   "aciklama": "İnşaat bu sınıftadır. 8 saat az tehlikeli, 12 saat tehlikeli sınıf içindir.",
+   "kaynak": "Çalışanların İSG Eğitimleri Yönetmeliği, 2 Nisan 2026"
+  },
+  {
+   "id": "haklar_04",
+   "konu": "haklar",
+   "soru": "Çok tehlikeli sınıfta temel eğitim ne sıklıkla yenilenir?",
+   "dogru": "Yılda bir",
+   "yanlislar": [
+    "İki yılda bir",
+    "Üç yılda bir",
+    "Beş yılda bir"
+   ],
+   "aciklama": "Kaza geçiren ya da uzun süre ayrı kalan çalışana dönüşünde de bilgi yenileme yapılır.",
+   "kaynak": "Çalışanların İSG Eğitimleri Yönetmeliği, 2 Nisan 2026"
+  },
+  {
+   "id": "haklar_05",
+   "konu": "haklar",
+   "soru": "Kimse yaralanmadı ama vinçten blok düştü. Ne yapılır?",
+   "dogru": "Yazılır ve nedeni araştırılır",
+   "yanlislar": [
+    "Yaralı yoksa kapatılır",
+    "Yalnız operatör uyarılır",
+    "Ay sonuna bırakılır"
+   ],
+   "aciklama": "Ramak kala olay bir sonraki kazanın habercisidir. Kanun bu olayların da incelenip raporlanmasını ister.",
+   "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 14"
+  },
+  {
+   "id": "haklar_06",
+   "konu": "haklar",
+   "soru": "Önlemlerin doğru sırası hangisi?",
+   "dogru": "Kaynağında yok et, toplu koru, kişisel donanım ver",
+   "yanlislar": [
+    "Donanım ver, uyar, yok et",
+    "Levha as, eğit, baret dağıt",
+    "Baret dağıt, sigortala, ceza yaz"
+   ],
+   "aciklama": "Kişisel donanım son basamaktır, çünkü tehlikeyi ortadan kaldırmaz.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "haklar_07",
+   "konu": "haklar",
+   "soru": "Kişisel koruyucu donanımın parasını kim öder?",
+   "dogru": "İşveren",
+   "yanlislar": [
+    "İşçi",
+    "Yarı yarıya",
+    "Sendika"
+   ],
+   "aciklama": "Donanım ücretsiz verilir. İşçi onu doğru kullanmak ve arızasını bildirmekle yükümlüdür.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  },
+  {
+   "id": "haklar_08",
+   "konu": "haklar",
+   "soru": "Günlük gürültü 85 dB(A)'ya ulaştı. Kulak koruyucu için kural nedir?",
+   "dogru": "Kullanmak zorunludur",
+   "yanlislar": [
+    "İsteğe bağlıdır",
+    "Yalnız gece gerekir",
+    "Gerekmez"
+   ],
+   "aciklama": "80 dB(A)'da işveren koruyucuyu hazır bulundurur. 87 dB(A) maruziyet sınırıdır.",
+   "kaynak": "Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik"
+  },
+  {
+   "id": "haklar_09",
+   "konu": "haklar",
+   "soru": "Çok tehlikeli işyerinde her kaç çalışan için bir ilkyardımcı gerekir?",
+   "dogru": "10",
+   "yanlislar": [
+    "25",
+    "50",
+    "100"
+   ],
+   "aciklama": "Tehlikeli işyerinde sayı 15, az tehlikelide 20'dir. İlkyardımcının geçerli belgesi olmalıdır.",
+   "kaynak": "İlkyardım Yönetmeliği"
+  },
+  {
+   "id": "haklar_10",
+   "konu": "haklar",
+   "soru": "Ölümlü kazadan sonra olay yeriyle ilgili doğrusu hangisi?",
+   "dogru": "Kurtarma dışında dokunulmaz",
+   "yanlislar": [
+    "Hemen temizlenir",
+    "Makine kaldırılıp iş sürer",
+    "Yalnız fotoğraf çekilip toplanır"
+   ],
+   "aciklama": "İnceleme gerçek nedeni ancak bozulmamış yerde bulur. Yeni tehlike yaratan şey varsa yetkililerle birlikte giderilir.",
+   "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı"
+  }
+ ]
+}

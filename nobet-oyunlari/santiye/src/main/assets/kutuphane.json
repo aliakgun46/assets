@@ -1,0 +1,715 @@
+{
+ "surum": 1,
+ "bolumler": [
+  {
+   "id": "acil",
+   "ad": "Acil durumlar",
+   "simge": "cevre",
+   "maddeler": [
+    {
+     "id": "gocuk",
+     "baslik": "Kazı göçmesi",
+     "ozet": "Kanalda gömülen ya da sıkışan işçi",
+     "vakalar": [
+      "kazi_gocmesi"
+     ],
+     "kaynak": "OSHA 1926.651 kazı kuralları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Kazıyı ve yakındaki makineleri durdur",
+        "Kenardakileri ve kenardaki yükü uzaklaştır",
+        "112'yi ara, gömülü kişi olduğunu söyle",
+        "İşçiyle konuş, yüzünü ve göğsünü açık tut",
+        "Kanalı destekleyip ekibi bekle",
+        "Eksik kişi var mı say"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Desteksiz kanala inme",
+        "Gömülü kişiyi çekme",
+        "Kişinin yanında makineyle kazma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "gaz",
+     "baslik": "Kapalı alanda bayılma",
+     "ozet": "Rögar, depo ya da kuyuda yanıtsız işçi",
+     "vakalar": [
+      "kapali_alan_gaz"
+     ],
+     "kaynak": "OSHA 1910.146 ve 1915.12 kapalı alan kuralları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Kimseyi içeri sokma",
+        "112'yi ara, kapalı alan olduğunu söyle",
+        "Dışarıdan ölç: oksijen, yanıcı gaz, zehirli gaz",
+        "Temiz hava bas",
+        "Halat ya da vinçle dışarıdan çek",
+        "Çıkınca solunumuna bak, gerekiyorsa kalp masajına başla"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Nefesini tutup inme",
+        "Toz maskesine güvenme",
+        "Alana saf oksijen verme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "yangin",
+     "baslik": "Kaynak kıvılcımından yangın",
+     "ozet": "Küçük başlayan malzeme yangını",
+     "vakalar": [
+      "kaynak_yangini"
+     ],
+     "kaynak": "OSHA 1926.352 ve NFPA 51B sıcak çalışma kuralları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Haber ver, alarmı çalıştır",
+        "Elektriği ve gaz vanalarını kapat",
+        "Yangın küçükse, çıkış arkandayken söndür",
+        "Büyüyorsa bırak ve çık",
+        "Toplanma yerinde say",
+        "Söndükten sonra yeniden alevlenmeye karşı gözle"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Dumanın içine girme",
+        "Elektrikli yangına su sıkma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "iskele",
+     "baslik": "İskele çökmesi",
+     "ozet": "Altta kalan ya da düşen işçi",
+     "vakalar": [
+      "iskele_cokmesi"
+     ],
+     "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Cephedeki işi durdur, ayakta kalan bölümün altını boşalt",
+        "112'yi ara, sıkışma varsa söyle",
+        "İşçiyi kıpırdatma, başını sabit tut",
+        "Kanamaya bastır, üstünü ört",
+        "Yığın altında başka biri var mı say",
+        "Bütün iskeleleri kontrole kadar kapat"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Yığından boru çekme",
+        "Eğik iskeleye çıkma",
+        "İşçiyi ayağa kaldırma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "vinc",
+     "baslik": "Vinçte sallanan yük",
+     "ozet": "Rüzgârda savrulan ya da kayan yük",
+     "vakalar": [
+      "vinc_yuk"
+     ],
+     "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Yükün altını ve salınım yolunu boşalt",
+        "İşareti tek kişiye bırak",
+        "Operatöre \"dur\" de",
+        "Rüzgârı ölç, vincin kılavuzuyla karşılaştır",
+        "Salınım azalınca boş alana yavaş indir",
+        "Sapanları ayır, olayı yaz"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Yükü elle tutma",
+        "İnsanların üstünden geçirme",
+        "Kontrolsüz yeniden kaldırma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "elektrik",
+     "baslik": "Elektrik çarpması",
+     "ozet": "Akıma kapılan ya da yanıtsız işçi",
+     "vakalar": [
+      "elektrik_carpmasi"
+     ],
+     "kaynak": "ERC / Resuscitation Council UK kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Kimseyi dokundurma",
+        "Elektriği kaynağından kes",
+        "112'yi ara, hoparlörü aç",
+        "Yanıt ve solunuma bak",
+        "Solumuyorsa 30 bası 2 soluk uygula",
+        "OED gelince hemen kullan",
+        "Panoyu kilitle ve etiketle"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "İyi görünse bile hastanede kontrol edilmelidir. Kalp ritmi sonradan bozulabilir"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Akım varken dokunma",
+        "Tahtaya ya da eldivene güvenme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "kalip",
+     "baslik": "Kalıp açılması",
+     "ozet": "Dökümde sarkan ya da çöken kalıp",
+     "vakalar": [
+      "kalip_acilmasi"
+     ],
+     "kaynak": "OSHA 1926.703 kalıp ve destek kuralları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Pompayı durdur",
+        "Altı boşalt",
+        "Üsttekileri sağlam taraftan indir",
+        "Geniş alanı kapat ve say",
+        "Göze beton kaçtıysa kesintisiz yıka",
+        "Proje sorumlusunu çağır, uzaktan izle"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Altına girip dikme koyma",
+        "Dökümü bitirmeye çalışma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "asili",
+     "baslik": "Kemerle asılı kalma",
+     "ozet": "Düşüşü tutulmuş ama yerde olmayan işçi",
+     "vakalar": [
+      "cati_kenari"
+     ],
+     "kaynak": "OSHA SHIB 03-24-2004, HSE RR708",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Kemersiz kişileri kenardan çek, altı boşalt",
+        "Konuş, bacaklarını oynatmasını iste",
+        "112'yi ara",
+        "Yedek halat bağla",
+        "Platformla altından destekle ve indir",
+        "Düz yatır, bilinç ve solunumunu izle"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Halatı kesme",
+        "Elle yukarı çekmeye çalışma",
+        "Kemer tutuyor diye bekleme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "carpma",
+     "baslik": "İş makinesi çarpması",
+     "ozet": "Makine altında ya da yanında yaralı",
+     "vakalar": [
+      "is_makinesi_yaya"
+     ],
+     "kaynak": "OSHA Preventing Backovers, NIOSH",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Operatörle göz teması kur, motoru kapattır",
+        "Takoz koy, trafiği kes",
+        "Ağır kanamaya bastır",
+        "112'yi ara, ezilme olduğunu söyle",
+        "Başını sabit tut, üstünü ört",
+        "Operatörü yalnız bırakma"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Makineyi kıpırdatma",
+        "Yaralıyı kamyonetle götürme",
+        "Ağızdan bir şey verme"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "sicak",
+     "baslik": "Sıcak çarpması",
+     "ozet": "Sıcakta bilinci bulanan işçi",
+     "vakalar": [
+      "sicak_carpmasi"
+     ],
+     "kaynak": "NIOSH/CDC sıcak hastalıkları ilk yardımı. MedlinePlus, sıcak acilleri",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "112'yi ara",
+        "Gölgeye al, fazla giysisini çıkar",
+        "Bütün vücudunu soğuk suyla ıslat, yelpazele",
+        "Boyun, koltuk altı ve kasığa buz koy",
+        "Yanından ayrılma, bilincini izle",
+        "Ekibin geri kalanını da gölgeye al"
+       ],
+       "tur": "SIRALI"
+      },
+      {
+       "ad": "Yapma",
+       "satirlar": [
+        "Bilinci bulanıkken su içirme",
+        "Ateş düşürücü ya da tuz tableti verme",
+        "Dinlensin diye yalnız bırakma"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kontrol",
+   "ad": "Kontrol listeleri",
+   "simge": "tamam",
+   "maddeler": [
+    {
+     "id": "k_iskele",
+     "baslik": "İskeleye çıkmadan",
+     "ozet": "İlk kullanımda, haftada bir ve değişiklikten sonra",
+     "vakalar": [
+      "iskele_cokmesi"
+     ],
+     "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "Ayaklar sağlam zeminde ve taban levhasında",
+        "Duvar bağlantıları tamam",
+        "Çalışma katı boşluksuz ve sabit",
+        "Korkuluk, ara korkuluk ve topuk levhası yerinde",
+        "Güvenli çıkış merdiveni var",
+        "Yetkili kişinin kontrol etiketi güncel"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Bağlantı parçasını yalnız iskele ekibi söker"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "k_kazi",
+     "baslik": "Kanala inmeden",
+     "ozet": "Her gün iş başında ve yağmurdan sonra",
+     "vakalar": [
+      "kazi_gocmesi"
+     ],
+     "kaynak": "OSHA 1926.651 kazı kuralları. ÇSGB yapı sektörü iş güvenliği el kitabı",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "İksa ya da şev zemine uygun",
+        "Toprak yığını kenardan en az 60 cm uzakta",
+        "Kenarda çatlak, duvarda su sızıntısı yok",
+        "Yakında inip çıkacak merdiven var",
+        "Gaz, elektrik ve su hatları belirlenmiş",
+        "Makineler kenardan uzakta"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Koşul değişirse herkes çıkar, kazı yeniden kontrol edilir"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "k_kapali",
+     "baslik": "Kapalı alana girmeden",
+     "ozet": "Giriş izni olmadan kimse inmez",
+     "vakalar": [
+      "kapali_alan_gaz"
+     ],
+     "kaynak": "OSHA 1910.146 ve 1915.12 kapalı alan kuralları",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "Yazılı giriş izni verilmiş",
+        "Oksijen, yanıcı gaz ve zehirli gaz bu sırayla ölçülmüş",
+        "Havalandırma çalışıyor, ölçüm sürüyor",
+        "Dışarıda yalnız bu işe bakan gözcü var",
+        "Dışarıdan çekmeye yarayan halat ve düzenek hazır"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "k_sicak",
+     "baslik": "Kaynak ve kesmeden önce",
+     "ozet": "Sıcak çalışma izni",
+     "vakalar": [
+      "kaynak_yangini"
+     ],
+     "kaynak": "OSHA 1926.352 ve NFPA 51B sıcak çalışma kuralları",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "Yanıcı malzeme en az 11 metre uzakta ya da örtülü",
+        "Alt kattaki boşluklar kapalı",
+        "Söndürücü elinin altında",
+        "Yangın gözcüsü görevde",
+        "Tüpler dik ve bağlı"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Gözcü iş bitince de en az 30-60 dakika bekler"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "k_kaldirma",
+     "baslik": "Yük kaldırmadan",
+     "ozet": "Her kaldırmada bağlayan ve işaret veren bakar",
+     "vakalar": [
+      "vinc_yuk"
+     ],
+     "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "Yükün ağırlığı biliniyor",
+        "Sapan sağlam, etiketi okunuyor",
+        "Yük dengeli bağlanmış",
+        "Rüzgâr kılavuzdaki sınırın altında",
+        "Tek işaretçi belli, telsiz çalışıyor",
+        "Yükün yolu ve altı boş"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "k_elektrik",
+     "baslik": "Enerjiyi güvenle kesme",
+     "ozet": "Bakım ve onarımdan önce",
+     "vakalar": [
+      "elektrik_carpmasi"
+     ],
+     "kaynak": "EN 50110-1 ve HSE güvenli enerji kesme kılavuzları",
+     "bloklar": [
+      {
+       "ad": "Adımlar",
+       "satirlar": [
+        "Şalteri indir, fişi çek",
+        "Kilitle, anahtarı yanına al",
+        "Adını yazıp etiketle",
+        "Ölçü aletini çalışan kaynakta dene",
+        "Gerilim olmadığını ölç",
+        "Aleti yeniden dene, sonra işe başla"
+       ],
+       "tur": "SIRALI"
+      }
+     ]
+    },
+    {
+     "id": "k_dokum",
+     "baslik": "Beton dökmeden",
+     "ozet": "Kalıp iskelesi kontrolü",
+     "vakalar": [
+      "kalip_acilmasi"
+     ],
+     "kaynak": "OSHA 1926.703 kalıp ve destek kuralları",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "Dikme aralığı projeye uygun",
+        "Bükük, paslı ya da ekli dikme yok",
+        "Dikme tabanları sağlam zeminde",
+        "Kalıbın altı boş ve kapalı",
+        "Göz yıkama şişesi hazır"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Döküm boyunca kalıp dışarıdan izlenir"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "k_trafik",
+     "baslik": "Makine ve yaya yolu",
+     "ozet": "Her sabah saha turunda",
+     "vakalar": [
+      "is_makinesi_yaya"
+     ],
+     "kaynak": "OSHA Preventing Backovers, NIOSH",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "Yaya yolu ayrı ve açık",
+        "Geri uyarısı ve kamera çalışıyor",
+        "Manevracı görevlendirilmiş",
+        "Makinelerin geri gitmesi en aza indirilmiş",
+        "Dönüş alanı kapatılmış"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "k_sicakplan",
+     "baslik": "Sıcak günde çalışma",
+     "ozet": "Su, gölge, dinlenme",
+     "vakalar": [
+      "sicak_carpmasi"
+     ],
+     "kaynak": "NIOSH/CDC sıcak hastalıkları ilk yardımı",
+     "bloklar": [
+      {
+       "ad": "Kontrol et",
+       "satirlar": [
+        "Soğuk su yakında ve yeterli",
+        "Gölgede mola saatleri belli",
+        "Ağır iş serin saatlere alınmış",
+        "Yeni işçinin süresi kademeli artıyor",
+        "İşçiler ikişerli çalışıyor"
+       ],
+       "tur": "LISTE"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Vücudun sıcağa alışması bir iki hafta sürer"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "olcu",
+   "ad": "Ölçüler ve haklar",
+   "simge": "kitap",
+   "maddeler": [
+    {
+     "id": "o_olcu",
+     "baslik": "Akılda tutulacak ölçüler",
+     "ozet": "Sahada en çok sorulan sayılar",
+     "vakalar": [
+      "iskele_cokmesi",
+      "cati_kenari",
+      "kazi_gocmesi",
+      "kapali_alan_gaz"
+     ],
+     "kaynak": "ÇSGB yapı işlerinde yüksekte çalışma rehberi, Yapı İşlerinde İSG Yönetmeliği Ek-5; OSHA 1926.651 kazı kuralları; ÇSGB yapı sektörü iş güvenliği el kitabı; OSHA 1910.146 ve 1915.12 kapalı alan kuralları; OSHA taşınabilir merdiven bilgi kartı",
+     "bloklar": [
+      {
+       "ad": "Ölçüler",
+       "satirlar": [
+        "Ana korkuluk|En az 1 m",
+        "Topuk levhası|En az 15 cm",
+        "Korkuluk araları|En çok 47 cm",
+        "Merdiven eğimi|4'e 1",
+        "Merdiven payı|Kattan 1 m yukarı",
+        "Kazı toprağı|Kenardan en az 60 cm",
+        "Kapalı alanda oksijen|%19,5 - %23,5"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Bir bölümü yabancı kaynaklıdır. Sahanda projeyi ve yürürlükteki yönetmeliği esas al"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "o_gurultu",
+     "baslik": "Gürültü sınırları",
+     "ozet": "Günlük maruziyet değerleri",
+     "vakalar": [
+      "kalip_acilmasi"
+     ],
+     "kaynak": "Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik",
+     "bloklar": [
+      {
+       "ad": "Ne gerekir",
+       "satirlar": [
+        "80 dB(A)|Kulak koruyucu hazır bulundurulur",
+        "85 dB(A)|Kulak koruyucu kullanmak zorunlu",
+        "87 dB(A)|Aşılamayacak sınır"
+       ],
+       "tur": "TABLO"
+      }
+     ]
+    },
+    {
+     "id": "o_bildirim",
+     "baslik": "Kazadan sonra kim, ne zaman?",
+     "ozet": "Bildirim ve kayıt",
+     "vakalar": [
+      "kazi_gocmesi",
+      "vinc_yuk"
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 14",
+     "bloklar": [
+      {
+       "ad": "Bildirim",
+       "satirlar": [
+        "112|Hemen",
+        "Kolluk|Hemen",
+        "SGK|3 iş günü içinde",
+        "Ramak kala|İncelenir ve yazılır"
+       ],
+       "tur": "TABLO"
+      },
+      {
+       "ad": "Dikkat",
+       "satirlar": [
+        "Olay yeri kurtarma dışında değiştirilmez"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "o_hak",
+     "baslik": "Çalışanın hakları",
+     "ozet": "Tehlike varsa durabilirsin",
+     "vakalar": [
+      "cati_kenari"
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu. Çalışanların İSG Eğitimleri Yönetmeliği, 2 Nisan 2026. İlkyardım Yönetmeliği",
+     "bloklar": [
+      {
+       "ad": "Bil",
+       "satirlar": [
+        "Ciddi ve yakın tehlikede çalışmaktan kaçınma hakkın var",
+        "Koruyucu donanım ücretsizdir",
+        "Temel eğitim çok tehlikeli sınıfta en az 16 ders saati, yılda bir",
+        "Her 10 çalışana bir ilkyardımcı gerekir"
+       ],
+       "tur": "LISTE"
+      }
+     ]
+    },
+    {
+     "id": "o_sira",
+     "baslik": "Önlem sırası",
+     "ozet": "Önce tehlikeyi kaldır, en son donanım ver",
+     "vakalar": [
+      "is_makinesi_yaya",
+      "cati_kenari"
+     ],
+     "kaynak": "Genel iş güvenliği bilgisi. Güncel mevzuatla karşılaştırılmadı",
+     "bloklar": [
+      {
+       "ad": "Sıra",
+       "satirlar": [
+        "Tehlikeyi yok et",
+        "Daha az tehlikelisiyle değiştir",
+        "Mühendislik önlemi al: korkuluk, iksa, havalandırma",
+        "İşi düzenle: izin, eğitim, gözcü",
+        "Kişisel koruyucu donanım ver"
+       ],
+       "tur": "SIRALI"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

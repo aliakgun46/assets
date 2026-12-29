@@ -76,6 +76,25 @@ class IcerikTest {
         g.forEach { (id, s) -> s.kareler.values.first().bolgeler.forEach { (b, r) -> assertTrue("$id $b", r[2] - r[0] >= 48 && r[3] - r[1] >= 48) } }
     }
 
+    @Test fun `kutuphane gecerli ve her vakaya baglanir`() {
+        val k = com.nobet.veri.kutuphaneCoz(File("src/main/assets/kutuphane.json").readText())
+        assertNotNull("kutuphane.json okunamadı ya da hatalı", k)
+        val vakaIdleri = vakalar.map { it.id }.toSet()
+        assertEquals(vakaIdleri, k!!.maddeler.flatMap { it.vakalar }.toSet())
+        assertEquals("her vakanın bir acil durum kartı var", vakaIdleri, k.bolumler.first { it.id == "acil" }.maddeler.flatMap { it.vakalar }.toSet())
+        assertTrue(k.bolumler.all { com.nobet.arayuz.simgeVar(it.simge) })
+    }
+
+    @Test fun `soru bankasi tam ve gecerli`() {
+        val b = com.nobet.veri.soruBankasiCoz(File("src/main/assets/sorular.json").readText())
+        assertNotNull("sorular.json okunamadı ya da hatalı", b)
+        assertEquals(60, b!!.sorular.size)
+        b.konular.forEach { k -> assertEquals(k.id, 10, b.sorular.count { it.konu == k.id }); assertTrue(k.simge, com.nobet.arayuz.simgeVar(k.simge)) }
+        // Doğru şık uzunluğundan anlaşılmasın.
+        val enUzun = b.sorular.count { s -> s.dogru.length > s.yanlislar.maxOf { it.length } }
+        assertTrue("$enUzun soruda doğru şık en uzun", enUzun <= 21)
+    }
+
     @Test fun `bozuk dosya cokertmez`() {
         assertTrue(vakaCoz("x", "{bozuk") is VakaGirdisi.Bozuk)
         assertTrue(vakaCoz("x", "{}") is VakaGirdisi.Bozuk)

@@ -58,9 +58,6 @@ class EkranTest {
 
     @Test fun `vaka bastan sona oynanir`() {
         r.onNodeWithText("Anladım").performClick(); cek("ana")
-        // Soru bankası ve kütüphane bu sürümde yok; boş kutu ya da ulaşılamaz rozet görünmemeli.
-        r.onNodeWithText("Soru bankası").assertDoesNotExist(); r.onNodeWithText("Kütüphane").assertDoesNotExist()
-        r.runOnUiThread { vm.gelisimAc() }; r.waitForIdle(); r.onNodeWithText("Çalışkan").assertDoesNotExist(); r.runOnUiThread { vm.anaya() }
         val v = vm.vakaBul("kazi_gocmesi")!!
         r.runOnUiThread { vm.vakaAc(v) }; cek("brifing"); r.onNodeWithText("Etkilenen").assertExists()
         r.runOnUiThread { vm.zorluk = Zorluk.KOLAY; vm.yolaCik(v, v.malzemeler.filter { it.onerilen }.map { it.id }.toSet()) }; cek("yol")
@@ -80,5 +77,45 @@ class EkranTest {
         r.onNodeWithText("Anladım").performClick(); cek("kucuk-ana")
         val v = vm.vakaBul("kaynak_yangini")!!
         r.runOnUiThread { vm.zorluk = Zorluk.KOLAY; vm.yolaCik(v, emptySet()); vm.ulastin() }; cek("kucuk-oyun")
+    }
+
+    @Test fun `soru bankasi turu`() {
+        r.onNodeWithText("Anladım").performClick()
+        r.onNodeWithText("Soru bankası").performScrollTo(); cek("20-ana-soru")
+        r.onNodeWithText("Soru bankası").performClick(); cek("21-sorular")
+        r.onNodeWithText("Yüksekte çalışma").performClick(); cek("22-soru")
+        repeat(10) { n ->
+            val s = vm.tur!!.simdiki
+            r.onNodeWithText(if (n < 2) s.soru.yanlislar[0] else s.soru.dogru).performScrollTo().performClick()
+            r.onNodeWithText(s.soru.aciklama).assertExists()
+            if (n == 0) cek("23-yanlis"); if (n == 2) cek("24-dogru")
+            r.onNodeWithText(if (n == 9) "Sonucu gör" else "Sonraki soru").performClick()
+        }
+        assertEquals(Ekran.TurSonu, vm.ekran); cek("25-tur-sonu")
+        val kayit = Ilerleme(r.activity)
+        assertEquals(8, kayit.dogruSorular.size); assertEquals(2, kayit.yanlisSorular.size)
+        r.onNodeWithText("Konular").performClick(); r.onNodeWithText("Yanlışlarım").performClick()
+        assertEquals(kayit.yanlisSorular, vm.tur!!.sorular.map { it.soru.id }.toSet())
+    }
+
+    @Test fun `kutuphane arama madde ve vaka baglantisi`() {
+        r.onNodeWithText("Anladım").performClick()
+        r.onNodeWithText("Kütüphane").performScrollTo().performClick(); cek("40-kutuphane")
+        r.onNodeWithText("Ara").performTextInput("KIVILCIMINDAN")
+        r.onNodeWithText("Kaynak kıvılcımından yangın").assertExists(); r.onNodeWithText("Kazı göçmesi").assertDoesNotExist()
+        r.runOnUiThread { vm.arama = "" }
+        vm.kutuphane!!.maddeler.forEach { m -> r.runOnUiThread { vm.maddeAc(m.id) }; cek("m-${m.id}"); r.runOnUiThread { vm.kutuphaneAc() } }
+        // Vaka sonunda ilgili kart önerilir.
+        val v = vm.vakaBul("kaynak_yangini")!!
+        r.runOnUiThread { vm.zorluk = Zorluk.KOLAY; vm.yolaCik(v, emptySet()); vm.ulastin() }
+        while (vm.ekran == Ekran.Oyun) r.runOnUiThread { repeat(20) { vm.tik() } }
+        r.onNodeWithText("Kaynak kıvılcımından yangın").assertExists()
+        r.onNodeWithText("Kaynak ve kesmeden önce").performScrollTo(); cek("45-sonuc-kutuphane")
+    }
+
+    @Test @Config(qualifiers = "w320dp-h568dp-xhdpi", fontScale = 1.5f) fun `soru ve kart kucuk ekranda buyuk yaziyla`() {
+        r.onNodeWithText("Anladım").performClick()
+        r.runOnUiThread { vm.turBaslat("yuksek") }; r.runOnUiThread { vm.soruCevapla(vm.tur!!.simdiki.soru.yanlislar[0]) }; cek("28-soru-kucuk-yanlis")
+        r.runOnUiThread { vm.maddeAc("o_olcu") }; cek("53-kucuk-madde")
     }
 }
