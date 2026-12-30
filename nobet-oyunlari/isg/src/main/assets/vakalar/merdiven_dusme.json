@@ -1,0 +1,578 @@
+{
+ "id": "merdiven_dusme",
+ "surum": 1,
+ "baslik": "Merdivenden düşme",
+ "kategori": "Düşme",
+ "anons": "\"Depoda biri merdivenden düştü, kalkmaya çalışıyor!\"",
+ "yer": "Market deposu, raf arası",
+ "kisi": "44 yaş, depo görevlisi",
+ "ilkBakis": "İşçi sırtüstü yatıyor, doğrulmaya çalışıyor. Merdiven yanında devrilmiş, üst raftaki koliler kenara gelmiş. Arkadaşı onu kaldırmak üzere.",
+ "sahne": "merdiven_dusme",
+ "baslangicBar": 56,
+ "ekip": 3,
+ "hedefSure": 190,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "ortulu"
+    ]
+   },
+   "saniyede": -0.04
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "sabit"
+    ]
+   },
+   "saniyede": 0.08
+  },
+  {
+   "saniyede": 0.23
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "gozlem",
+   "ad": "Gözlem",
+   "simge": "goz",
+   "taraf": "SOL",
+   "olcum": "olcu"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "battaniye",
+   "ad": "Yangın battaniyesi",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "maske",
+   "ad": "Toz maskesi"
+  },
+  {
+   "id": "su",
+   "ad": "Su hortumu"
+  },
+  {
+   "id": "buz",
+   "ad": "Buz torbaları"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sordu"
+      ]
+     },
+     "metin": "Açık"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "his",
+   "ad": "Bacak hissi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sordu"
+      ]
+     },
+     "metin": "Karıncalanma"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "yukseklik",
+   "ad": "Düşme",
+   "birim": "m",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "bakildi"
+      ]
+     },
+     "metin": "2,3"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "olcu",
+   "ad": "Merdiven",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "bakildi"
+      ]
+     },
+     "metin": "Lastiği yok"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "dur",
+   "ad": "\"Kıpırdama, kaldırmayın!\" diye seslen",
+   "grup": "kisi",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "İşçi başını yere bıraktı, arkadaşı durdu."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Düşmede omurga yaralanmış olabilir. Hareket felce yol açabilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "isci"
+  },
+  {
+   "id": "cevre",
+   "ad": "Merdiveni ve sarkan kolileri güvene al",
+   "grup": "saha",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Merdiven uzaklaştırıldı, rafın önü şeritle kapatıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cevre"
+    ]
+   },
+   "gerekce": "Üst raftan düşecek koli yaralıya ve sana çarpabilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "serit",
+   "bolge": "merdiven"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Ayak ucundan, göreceği yerden yaklaş",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Seni başını çevirmeden görebiliyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Üstünüzde düşecek bir şey kalmadı. Yaklaş.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "sor",
+   "ad": "Bilincini, ağrısını, ellerini ve ayaklarını sor",
+   "grup": "kisi",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "\"Boynum ağrıyor, bacağım karıncalanıyor.\""
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "sordu"
+    ]
+   },
+   "gerekce": "Uyuşma ve karıncalanma omurga yaralanması şüphesidir.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "his"
+   ]
+  },
+  {
+   "id": "sabit",
+   "ad": "Başını iki elinle olduğu gibi destekle",
+   "grup": "ilk",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı başının arkasına geçti, başı sabit tutuyor."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "sabit"
+    ]
+   },
+   "gerekce": "Baş, boyun ve gövde aynı çizgide kalmalıdır.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "sordu"
+    ]
+   },
+   "kosulMesaj": "Önce durumunu öğren."
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: düşme, omurga şüphesi",
+   "grup": "bildir",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yaklaşık yükseklik, boyun ağrısı ve karıncalanma bildirildi."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "arandi"
+    ]
+   },
+   "gerekce": "Ekip boyunluk ve sırt tahtasıyla gelir.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "ort",
+   "ad": "Üstünü ört, sakinleştir",
+   "grup": "ilk",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Battaniye örtüldü. Ekip sırt tahtasını hazırlıyor."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "ortulu"
+    ]
+   },
+   "gerekce": "Üşümek ve korku durumu kötüleştirir.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "battaniye",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "sabit"
+    ]
+   },
+   "kosulMesaj": "Önce başını destekle."
+  },
+  {
+   "id": "izle",
+   "ad": "Solunumunu ve bilincini izle",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Bilinci açık, düzenli soluyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "izlendi"
+    ]
+   },
+   "gerekce": "Bilinci kapanırsa ya da kusarsa plan değişir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "isci"
+  },
+  {
+   "id": "bak",
+   "ad": "Merdiveni ve düştüğü yeri incele",
+   "grup": "gozlem",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Merdivenin bir ayağında lastik yok. İşçi son basamağa çıkmış, yana uzanmış."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "Hem ekipman hem çalışma biçimi düzeltilmelidir.",
+   "zorunlu": true,
+   "sira": 6,
+   "bolge": "merdiven",
+   "olcumler": [
+    "yukseklik",
+    "olcu"
+   ]
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşından öğren",
+   "grup": "oyku",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "\"Platformlu merdiven öbür depoda. Lastiğin koptuğunu geçen ay söylemiştik.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Bildirilen eksik giderilmemiş.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Olayı kaydet, bildirimleri başlat",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Merdiven \"Kullanma\" etiketiyle ayrıldı, kayıt açıldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "ortulu"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyla ilgilen."
+  },
+  {
+   "id": "kaldir",
+   "ad": "Koluna girip ayağa kaldır",
+   "grup": "kisi",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Omurga yaralanmasında hareket felce yol açabilir.",
+   "zararEtki": {
+    "bar": -28
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "yastik",
+   "ad": "Başının altına koli koy",
+   "grup": "ilk",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Boynu büker, soluk yolunu ve omurgayı tehlikeye atar.",
+   "zararEtki": {
+    "bar": -16
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "cik",
+   "ad": "Merdiveni kurup koliyi yerine koy",
+   "grup": "saha",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Aynı bozuk merdivenle ikinci düşme olur.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "bolge": "merdiven"
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "koli",
+   "kosul": {
+    "sureMin": 25,
+    "hicbiri": [
+     "cevre"
+    ]
+   },
+   "metin": "Üst raftan bir koli kaydı!",
+   "etki": {
+    "bar": -8
+   }
+  },
+  {
+   "id": "kalkma",
+   "kosul": {
+    "sureMin": 60,
+    "hicbiri": [
+     "sabit"
+    ]
+   },
+   "metin": "\"İyiyim, kalkayım\" diyor.",
+   "etki": {
+    "bar": -6
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Bu iş bundan sonra nasıl yapılmalı?",
+  "aciklama": "Merdivenin durumunu ve arkadaşının sözünü hatırla.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Yalnızca deneyimli işçileri çıkararak",
+    "aciklama": "Deneyim bozuk ekipmanı güvenli yapmaz."
+   },
+   {
+    "id": "dogru",
+    "metin": "Korkuluklu, platformlu merdivenle ya da ürünü aşağı alarak",
+    "dogru": true,
+    "aciklama": "Sık alınan ürün alt rafa konur. El merdiveni kısa ve düşük riskli iş içindir."
+   },
+   {
+    "id": "y0",
+    "metin": "Merdiveni bir kişi tutarak",
+    "aciklama": "Lastiksiz merdiven tutulsa da kayabilir."
+   },
+   {
+    "id": "y1",
+    "metin": "Merdivenin ayağına bez sararak",
+    "aciklama": "Geçici onarım güvenli değildir."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği Ek-2 md. 4. İlk yardım adımları hekim onayı bekliyor. 5510 sayılı Kanun md. 13: iş kazası kolluğa derhal, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

@@ -1,0 +1,573 @@
+{
+ "id": "taciz_ofis",
+ "surum": 1,
+ "baslik": "Ofiste baskı ve aşağılama",
+ "kategori": "Psikososyal",
+ "anons": "\"Muhasebede bir çalışan ağlıyor. Yöneticisi yine bağırmış.\"",
+ "yer": "Şirket merkezi, muhasebe bölümü",
+ "kisi": "28 yaş, muhasebe çalışanı",
+ "ilkBakis": "Yönetici masanın başında ayakta, parmağını sallayarak konuşuyor. Çalışan başını eğmiş, sessiz. Diğerleri bakmamaya çalışıyor.",
+ "sahne": "taciz_ofis",
+ "baslangicBar": 54,
+ "ekip": 2,
+ "hedefSure": 175,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "plan"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "ayrildi"
+    ]
+   },
+   "saniyede": 0.06
+  },
+  {
+   "saniyede": 0.24
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "dinle",
+   "ad": "Dinle",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "simge": "stetoskop",
+   "taraf": "SOL"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "duzen",
+   "ad": "Çalışma düzeni",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "gozlem",
+   "ad": "Gözlem",
+   "simge": "goz",
+   "taraf": "SOL",
+   "olcum": "olcu"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "hat",
+   "ad": "Destek hatları kartı",
+   "onerilen": true
+  },
+  {
+   "id": "su",
+   "ad": "Su hortumu",
+   "onerilen": true
+  },
+  {
+   "id": "sandalye",
+   "ad": "Yedek sandalye",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "gerginlik",
+   "ad": "Gerginlik",
+   "birim": "/10",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "plan"
+      ]
+     },
+     "metin": "3"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "ayrildi"
+      ]
+     },
+     "metin": "5"
+    },
+    {
+     "metin": "9"
+    }
+   ]
+  },
+  {
+   "id": "sure",
+   "ad": "Ne zamandır",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "dinlendi"
+      ]
+     },
+     "metin": "5 ay"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "olcu",
+   "ad": "Belirti",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "dinlendi"
+      ]
+     },
+     "metin": "Uykusuzluk"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "araya",
+   "ad": "Sakin bir sesle araya gir, konuşmayı durdur",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "\"Bunu burada kesiyoruz.\" Yönetici sustu."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "İlk iş davranışı durdurmaktır. Bağırarak karşılık vermek gerginliği büyütür.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "diger"
+  },
+  {
+   "id": "ayir",
+   "ad": "Yöneticiden odadan çıkmasını iste",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Yönetici çıktı. Kendisiyle ayrıca görüşüleceği söylendi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "ayrildi"
+    ]
+   },
+   "gerekce": "İki taraf aynı odadayken kimse rahat konuşamaz.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "diger"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Çalışandan izin isteyip yanına otur",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "\"Konuşmak ister misin, yoksa biraz bekleyelim mi?\" Başını salladı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Ortam sakinleşti. Çalışana seçme hakkı vererek yaklaş.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "dinle",
+   "ad": "Sözünü kesmeden dinle",
+   "grup": "dinle",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Beş aydır herkesin önünde aşağılanıyor. Uyuyamıyor, işe gelirken midesi bulanıyor."
+    }
+   ],
+   "etki": {
+    "bar": 9,
+    "ekle": [
+     "dinlendi"
+    ]
+   },
+   "gerekce": "Yargılamadan dinlenmek hem güven verir hem olayı anlamanı sağlar.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci",
+   "olcumler": [
+    "sure",
+    "olcu",
+    "gerginlik"
+   ]
+  },
+  {
+   "id": "guven",
+   "ad": "Güvenliğini sor: tehdit ya da kendine zarar düşüncesi var mı?",
+   "grup": "saglik",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Tehdit yok, kendime zarar vermeyi düşünmüyorum. Yalnızca çok yoruldum.\""
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "guven"
+    ]
+   },
+   "gerekce": "Doğrudan sormak zarar vermez. Acil tehlike varsa yalnız bırakma, 112'yi ara.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "dinlendi"
+    ]
+   },
+   "kosulMesaj": "Önce onu dinle."
+  },
+  {
+   "id": "secenek",
+   "ad": "Haklarını ve başvuru yollarını anlat",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "İnsan kaynakları, çalışan temsilcisi, işyeri hekimi ve ALO 170 anlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "secenek"
+    ]
+   },
+   "gerekce": "Kararı kendisi verir. Senin işin yolları göstermek ve desteklemektir.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "hat"
+  },
+  {
+   "id": "hekim",
+   "ad": "İşyeri hekimiyle görüşme ayarla",
+   "grup": "saglik",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Aynı gün için gizli görüşme ayarlandı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "hekim"
+    ]
+   },
+   "gerekce": "Uykusuzluk ve bulantı işle ilgili sağlık belirtileri olabilir.",
+   "zorunlu": true,
+   "sira": 4
+  },
+  {
+   "id": "yaz",
+   "ad": "Olayı tarih, yer ve tanıklarla yaz",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Çalışanın onayıyla, kendi sözleriyle yazıldı. Kopyası kendisine verildi."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "yazildi"
+    ]
+   },
+   "gerekce": "Kayıt hem incelemeyi hem çalışanı korur.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "dinlendi"
+    ]
+   },
+   "kosulMesaj": "Önce onu dinle."
+  },
+  {
+   "id": "koru",
+   "ad": "Misillemeyi önleyen geçici düzen kur",
+   "grup": "duzen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "İnceleme sürerken başka bir yöneticiye bağlandı. Kendi isteği dışında yeri değiştirilmedi."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "koru"
+    ]
+   },
+   "gerekce": "Şikâyet eden kişi cezalandırılmış gibi hissetmemelidir.",
+   "zorunlu": true,
+   "sira": 6
+  },
+  {
+   "id": "plan",
+   "ad": "Bölümde psikososyal risk değerlendirmesi başlat",
+   "grup": "duzen",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "İş yükü, görev tanımı ve davranış kuralları incelenecek. Tarafsız bir kişi görüşmeleri yapacak."
+    }
+   ],
+   "etki": {
+    "bar": 10,
+    "ekle": [
+     "plan"
+    ]
+   },
+   "gerekce": "Sorun tek kişiye değil, çalışma düzenine de bakılarak çözülür.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "hepsi": [
+     "yazildi"
+    ]
+   },
+   "kosulMesaj": "Önce olayı kaydet.",
+   "olcumler": [
+    "gerginlik"
+   ]
+  },
+  {
+   "id": "gozle",
+   "ad": "Diğer çalışanların durumuna bak",
+   "grup": "gozlem",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "İki kişi daha benzer sözler duyduğunu söyledi."
+    }
+   ],
+   "etki": {
+    "bar": 2,
+    "ekle": [
+     "gozlendi"
+    ]
+   },
+   "gerekce": "Tanık olanlar da etkilenir ve destek ister.",
+   "zorunlu": true
+  },
+  {
+   "id": "abart",
+   "ad": "\"Büyütme, o herkese öyle\" de",
+   "grup": "dinle",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yaşadığını küçümsemek onu susturur ve tacizi sürdürür.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "yuzles",
+   "ad": "İkisini hemen yüz yüze barıştır",
+   "grup": "duzen",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Güç farkı varken yüzleştirme baskıyı artırır.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "diger"
+  },
+  {
+   "id": "yay",
+   "ad": "Olayı ofis grubuna yaz",
+   "grup": "bildir",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Gizliliği bozar, çalışana ikinci kez zarar verir.",
+   "zararEtki": {
+    "bar": -20
+   }
+  },
+  {
+   "id": "mazeret",
+   "ad": "Ona hemen istifa etmesini söyle",
+   "grup": "dinle",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Haklarını yitirebilir. Karar için bilgiye ve zamana ihtiyacı var.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "bolge": "isci"
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "kapi",
+   "kosul": {
+    "sureMin": 50,
+    "hicbiri": [
+     "secenek"
+    ]
+   },
+   "metin": "Yönetici kapıyı aralayıp içeri bakıyor.",
+   "etki": {
+    "bar": -5
+   }
+  },
+  {
+   "id": "titreme",
+   "kosul": {
+    "sureMin": 35,
+    "hicbiri": [
+     "dinlendi"
+    ]
+   },
+   "metin": "Çalışanın elleri titriyor.",
+   "etki": {
+    "bar": -5
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Bundan sonra ne yapılmalı?",
+  "aciklama": "Beş aydır sürdüğünü ve başkalarının da etkilendiğini hatırla.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Ekibe moral yemeği düzenlemek",
+    "aciklama": "Nedeni gidermez."
+   },
+   {
+    "id": "dogru",
+    "metin": "Tarafsız inceleme, koruma ve düzenli izleme",
+    "dogru": true,
+    "aciklama": "Sonuç çalışana bildirilir, önlemlerin işe yaradığı izlenir."
+   },
+   {
+    "id": "y0",
+    "metin": "Yöneticinin özür dilemesiyle konuyu kapatmak",
+    "aciklama": "Tekrarlayan davranış incelenmeden bitmez."
+   },
+   {
+    "id": "y1",
+    "metin": "Çalışanı başka şehre göndermek",
+    "aciklama": "Zarar göreni cezalandırmak olur."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "6331 sayılı Kanun md. 4, 5; Risk Değerlendirmesi Yönetmeliği md. 8 (psikososyal etmenler); 6098 sayılı Türk Borçlar Kanunu md. 417. Destek adımları psikolog ya da hekim onayı bekliyor. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

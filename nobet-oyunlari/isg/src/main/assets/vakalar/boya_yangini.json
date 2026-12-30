@@ -1,0 +1,584 @@
+{
+ "id": "boya_yangini",
+ "surum": 1,
+ "baslik": "Boya atölyesinde yangın",
+ "kategori": "Yangın",
+ "anons": "\"Boya atölyesinde varil alev aldı, içeride biri var!\"",
+ "yer": "Mobilya fabrikası, boya atölyesi",
+ "kisi": "22 yaş, boya işçisi",
+ "ilkBakis": "Solvent bulaşmış bezlerin durduğu varil yanıyor. Arkada boya rafları, sağda söndürücü ve açık çıkış var. İşçi donup kalmış, elinde bir kova su arıyor.",
+ "sahne": "boya_yangini",
+ "baslangicBar": 56,
+ "ekip": 3,
+ "hedefSure": 180,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "sondu"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "cikti",
+     "enerji"
+    ]
+   },
+   "saniyede": 0.14
+  },
+  {
+   "saniyede": 0.32
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "yangin",
+   "ad": "Yangın",
+   "simge": "tup",
+   "taraf": "SAG"
+  },
+  {
+   "id": "enerji",
+   "ad": "Enerji, vana",
+   "simge": "simsek",
+   "taraf": "SAG"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "sayim",
+   "ad": "Sayım",
+   "simge": "ekip",
+   "taraf": "SOL"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü",
+   "onerilen": true
+  },
+  {
+   "id": "liste",
+   "ad": "Personel listesi",
+   "onerilen": true
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  },
+  {
+   "id": "buz",
+   "ad": "Buz torbaları"
+  },
+  {
+   "id": "battaniye",
+   "ad": "Yangın battaniyesi"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "alev",
+   "ad": "Alev",
+   "birim": "m",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sondu"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "1,8"
+    },
+    {
+     "metin": "1,1"
+    }
+   ]
+  },
+  {
+   "id": "sayi",
+   "ad": "Eksik kişi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sayildi"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "İşçi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "cikti"
+      ]
+     },
+     "metin": "Dışarıda"
+    },
+    {
+     "metin": "Şaşkın"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "alarm",
+   "ad": "Alarm düğmesine bas, \"Yangın!\" diye bağır",
+   "grup": "bildir",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Siren çaldı, bina boşalmaya başladı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "alarm"
+    ]
+   },
+   "gerekce": "İlk iş herkesi uyarmaktır. Söndürmeye çalışırken zaman kaybedilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı."
+  },
+  {
+   "id": "cagir",
+   "ad": "İşçiyi çıkışa yönlendir",
+   "grup": "kisi",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "\"Bırak, bana doğru gel!\" İşçi çıkışa yürüdü."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "cikti"
+    ]
+   },
+   "gerekce": "İnsan, eşyadan ve makineden önce gelir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "isci"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Çıkışı arkana alıp yaklaş",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Çıkış arkanda, duman tavanda. Alev henüz varilin içinde."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Herkes uyarıldı ve işçi çıktı. Kaçış yolun açıkken yaklaş.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara: solvent yangını",
+   "grup": "bildir",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Adres, yanan madde ve içeride kimsenin kalmadığı söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "arandi"
+    ]
+   },
+   "gerekce": "Yangın sönse bile itfaiye kontrol etmelidir.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "enerji",
+   "ad": "Püskürtme hattını ve elektriği kes",
+   "grup": "enerji",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Boya pompası durdu, atölye şalteri kapatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "enerji"
+    ]
+   },
+   "gerekce": "Yakıt ve kıvılcım kaynağı kesilirse yangın büyüyemez.",
+   "zorunlu": true,
+   "sira": 2
+  },
+  {
+   "id": "sik",
+   "ad": "Söndürücüyle alevin dibine sık",
+   "grup": "yangin",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Pim çekildi, kuru toz varilin ağzına süpürülerek sıkıldı. Alev söndü."
+    }
+   ],
+   "etki": {
+    "bar": 14,
+    "ekle": [
+     "sondu"
+    ]
+   },
+   "gerekce": "Solvent B sınıfı yangındır. Kuru toz, karbondioksit ya da köpük uygundur.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "tup",
+   "bolge": "ates",
+   "kosul": {
+    "hepsi": [
+     "enerji"
+    ]
+   },
+   "kosulMesaj": "Önce püskürtme hattını ve elektriği kes.",
+   "olcumler": [
+    "alev"
+   ]
+  },
+  {
+   "id": "gozle",
+   "ad": "Yeniden alevlenmeye karşı gözle",
+   "grup": "yangin",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "İkinci tüp hazır bekletildi. Duman azaldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "gozlendi"
+    ]
+   },
+   "gerekce": "Bezlerin altındaki sıcaklık yangını yeniden başlatabilir.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "ates",
+   "kosul": {
+    "hepsi": [
+     "sondu"
+    ]
+   },
+   "kosulMesaj": "Önce alevi söndür."
+  },
+  {
+   "id": "say",
+   "ad": "Toplanma yerinde herkesi say",
+   "grup": "sayim",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Listedeki 14 kişi tamam."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "sayildi"
+    ]
+   },
+   "gerekce": "Eksik kişi varsa itfaiyeye son görüldüğü yer söylenir.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "liste",
+   "olcumler": [
+    "sayi",
+    "bilinc"
+   ]
+  },
+  {
+   "id": "sor",
+   "ad": "İşçiye duman soluyup solumadığını sor",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Hafif öksürüyor. Sağlık kontrolüne yönlendirildi."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "Dumanın etkisi saatler sonra ortaya çıkabilir.",
+   "zorunlu": true,
+   "sira": 6
+  },
+  {
+   "id": "oyku",
+   "ad": "Bezlerin neden orada olduğunu öğren",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Kapaklı kutu dolmuştu. Tinerli bezleri açık varile atıyorduk. Yanında da zımpara yapıldı.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Yanıcı atık ile kıvılcım yan yana gelmiş.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Olayı kaydet, bildirimleri başlat",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Atölye kapatıldı, itfaiye kontrolü istendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "sondu"
+    ]
+   },
+   "kosulMesaj": "Önce yangın kontrol altına alınmalı."
+  },
+  {
+   "id": "su",
+   "ad": "Kovayla su dök",
+   "grup": "yangin",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Su, yanan solventi sıçratıp yayar.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "bolge": "ates",
+   "kosul": {
+    "hicbiri": [
+     "sondu"
+    ]
+   },
+   "kosulMesaj": "Yangın söndü."
+  },
+  {
+   "id": "tasi",
+   "ad": "Boya kutularını kurtarmaya çalış",
+   "grup": "saha",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Alevin yanından yanıcı taşımak seni alevle raf arasında bırakır.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "bolge": "raf",
+   "kosul": {
+    "hicbiri": [
+     "sondu"
+    ]
+   },
+   "kosulMesaj": "Yangın söndü."
+  },
+  {
+   "id": "itele",
+   "ad": "Yanan varili dışarı sürükle",
+   "grup": "yangin",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Devrilirse yanan sıvı bütün zemine yayılır.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "bolge": "ates",
+   "kosul": {
+    "hicbiri": [
+     "sondu"
+    ]
+   },
+   "kosulMesaj": "Yangın söndü."
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "raf",
+   "kosul": {
+    "sureMin": 45,
+    "hicbiri": [
+     "sondu"
+    ]
+   },
+   "metin": "Alev boya raflarına yaklaşıyor!",
+   "etki": {
+    "bar": -7
+   }
+  },
+  {
+   "id": "duman",
+   "kosul": {
+    "sureMin": 70,
+    "hicbiri": [
+     "sondu"
+    ]
+   },
+   "metin": "Duman baş hizasına iniyor, eğil!",
+   "etki": {
+    "bar": -6
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Tinerli bezler bundan sonra nerede toplanmalı?",
+  "aciklama": "Yangının nerede başladığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "Aynı varilde, üstüne su doldurarak",
+    "aciklama": "Kap açık kalır, solvent suyun üstünde yüzebilir."
+   },
+   {
+    "id": "y1",
+    "metin": "Karton kutuda, söndürücünün yanında",
+    "aciklama": "Karton da yakıttır, söndürücüye ulaşmayı zorlaştırır."
+   },
+   {
+    "id": "y2",
+    "metin": "Radyatörün üstünde kurutarak",
+    "aciklama": "Sıcak yüzey tutuşmaya yol açar."
+   },
+   {
+    "id": "dogru",
+    "metin": "Kapağı kapanan metal kapta, kıvılcımdan uzakta",
+    "dogru": true,
+    "aciklama": "Kapalı kap buharı ve havayı ayırır. Kap her gün güvenli biçimde boşaltılır."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "Binaların Yangından Korunması Hakkında Yönetmelik md. 99; Patlayıcı Ortamlar Yönetmeliği; İşyerlerinde Acil Durumlar Hakkında Yönetmelik. 5510 sayılı Kanun md. 13: iş kazası kolluğa derhal, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

@@ -1,0 +1,613 @@
+{
+ "id": "forklift_kaza",
+ "surum": 1,
+ "baslik": "Forklift çarpması",
+ "kategori": "Araç ve depo",
+ "anons": "\"Depoda forklift bir işçiye çarptı, yerde yatıyor!\"",
+ "yer": "Lojistik deposu, sevkiyat koridoru",
+ "kisi": "27 yaş, sipariş toplama işçisi",
+ "ilkBakis": "İşçi koridorun ortasında sırtüstü yatıyor. Forkliftin yükü operatörün görüşünü kapatmış, motor çalışıyor. Arkadan başka araçlar geliyor.",
+ "sahne": "forklift_kaza",
+ "baslangicBar": 56,
+ "ekip": 3,
+ "hedefSure": 200,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "ortulu"
+    ]
+   },
+   "saniyede": -0.04
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "cevrildi",
+     "kontak"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "saniyede": 0.24
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "makine",
+   "ad": "Makine",
+   "simge": "carkli",
+   "taraf": "SAG"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "gozlem",
+   "ad": "Gözlem",
+   "simge": "goz",
+   "taraf": "SOL",
+   "olcum": "olcu"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "battaniye",
+   "ad": "Yangın battaniyesi",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "maske",
+   "ad": "Toz maskesi"
+  },
+  {
+   "id": "metre",
+   "ad": "Şerit metre"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "metin": "Açık"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "/dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "ortulu"
+      ]
+     },
+     "metin": "18"
+    },
+    {
+     "kosul": {
+      "barAlt": 35
+     },
+     "metin": "26"
+    },
+    {
+     "metin": "22"
+    }
+   ]
+  },
+  {
+   "id": "agri",
+   "ad": "Ağrı",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sordu"
+      ]
+     },
+     "metin": "Bel ve bacak"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "olcu",
+   "ad": "Görüş",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "bakildi"
+      ]
+     },
+     "metin": "Yük kapatmış"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "dur",
+   "ad": "Koridordaki bütün araçları durdur",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "El işaretiyle araçlar durdu, telsizle koridor kapatıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Yerdeki yaralıya ikinci bir araç çarpabilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "kontak",
+   "ad": "Forklifti sabitle: çatalı indir, kontağı kapat",
+   "grup": "makine",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Çatal yere indi, el freni çekildi, anahtar alındı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kontak"
+    ]
+   },
+   "gerekce": "Asılı yük ve çalışan araç yaralı ile kurtaran için tehlikedir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "forklift"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Yaralının yanına geç",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Yanına diz çöktün. Gözleri açık, sana bakıyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Araçlar durdu ve forklift sabitlendi. Yaklaşabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "cevir",
+   "ad": "Çevreye şerit çek",
+   "grup": "saha",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Koridor iki uçtan kapatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "cevrildi"
+    ]
+   },
+   "gerekce": "Meraklılar ve araçlar uzak kalır, ambulans ekibine yer açılır.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "serit"
+  },
+  {
+   "id": "konus",
+   "ad": "\"Kıpırdama\" de, bilincini ve solunumunu kontrol et",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Belim ve bacağım ağrıyor.\" Bilinci açık, solunumu hızlı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "sordu"
+    ]
+   },
+   "gerekce": "Çarpmada omurga yaralanabilir. Hareket zararı büyütebilir.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum",
+    "agri"
+   ]
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara, girişi tarif et",
+   "grup": "bildir",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Araç çarpması, bilinç durumu ve depo giriş kapısı söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "arandi"
+    ]
+   },
+   "gerekce": "Büyük depolarda doğru kapıyı söylemek dakikalar kazandırır.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "sabit",
+   "ad": "Başını iki elinle olduğu gibi destekle",
+   "grup": "ilk",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Baş ve gövde oynatılmadan bekletiliyor."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "sabit"
+    ]
+   },
+   "gerekce": "Sağlık ekibi gelene kadar omurganın oynamaması gerekir.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "sordu"
+    ]
+   },
+   "kosulMesaj": "Önce konuş ve durumunu öğren."
+  },
+  {
+   "id": "ort",
+   "ad": "Üstünü ört, izlemeyi sürdür",
+   "grup": "ilk",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Battaniye örtüldü. Solunumu yavaşladı, konuşuyor."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "ortulu"
+    ]
+   },
+   "gerekce": "Isı kaybı yaralının durumunu kötüleştirir.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "battaniye",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "sabit"
+    ]
+   },
+   "kosulMesaj": "Önce başını destekle."
+  },
+  {
+   "id": "bak",
+   "ad": "Operatörün yerinden görüşe bak",
+   "grup": "gozlem",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Dört sıra koli ön görüşü tümüyle kapatıyor. Koridorda ayrı yaya yolu yok."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "Kazanın nedeni kişide değil, yükte ve düzende olabilir.",
+   "zorunlu": true,
+   "sira": 6,
+   "bolge": "forklift",
+   "olcumler": [
+    "olcu"
+   ]
+  },
+  {
+   "id": "oyku",
+   "ad": "Operatörle konuş",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Yetiştirmem gerekiyordu. Göremedim, geri gitmek aklıma gelmedi.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Zaman baskısı da bir kök nedendir. Operatörün de desteğe ihtiyacı var.",
+   "zorunlu": true
+  },
+  {
+   "id": "karsila",
+   "ad": "Ambulansı kapıda karşılat",
+   "grup": "bildir",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Bir çalışan kapıya gönderildi, ekip koridora ulaştı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "karsi"
+    ]
+   },
+   "gerekce": "Yolu bilen biri zaman kazandırır.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "hepsi": [
+     "arandi"
+    ]
+   },
+   "kosulMesaj": "Önce 112'yi ara."
+  },
+  {
+   "id": "kapat",
+   "ad": "Olayı kaydet, bildirimleri başlat",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Araç kilitlendi, izler ve yük olduğu gibi fotoğraflandı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 8,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "ortulu"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyla ilgilen."
+  },
+  {
+   "id": "kaldir",
+   "ad": "Ayağa kaldırıp kenara yürüt",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Omurga ya da leğen kemiği yaralanmış olabilir. Tehlike yoksa yaralı oynatılmaz.",
+   "zararEtki": {
+    "bar": -24
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "geri",
+   "ad": "Forklifti geri çekip yolu aç",
+   "grup": "makine",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yaralının yanında araç hareket ettirmek ikinci kazaya yol açar ve olay yerini bozar.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "bolge": "forklift"
+  },
+  {
+   "id": "su",
+   "ad": "Su içir",
+   "grup": "ilk",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Ameliyat gerekebilir, ayrıca yatan kişi suyu soluk borusuna kaçırabilir.",
+   "zararEtki": {
+    "bar": -6
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "yaklasti"
+    ]
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "arac",
+   "kosul": {
+    "sureMin": 40,
+    "hicbiri": [
+     "cevrildi"
+    ]
+   },
+   "metin": "Bir transpalet koridora girdi, son anda durdu!",
+   "etki": {
+    "bar": -7
+   }
+  },
+  {
+   "id": "usudu",
+   "kosul": {
+    "sureMin": 80,
+    "hicbiri": [
+     "ortulu"
+    ]
+   },
+   "metin": "Yaralı titremeye başladı.",
+   "etki": {
+    "bar": -5
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Aynı kazayı önleyecek en etkili adım hangisi?",
+  "aciklama": "Koridorda neyin eksik olduğunu hatırla.",
+  "secenekler": [
+   {
+    "id": "y2",
+    "metin": "Forkliftin kornasını daha sesli yapmak",
+    "aciklama": "Gürültüyü artırır, görüşü açmaz."
+   },
+   {
+    "id": "dogru",
+    "metin": "Yaya ve araç yolunu ayırmak, yük yüksekliğini sınırlamak",
+    "dogru": true,
+    "aciklama": "Tehlike kaynağında azalır. Görüş kapanırsa geri sürülür ya da işaretçi kullanılır."
+   },
+   {
+    "id": "y0",
+    "metin": "Yayalara daha dikkatli olmalarını söylemek",
+    "aciklama": "Uyarı tek başına kalıcı önlem değildir."
+   },
+   {
+    "id": "y1",
+    "metin": "Kazayı yapan operatörü işten çıkarmak",
+    "aciklama": "Aynı düzende bir başkası da aynı kazayı yapar."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği Ek-1 md. 3.1. İlk yardım adımları hekim onayı bekliyor. 5510 sayılı Kanun md. 13: iş kazası kolluğa derhal, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

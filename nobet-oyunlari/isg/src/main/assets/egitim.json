@@ -1,0 +1,2366 @@
+{
+ "surum": 1,
+ "bolumler": [
+  {
+   "id": "genel",
+   "ad": "Genel konular",
+   "simge": "terazi",
+   "dersler": [
+    {
+     "id": "mevzuat",
+     "baslik": "Çalışma mevzuatı",
+     "ozet": "Kurallar nereden gelir, kimin için geçerlidir?",
+     "gorsel": "forklift_kaza-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Temel kanun",
+       "metin": "İş sağlığı ve güvenliğinin temel kanunu 6331 sayılı Kanun'dur. Çırak ve stajyerler de kapsamdadır. Ayrıntılar yönetmeliklerde yazar.",
+       "maddeler": [
+        "Kamu ve özel sektör işyerlerinin büyük bölümünü kapsar.",
+        "İşyerleri az tehlikeli, tehlikeli ve çok tehlikeli olarak üç sınıfa ayrılır.",
+        "Eğitimin sıklığı ve ekiplerin büyüklüğü bu sınıfa göre değişir."
+       ]
+      },
+      {
+       "baslik": "İşveren önce riski önler",
+       "metin": "Kanun, işverene tehlikeyle nasıl uğraşacağını sırayla söyler. Riskten kaçınmak ilk adımdır, kişisel koruyucu en sona kalır.",
+       "maddeler": [
+        "Riskten kaçın.",
+        "Kaçınılamayan riski değerlendir.",
+        "Riskle kaynağında mücadele et.",
+        "Tehlikeliyi tehlikesiz ya da az tehlikeli olanla değiştir.",
+        "Toplu korumaya kişisel korumadan önce yer ver."
+       ]
+      },
+      {
+       "baslik": "Kimler görev yapar?",
+       "metin": "İşveren sorumludur. İş güvenliği uzmanı ve işyeri hekimi ona yol gösterir, çalışan temsilcisi ise çalışanların sesini taşır.",
+       "maddeler": [
+        "50 ve daha çok çalışanı olan, altı aydan uzun süren sürekli işlerde iş sağlığı ve güvenliği kurulu kurulur.",
+        "Uzmandan hizmet almak işverenin sorumluluğunu kaldırmaz."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Bir işyerinde stajyer olarak başladın. 6331 sayılı Kanun seni kapsar mı?",
+       "dogru": "Evet, stajyer ve çıraklar da kapsamdadır",
+       "yanlislar": [
+        "Hayır, yalnızca sigortalı kadrolu işçiler kapsamdadır",
+        "Yalnızca bir yıldan uzun çalışırsam kapsar",
+        "Yalnızca çok tehlikeli işyerindeysem kapsar"
+       ],
+       "aciklama": "Kanun, çırak ve stajyerleri de çalışanlar gibi korur."
+      },
+      {
+       "soru": "Makineden çıkan tehlike için ilk hangisi denenir?",
+       "dogru": "Tehlikeyi kaynağında yok etmek",
+       "yanlislar": [
+        "Herkese koruyucu gözlük dağıtmak",
+        "Makinenin yanına uyarı yazısı asmak",
+        "Çalışanları sırayla görevlendirmek"
+       ],
+       "aciklama": "Kaynağında mücadele, kişisel korumadan önce gelir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Risklerden korunma ilkelerine göre hangisi en son başvurulacak yoldur?",
+       "dogru": "Kişisel koruyucu donanım kullanmak",
+       "yanlislar": [
+        "Tehlikeli maddeyi daha az tehlikelisiyle değiştirmek",
+        "Makineye sabit koruyucu takmak",
+        "Riskli işi tasarımdan çıkarmak"
+       ],
+       "aciklama": "Toplu koruma ve kaynağında önlem önceliklidir."
+      },
+      {
+       "soru": "İşveren iş güvenliği uzmanı görevlendirdi. Güvenlikten kim sorumludur?",
+       "dogru": "İşverenin sorumluluğu sürer",
+       "yanlislar": [
+        "Sorumluluk tümüyle uzmana geçer",
+        "Yalnızca çalışan temsilcisi sorumludur",
+        "Sorumluluk çalışanlara paylaştırılır"
+       ],
+       "aciklama": "Hizmet almak işverenin sorumluluğunu ortadan kaldırmaz."
+      }
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 2, 4, 5, 9, 22; Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik."
+    },
+    {
+     "id": "haklar",
+     "baslik": "Haklar ve sorumluluklar",
+     "ozet": "Tehlikeyi gördüğünde ne yapabilirsin, ne yapmalısın?",
+     "gorsel": "av_atolye-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Senin hakların",
+       "metin": "Eğitim, bilgi ve sağlık gözetimi senin hakkındır. Bunların maliyeti sana yansıtılamaz.",
+       "maddeler": [
+        "Risk değerlendirmesinin sonuçları hakkında bilgi alırsın.",
+        "Eğitimde geçen süre çalışma süresinden sayılır.",
+        "Sağlık bilgilerin gizlidir."
+       ]
+      },
+      {
+       "baslik": "Ciddi ve yakın tehlike",
+       "metin": "Tehlike ciddi ve yakınsa kurula, kurul yoksa işverene başvurup önlem isteyebilirsin. Talebin kabul edilirse önlem alınana kadar çalışmaktan kaçınabilirsin.",
+       "maddeler": [
+        "Kaçındığın sürede ücretin ve diğer hakların korunur.",
+        "Tehlike önlenemez durumdaysa başvuruyu beklemeden güvenli yere gidersin."
+       ]
+      },
+      {
+       "baslik": "Senin yükümlülüklerin",
+       "metin": "Kendini ve yaptığın işten etkilenen kişileri tehlikeye atmamakla yükümlüsün.",
+       "maddeler": [
+        "Makinenin güvenlik donanımını keyfi olarak çıkarma ve değiştirme.",
+        "Verilen koruyucu donanımı doğru kullan ve koru.",
+        "Ciddi tehlikeyi ya da eksik önlemi derhal bildir."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Makinenin koruyucusunun kırıldığını gördün. İlk ne yaparsın?",
+       "dogru": "İşi durdurur, derhal haber veririm",
+       "yanlislar": [
+        "Dikkatli olarak çalışmayı sürdürürüm",
+        "Koruyucuyu tamamen sökerim",
+        "Vardiya bitince söylerim"
+       ],
+       "aciklama": "Koruma tedbirindeki eksiklik derhal bildirilir."
+      },
+      {
+       "soru": "Eğitim ücretini maaşından kesmek istediler. Doğrusu nedir?",
+       "dogru": "Eğitimin maliyeti çalışana yansıtılamaz",
+       "yanlislar": [
+        "Yarısı çalışandan, yarısı işverenden alınır",
+        "Yalnızca tekrar eğitimi çalışandan kesilir",
+        "Sınavdan kalırsan sen ödersin"
+       ],
+       "aciklama": "Eğitim maliyeti işverene aittir ve süresi çalışma süresinden sayılır."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Gaz kaçağı var, patlama an meselesi. Kurula başvurmayı beklemeli misin?",
+       "dogru": "Hayır, hemen güvenli yere giderim",
+       "yanlislar": [
+        "Evet, yazılı karar gelmeden ayrılamam",
+        "Evet, amirim izin verene kadar çalışırım",
+        "Hayır, kaçağı tek başıma onarırım"
+       ],
+       "aciklama": "Tehlike önlenemezse çalışan başvuru usulüne uymadan bölgeyi terk edebilir."
+      },
+      {
+       "soru": "Çalışanın yükümlülüğü olan hangisidir?",
+       "dogru": "Güvenlik donanımını doğru kullanmak",
+       "yanlislar": [
+        "İşyerinin risk değerlendirmesini tek başına yapmak",
+        "Koruyucu donanımı kendi parasıyla almak",
+        "İş güvenliği uzmanı görevlendirmek"
+       ],
+       "aciklama": "Diğerleri işverenin yükümlülükleri arasındadır."
+      }
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 13, 15, 16, 17, 19."
+    },
+    {
+     "id": "temizlik",
+     "baslik": "İşyeri temizliği ve düzeni",
+     "ozet": "Kaygan zemin, dağınık geçit ve kapalı çıkış basit ama ağır kazalara yol açar.",
+     "gorsel": "av_depo-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Zemin ve geçitler",
+       "metin": "Takılma ve kayma en sıradan görünen tehlikelerdir. Zeminin sağlam, kuru ve boş olması bu yüzden günlük iştir.",
+       "maddeler": [
+        "Dökülen sıvıyı hemen sınırla ve temizle.",
+        "Kabloyu yürüyüş yolundan geçirme.",
+        "Aletini işin bitince yerine koy."
+       ]
+      },
+      {
+       "baslik": "Çıkışlar her zaman açık",
+       "metin": "Acil çıkış yolunun ve kapısının önüne geçici olarak bile malzeme konmaz.",
+       "maddeler": [
+        "Acil çıkış kapısı kilitli ya da bağlı tutulmaz.",
+        "Acil çıkış kapısı dışa doğru açılır.",
+        "Yangın söndürücünün önü boş kalır."
+       ]
+      },
+      {
+       "baslik": "Araç ve yaya ayrı",
+       "metin": "Araçların geçtiği kapı yayalar için güvenli değilse yayalara ayrı kapı gerekir. İçeride de yaya yolu ile araç yolu ayrılır.",
+       "maddeler": [
+        "İşaretli yaya yolundan yürü.",
+        "Köşeleri kesme, araç yoluna malzeme bırakma."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Koridora yağ dökülmüş, temizlik görevlisi uzakta. Ne yaparsın?",
+       "dogru": "Alanı kapatır, temizlenmesini sağlarım",
+       "yanlislar": [
+        "Üstüne karton atıp geçerim",
+        "Kenarından dikkatlice geçer, işime dönerim",
+        "Kuruması için beklerim"
+       ],
+       "aciklama": "Dökülme sınırlanmazsa bir sonraki kişi kayar."
+      },
+      {
+       "soru": "Palet, acil çıkışın önüne beş dakikalığına konabilir mi?",
+       "dogru": "Hayır, çıkış önü hiçbir süre kapatılmaz",
+       "yanlislar": [
+        "Evet, başında biri beklerse sorun olmaz",
+        "Evet, vardiya dışındaysa",
+        "Evet, palet boşsa"
+       ],
+       "aciklama": "Acil durum, o beş dakikada da olabilir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Acil çıkış kapısı için hangisi doğrudur?",
+       "dogru": "Dışa açılır ve kilitli tutulmaz",
+       "yanlislar": [
+        "Raylı olur ve anahtarı amirdedir",
+        "Döner kapı olarak yapılır",
+        "İçe açılır ve zincirlenir"
+       ],
+       "aciklama": "Kaçış kapısı kolayca ve kaçış yönüne açılmalıdır."
+      },
+      {
+       "soru": "Depoda forklift ve yayalar aynı kapıyı kullanıyor, geçiş güvenli değil. Hangisi gerekir?",
+       "dogru": "Yayalar için ayrı kapı",
+       "yanlislar": [
+        "Yayalara daha hızlı yürümelerini söylemek",
+        "Forklift kornasını sürekli çalmak",
+        "Kapıyı daraltmak"
+       ],
+       "aciklama": "Araç geçişi güvenli değilse yaya kapısı ayrılır."
+      }
+     ],
+     "kaynak": "İşyeri Bina ve Eklentilerinde Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik, ekler. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "hukuki",
+     "baslik": "Kaza ve hastalığın hukuki sonuçları",
+     "ozet": "Kaza bildirilmezse ne olur? Kim, neyi, ne zaman bildirir?",
+     "gorsel": "forklift_kaza-guvenli",
+     "sayfalar": [
+      {
+       "baslik": "Bildirim süreleri",
+       "metin": "İşveren, iş kazasını kolluğa derhal, SGK'ya en geç kazadan sonraki üç iş günü içinde bildirir.",
+       "maddeler": [
+        "Kazayı küçük görünse de amirine hemen söyle.",
+        "Sağlık kuruluşunda olayın işte olduğunu açıkça anlat.",
+        "Kazayı evde ya da yolda olmuş gibi anlatma."
+       ]
+      },
+      {
+       "baslik": "Ramak kala da incelenir",
+       "metin": "Kimsenin yaralanmadığı ama yaralanabileceği olaya ramak kala denir. İşveren bu olayları da inceler ve rapor eder.",
+       "maddeler": [
+        "Raftan düşen ama kimseye değmeyen koli bir ramak kaladır.",
+        "Bildirmek bir sonraki gerçek kazayı önler."
+       ]
+      },
+      {
+       "baslik": "Kim sorumlu olur?",
+       "metin": "Sorumluluk işverenle sınırlı kalmayabilir. Kusurun türüne göre idari para cezası, tazminat, SGK'nın yaptığı giderleri geri istemesi ve ceza davası gündeme gelir.",
+       "maddeler": [
+        "Hayati tehlike varsa iş durdurulabilir.",
+        "Kusuru olan yönetici ya da çalışan da sorumlu tutulabilir."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Raf düştü, kimse yaralanmadı. Bildirmek gerekir mi?",
+       "dogru": "Evet, ramak kala olarak incelenir",
+       "yanlislar": [
+        "Hayır, yaralanan olmadı",
+        "Yalnızca malzeme kırıldıysa",
+        "Yalnızca amir sorarsa"
+       ],
+       "aciklama": "Yaralanmasız olaylar da incelenip rapor edilir."
+      },
+      {
+       "soru": "Elini işte kestin. Hastanede ne dersin?",
+       "dogru": "İş kazası olduğunu olduğu gibi anlatırım",
+       "yanlislar": [
+        "İşyerine zarar gelmesin diye evde oldu derim",
+        "Sorulmadıkça hiçbir şey söylemem",
+        "Önce amirimin ne diyeceğini öğrenirim"
+       ],
+       "aciklama": "Yanlış bilgi hem tedaviyi hem haklarını etkiler."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "İş kazası SGK'ya en geç ne zaman bildirilir?",
+       "dogru": "Kazadan sonraki 3 iş günü içinde",
+       "yanlislar": [
+        "Kazadan sonraki 30 gün içinde",
+        "Çalışan işe döndüğünde",
+        "Ay sonunda, bordroyla birlikte"
+       ],
+       "aciklama": "Kolluğa bildirim ise derhal yapılır."
+      },
+      {
+       "soru": "\"Ramak kala olay\" hangisidir?",
+       "dogru": "Kimseyi yaralamayan ama yaralayabilecek olay",
+       "yanlislar": [
+        "Yalnızca ölümle biten kaza",
+        "Çalışanın işe geç kalması",
+        "Yıllar içinde yavaşça gelişen bir hastalık"
+       ],
+       "aciklama": "Kazanın habercisidir, bu yüzden incelenir."
+      }
+     ],
+     "kaynak": "5510 sayılı Kanun md. 13, 14, 21; 6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 14, 25, 26. Kişisel sorumluluk bölümü genel hukuk bilgisidir, uzman onayı bekliyor."
+    }
+   ]
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık konuları",
+   "simge": "kalp",
+   "dersler": [
+    {
+     "id": "meslek_hastaligi",
+     "baslik": "Meslek hastalığının sebepleri",
+     "ozet": "Kaza bir anda olur, meslek hastalığı yavaş yavaş gelir.",
+     "gorsel": "toz_kesim-kotu",
+     "sayfalar": [
+      {
+       "baslik": "Meslek hastalığı nedir?",
+       "metin": "Yapılan işin niteliği nedeniyle tekrarlanan bir sebeple ya da işin yürütülme şartları yüzünden gelişen hastalık veya engelliliktir. Ruhsal rahatsızlıkları da kapsar.",
+       "maddeler": [
+        "İş kazası ani bir olaydır.",
+        "Meslek hastalığı aylar, bazen yıllar sonra ortaya çıkar."
+       ]
+      },
+      {
+       "baslik": "Sık görülen sebepler",
+       "metin": "Aynı etkene her gün biraz maruz kalmak zamanla birikir.",
+       "maddeler": [
+        "Silis ve asbest tozu akciğeri kalıcı olarak bozar.",
+        "Yüksek gürültü işitme kaybı yapar.",
+        "Solvent ve metaller sinir sistemini, karaciğeri ve kanı etkileyebilir.",
+        "Zorlayıcı tekrarlı hareket kas ve eklemleri yorar."
+       ]
+      },
+      {
+       "baslik": "Erken belirtiyi önemse",
+       "metin": "Belirti işten uzakta azalıp işe dönünce artıyorsa işle ilgili olabilir.",
+       "maddeler": [
+        "İşyeri hekimine ne yaptığını ve neyle çalıştığını anlat.",
+        "\"Alışırım\" deme."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Öksürüğün hafta sonu geçiyor, pazartesi başlıyor. Ne yaparsın?",
+       "dogru": "İşyeri hekimine işimle birlikte anlatırım",
+       "yanlislar": [
+        "Alışana kadar beklerim",
+        "Şurup içip çalışırım",
+        "Hafta sonları daha çok dinlenmeye çalışırım"
+       ],
+       "aciklama": "İşle birlikte artan belirti işe bağlı olabilir."
+      },
+      {
+       "soru": "Hangisi meslek hastalığını iş kazasından ayırır?",
+       "dogru": "Zamanla, tekrarlanan etkiyle gelişmesi",
+       "yanlislar": [
+        "Yalnızca fabrikalarda görülmesi",
+        "Her zaman ağrılı olması",
+        "Yalnızca yaşlılarda görülmesi"
+       ],
+       "aciklama": "Kaza anidir, meslek hastalığı birikerek oluşur."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Yıllarca taş kesen çalışanda görülebilecek hastalık hangisidir?",
+       "dogru": "Toza bağlı akciğer hastalığı",
+       "yanlislar": [
+        "Aniden gelişen besin zehirlenmesi",
+        "Mevsimsel saman nezlesi",
+        "Kalıtsal kan hastalığı"
+       ],
+       "aciklama": "Silis içeren ince toz akciğerde kalıcı hasar yapar."
+      },
+      {
+       "soru": "Ruhsal bir rahatsızlık meslek hastalığı sayılabilir mi?",
+       "dogru": "Evet, tanım ruhsal engelliliği de kapsar",
+       "yanlislar": [
+        "Hayır, tanım yalnızca bedensel hastalıklardır",
+        "Yalnızca kaza sonrasında olursa",
+        "Yalnızca yöneticilerde görülürse"
+       ],
+       "aciklama": "Kanundaki tanım bedensel ve ruhsal halleri birlikte sayar."
+      }
+     ],
+     "kaynak": "5510 sayılı Kanun md. 14; Tozla Mücadele Yönetmeliği; Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "korunma",
+     "baslik": "Hastalıktan korunma",
+     "ozet": "Etkeni azalt, düzenli muayene ol, temiz çalış.",
+     "gorsel": "toz_kesim-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Önce ortam düzelir",
+       "metin": "Hastalıktan korunmanın yolu maskeden önce ortamı düzeltmektir.",
+       "maddeler": [
+        "Zararlı maddeyi daha zararsızıyla değiştir.",
+        "Tozu ve dumanı çıktığı yerde emdir.",
+        "Ölçüm yaptır, sonucu öğren.",
+        "Bunlar yetmezse uygun koruyucu kullan."
+       ]
+      },
+      {
+       "baslik": "Sağlık gözetimi",
+       "metin": "İşe girişte, iş değişikliğinde ve belirli aralıklarla muayene yapılır. Uzun süre işten uzak kaldıysan dönüşte de isteyebilirsin.",
+       "maddeler": [
+        "Muayenenin parasını işveren öder.",
+        "Sonucun gizlidir, işverene yalnızca işe uygunluğun bildirilir."
+       ]
+      },
+      {
+       "baslik": "Kişisel temizlik",
+       "metin": "Ellerdeki ve giysideki kimyasal, ağızdan ve deriden vücuda girer.",
+       "maddeler": [
+        "Yemekten ve sigaradan önce elini yıka.",
+        "İş elbiseni evde ailenin çamaşırıyla yıkama.",
+        "Çalışma alanında yemek yeme."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Kurşunla çalışıyorsun. Mola başladı, ilk ne yaparsın?",
+       "dogru": "Ellerimi ve yüzümü yıkarım",
+       "yanlislar": [
+        "Tezgâhta hızlıca yemek yerim",
+        "Elimi iş elbiseme silerim",
+        "Önce sigara içerim"
+       ],
+       "aciklama": "Eldeki madde yiyecekle ağızdan alınır."
+      },
+      {
+       "soru": "Periyodik muayenenin ücretini kim öder?",
+       "dogru": "İşveren",
+       "yanlislar": [
+        "Çalışan",
+        "Yarı yarıya paylaşılır",
+        "Çalışan temsilcisi"
+       ],
+       "aciklama": "Sağlık gözetiminin maliyeti çalışana yansıtılamaz."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Tozlu işte ilk tercih edilecek önlem hangisidir?",
+       "dogru": "Tozu çıktığı yerde emdirmek",
+       "yanlislar": [
+        "Herkese süt dağıtmak",
+        "Çalışanları sık değiştirmek",
+        "Yalnızca bez maske vermek"
+       ],
+       "aciklama": "Kaynağında önleme kişisel korumadan önce gelir."
+      },
+      {
+       "soru": "İşyeri hekimi muayene sonucunu nasıl kullanır?",
+       "dogru": "Gizli tutar, işe uygunluğu bildirir",
+       "yanlislar": [
+        "Panoya asar",
+        "Bütün ayrıntıyı amire verir",
+        "Yalnızca çalışan işten ayrılınca açar"
+       ],
+       "aciklama": "Çalışanın sağlık bilgisi gizlidir."
+      }
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 5, 15; Tozla Mücadele Yönetmeliği; Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "psikososyal",
+     "baslik": "Biyolojik ve psikososyal etmenler",
+     "ozet": "Mikrop görünmez, baskı da çoğu zaman konuşulmaz.",
+     "gorsel": "taciz_ofis-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Biyolojik etmenler",
+       "metin": "Virüs, bakteri, mantar ve parazitler dört risk grubuna ayrılır. Birinci grup insanda hastalık yapması beklenmeyenlerdir, dördüncü grup en ağır olandır.",
+       "maddeler": [
+        "Sağlık, atık, tarım, hayvancılık ve laboratuvar işlerinde risk artar.",
+        "İğne ucu gibi kesici atığı delinmez kaba at, kapağını geri takma.",
+        "Yaralanırsan bol su ve sabunla yıka, hemen bildir."
+       ]
+      },
+      {
+       "baslik": "Psikososyal etmenler",
+       "metin": "Aşırı iş yükü, belirsiz görev, vardiya, yalnız çalışma, şiddet ve taciz sağlığı bozar ve kazaya zemin hazırlar.",
+       "maddeler": [
+        "Uykusuzluk, dikkat dağınıklığı ve içe kapanma belirti olabilir.",
+        "Bunlar kişinin zayıflığı değil, değerlendirilmesi gereken iş riskidir."
+       ]
+      },
+      {
+       "baslik": "Taciz ve şiddet",
+       "metin": "Bir kişiye sistemli olarak bağırmak, aşağılamak, dışlamak psikolojik tacizdir. Cinsel taciz ise tek bir kez olsa da ağır bir ihlaldir.",
+       "maddeler": [
+        "Tarih, yer ve tanıkları yaz.",
+        "Güvendiğin yöneticiye, çalışan temsilcisine ya da işyeri hekimine başvur.",
+        "ALO 170 bilgi ve destek hattını arayabilirsin.",
+        "Can güvenliğin tehlikedeyse 112'yi ara."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Eline kullanılmış iğne battı. İlk ne yaparsın?",
+       "dogru": "Su ve sabunla yıkar, hemen bildiririm",
+       "yanlislar": [
+        "Yarayı emerim",
+        "Vardiya sonunu bekler, geçmezse söylerim",
+        "Eldivenin üstüne eldiven takarım"
+       ],
+       "aciklama": "Yarayı yıkamak ve gecikmeden başvurmak önemlidir."
+      },
+      {
+       "soru": "İş arkadaşın her gün herkesin önünde aşağılanıyor. Bu nedir?",
+       "dogru": "Psikososyal risk ve psikolojik taciz",
+       "yanlislar": [
+        "İşin olağan parçası",
+        "Yalnızca ikisi arasında kişisel bir sorun",
+        "Eğitim yöntemi"
+       ],
+       "aciklama": "Sistemli aşağılama değerlendirilmesi gereken bir risktir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Psikososyal riskler risk değerlendirmesine girer mi?",
+       "dogru": "Evet, diğer etmenler gibi ele alınır",
+       "yanlislar": [
+        "Hayır, yalnızca fiziksel riskler girer",
+        "Yalnızca hastanelerde girer",
+        "Yalnızca çalışan isterse girer"
+       ],
+       "aciklama": "Yönetmelik psikososyal tehlike kaynaklarını da sayar."
+      },
+      {
+       "soru": "Biyolojik etkenlerin en ağır risk grubu hangisidir?",
+       "dogru": "Dördüncü grup",
+       "yanlislar": [
+        "Birinci grup",
+        "İkinci grup",
+        "Üçüncü grup"
+       ],
+       "aciklama": "Dördüncü grup ağır hastalık yapar ve genellikle etkili tedavisi yoktur."
+      }
+     ],
+     "kaynak": "Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik md. 4; İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği md. 8. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "ilkyardim",
+     "baslik": "İlk yardım",
+     "ozet": "Ambulans gelene kadar durumun kötüleşmesini önle.",
+     "gorsel": "merdiven_dusme-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Önce güvenlik, sonra 112",
+       "metin": "İlk yardım, sağlık ekibi gelene kadar ilaçsız yapılan uygulamalardır. İlk iş ikinci bir yaralanmayı önlemektir.",
+       "maddeler": [
+        "Makineyi, elektriği, trafiği güvene al.",
+        "112'ye yeri, olayı, yaralı sayısını ve durumunu söyle.",
+        "Tehlike yoksa yaralıyı yerinden oynatma."
+       ]
+      },
+      {
+       "baslik": "Hayatı tehdit eden durumlar",
+       "metin": "Seslen, omzuna dokun, solunumuna bak.",
+       "maddeler": [
+        "Yanıt yok ve normal solumuyorsa 112'yi arat, kalp masajına başla, şok cihazı getirt.",
+        "Soluyor ama bilinci kapalıysa yan yatır. Düşme gibi omurga şüphesi varsa zorunlu olmadıkça oynatma.",
+        "Kanamaya temiz bezle sürekli ve kuvvetli bas."
+       ]
+      },
+      {
+       "baslik": "Sık yapılan yanlışlar",
+       "metin": "İyi niyetli yanlış, zararı büyütebilir.",
+       "maddeler": [
+        "Yaralıya yiyecek ve içecek verme.",
+        "Yanığa yoğurt, macun ya da buz sürme; akan serin suyla soğut.",
+        "Batan cismi çıkarma.",
+        "Kimyasal sıçrayan gözü hemen bol suyla yıka."
+       ]
+      },
+      {
+       "baslik": "İlkyardımcı sayısı",
+       "metin": "İşyerinde belgeli ilkyardımcı bulunur. Az tehlikelide her 20, tehlikelide 15, çok tehlikelide 10 çalışana kadar birer ilkyardımcı gerekir.",
+       "maddeler": [
+        "Belge üç yıl geçerlidir.",
+        "İlkyardımcının adını ve çantanın yerini bugün öğren."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Arkadaşın bayıldı, yanıt vermiyor ama düzenli soluyor. Düşme yok. Ne yaparsın?",
+       "dogru": "Yan yatırır, 112'yi arar, izlerim",
+       "yanlislar": [
+        "Ağzına su veririm",
+        "Hemen kalp masajına başlar, sonra 112'yi ararım",
+        "Oturtup yüzüne vururum"
+       ],
+       "aciklama": "Yan yatış, dilin ve kusmanın havayolunu tıkamasını önler."
+      },
+      {
+       "soru": "Sıcak suyla kolu yanan kişiye ilk ne yapılır?",
+       "dogru": "Akan serin suyla soğutulur",
+       "yanlislar": [
+        "Üstüne buz bastırılır",
+        "Yoğurt sürülür",
+        "Su toplayan yerler patlatılır"
+       ],
+       "aciklama": "Serin su yanığın derinleşmesini azaltır, buz dokuya zarar verir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Yanıt vermeyen kişi normal solumuyor. Ne yapılır?",
+       "dogru": "112 aranır, kalp masajına başlanır",
+       "yanlislar": [
+        "Yan yatırılıp beklenir",
+        "Ayakları kaldırılıp su verilir",
+        "Ambulans gelene kadar hiç dokunulmaz"
+       ],
+       "aciklama": "Her dakika önemlidir, şok cihazı varsa hemen getirtilir."
+      },
+      {
+       "soru": "Bacağa demir parçası saplanmış. Ne yapılmaz?",
+       "dogru": "Demir çekilip çıkarılmaz",
+       "yanlislar": [
+        "112 aranmaz",
+        "Yaralı sakinleştirilmez",
+        "Çevresine baskı yapılmaz"
+       ],
+       "aciklama": "Batan cisim kanamayı tutuyor olabilir; oynatılmadan sabitlenir."
+      }
+     ],
+     "kaynak": "İlkyardım Yönetmeliği md. 4, 19 (29/7/2015). Genel ilk yardım bilgisi; hekim ya da ilk yardım eğitmeni onayı bekliyor."
+    },
+    {
+     "id": "bagimlilik",
+     "baslik": "Bağımlılık ve teknoloji",
+     "ozet": "Bir saniyelik dalgınlık, bir ömürlük sonuç.",
+     "gorsel": "forklift_kaza-kotu",
+     "sayfalar": [
+      {
+       "baslik": "Alkol ve uyuşturucu",
+       "metin": "İşyerine sarhoş ya da uyuşturucu almış olarak gelmek ve işyerinde bunları kullanmak yasaktır.",
+       "maddeler": [
+        "Tepki süresini uzatır, tehlikeyi küçük gösterir.",
+        "Uyku yapan reçeteli ilaçlar da makine kullanımını tehlikeli yapabilir. Hekimine işini söyle."
+       ]
+      },
+      {
+       "baslik": "Sigara",
+       "metin": "Kapalı işyerlerinde sigara içilmez. Yanıcı madde yakınında izmarit yangın sebebidir.",
+       "maddeler": [
+        "Yalnızca belirlenen açık alanda iç.",
+        "Bırakmak için ALO 171 hattından destek alabilirsin."
+       ]
+      },
+      {
+       "baslik": "Telefon ve ekran",
+       "metin": "Mesaj okurken yürümek, araç kullanırken telefona bakmak dikkati işten koparır.",
+       "maddeler": [
+        "Araç ve makine başında telefonu cebinde tut.",
+        "Yaya yolunda durup öyle bak.",
+        "Geceyi ekranda geçirmek ertesi gün kaza riskini artırır."
+       ]
+      },
+      {
+       "baslik": "Yardım istemek",
+       "metin": "Bağımlılık bir hastalıktır, tedavisi vardır. Hedef suçlamak değil, kazayı önlemek ve desteklemektir.",
+       "maddeler": [
+        "İşyeri hekimine gizlilik içinde danış.",
+        "ALO 191 uyuşturucu ile mücadele danışma hattıdır."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Forklift operatörü alkol kokuyor. Ne yaparsın?",
+       "dogru": "Çalışmasını engelletir, hemen amire bildiririm",
+       "yanlislar": [
+        "Kahve veririm",
+        "Yavaş sürmesini söylerim",
+        "Arkadaşım olduğu için kimseye söylemeden beklerim"
+       ],
+       "aciklama": "Araç hemen durdurulmalı, kişi güvenli biçimde işten alınmalıdır."
+      },
+      {
+       "soru": "Depoda yürürken telefonuna mesaj geldi. Doğrusu hangisi?",
+       "dogru": "Güvenli yerde durup bakmak",
+       "yanlislar": [
+        "Yürürken hızlıca okumak",
+        "Forklift yoluna geçip okumak",
+        "Kulaklık takıp sesli dinlemek"
+       ],
+       "aciklama": "Yürürken ekrana bakmak çevreyi görmeni engeller."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Hekim uyku yapan bir ilaç yazdı, pres kullanıyorsun. Ne yaparsın?",
+       "dogru": "Hekime ve işyeri hekimine işimi söylerim",
+       "yanlislar": [
+        "İlacı kimseye söylemeden kullanırım",
+        "İlacı kendi kararımla yarıya bölerim",
+        "Bol kahveyle çalışırım"
+       ],
+       "aciklama": "İlaç ya da görev uygun biçimde düzenlenebilir."
+      },
+      {
+       "soru": "İşyerinde alkol kullanımı için kural nedir?",
+       "dogru": "Kural olarak yasaktır",
+       "yanlislar": [
+        "Mola saatinde serbesttir",
+        "Amir görmezse sorun olmaz",
+        "Yalnızca gece vardiyasında yasaktır"
+       ],
+       "aciklama": "Kanundaki sınırlı istisnalar dışında yasaktır."
+      }
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 28; 4207 sayılı Kanun. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    }
+   ]
+  },
+  {
+   "id": "teknik",
+   "ad": "Teknik konular",
+   "simge": "carkli",
+   "dersler": [
+    {
+     "id": "etmenler",
+     "baslik": "Kimyasal, fiziksel, ergonomik etmenler",
+     "ozet": "Koklayamadığın, duyamadığın tehlike de vardır.",
+     "gorsel": "gurultu_makine-kotu",
+     "sayfalar": [
+      {
+       "baslik": "Kimyasal",
+       "metin": "Ne ile çalıştığını bilmeden çalışma. Her tehlikeli kimyasalın Türkçe güvenlik bilgi formu olmalıdır.",
+       "maddeler": [
+        "Etiketi oku, işaretin anlamını öğren.",
+        "Kimyasalı su ya da içecek şişesine koyma.",
+        "İki temizlik ürününü karıştırma."
+       ]
+      },
+      {
+       "baslik": "Gürültü",
+       "metin": "Yanındakine sesini duyurmak için bağırıyorsan gürültü fazla olabilir. Kesin sonuç ölçümle bulunur.",
+       "maddeler": [
+        "80 dB(A) aşılırsa işveren kulak koruyucuyu hazır bulundurur.",
+        "85 dB(A)'ya ulaşınca kullanılmasını sağlar ve denetler.",
+        "87 dB(A) sınır değerdir, aşılmaz."
+       ]
+      },
+      {
+       "baslik": "Titreşim, sıcak ve ışık",
+       "metin": "El aletinin titreşimi parmaklarda beyazlama ve uyuşma yapabilir. Aşırı sıcak ve soğuk da vücudu zorlar.",
+       "maddeler": [
+        "Bakımlı alet daha az titrer.",
+        "Sıcakta sık su iç, gölgede ara ver.",
+        "Kaynak ışığına korumasız bakma."
+       ]
+      },
+      {
+       "baslik": "Ergonomi",
+       "metin": "İş insana uydurulmalıdır, insan işe değil.",
+       "maddeler": [
+        "Tezgâhı dirsek hizana yakın ayarla.",
+        "Sık kullandığını uzanmadan alabileceğin yere koy.",
+        "Aynı hareketi uzun süre yapıyorsan işi değiştirerek dinlen."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Etiketsiz bidonda berrak bir sıvı var. Ne yaparsın?",
+       "dogru": "Kullanmam, bildirir, ayırttırırım",
+       "yanlislar": [
+        "Koklayıp anlamaya çalışırım",
+        "Su sanıp dökerim",
+        "Parmağımla denerim"
+       ],
+       "aciklama": "Koklamak ya da dokunmak zehirlenmeye ve yanığa yol açabilir."
+      },
+      {
+       "soru": "Gürültü 85 dB(A)'ya ulaştı. Kulak koruyucu için hangisi doğrudur?",
+       "dogru": "Kullanılması zorunludur ve denetlenir",
+       "yanlislar": [
+        "İsteyen kullanır",
+        "Yalnızca yeni başlayan işçiler kullanır",
+        "Kulağa pamuk koymak yeterlidir"
+       ],
+       "aciklama": "En yüksek eylem değerinde kullanım sağlanır ve denetlenir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Bir kimyasalın tehlikelerini en ayrıntılı nereden öğrenirsin?",
+       "dogru": "Türkçe güvenlik bilgi formundan",
+       "yanlislar": [
+        "Şişenin renginden",
+        "Kokusundan",
+        "Fiyat listesinden"
+       ],
+       "aciklama": "Form, tehlikeyi, korunmayı ve ilk yardımı anlatır."
+      },
+      {
+       "soru": "Gürültüyü azaltmanın öncelikli yolu hangisidir?",
+       "dogru": "Makineyi kapatmak ya da yalıtmak",
+       "yanlislar": [
+        "Kulaklık renklerini çeşitlendirmek",
+        "Müzik çalmak",
+        "Çalışanları alıştırmak"
+       ],
+       "aciklama": "Gürültüyle kaynağında mücadele edilir."
+      }
+     ],
+     "kaynak": "Gürültü Yönetmeliği md. 5, 8, 9 (28/7/2013); Titreşim Yönetmeliği (22/8/2013); Kimyasal Maddeler Yönetmeliği md. 6, 9 (12/8/2013). Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "elle_tasima",
+     "baslik": "Elle kaldırma ve taşıma",
+     "ozet": "Belin bir vinç değil. Önce yükü taşımamanın yolunu ara.",
+     "gorsel": "bel_incinme-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Önce araç",
+       "metin": "İşveren, yükü mümkünse elle taşıtmayacak düzeni kurar. Taşıma arabası, transpalet ve kaldırma aracı bunun içindir.",
+       "maddeler": [
+        "Ağır yükü böl.",
+        "Yükü bel hizasında depola.",
+        "Tek kişiye fazlaysa yardım iste."
+       ]
+      },
+      {
+       "baslik": "Riski artıranlar",
+       "metin": "Yalnızca ağırlık önemli değildir.",
+       "maddeler": [
+        "Büyük, kaygan, tutacaksız ya da içi oynayan yük.",
+        "Gövdeden uzakta tutmak, belden dönmek, eğilmek.",
+        "Dar alan, bozuk zemin, uzun mesafe, yetersiz dinlenme."
+       ]
+      },
+      {
+       "baslik": "Kaldırman gerekiyorsa",
+       "metin": "Acele etme, yolu önce gözden geçir.",
+       "maddeler": [
+        "Yükün yakınına gel, ayaklarını omuz genişliğinde aç.",
+        "Dizlerini bük, sırtını doğal duruşunda tut.",
+        "Yükü gövdene yakın tut.",
+        "Belden değil, ayaklarınla dön."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Ağır koliyi 40 metre taşıman gerekiyor. İlk ne ararsın?",
+       "dogru": "Taşıma arabası ya da transpalet",
+       "yanlislar": [
+        "Bel korsesi",
+        "Daha kısa bir yol",
+        "Hız kazandıracak bir eğim"
+       ],
+       "aciklama": "Mekanik yardım elle taşımadan önce gelir."
+      },
+      {
+       "soru": "Yük kucağındayken yön değiştireceksin. Nasıl dönersin?",
+       "dogru": "Ayaklarımla adım atarak",
+       "yanlislar": [
+        "Yalnızca belimden dönerek",
+        "Yükü bir elime alarak",
+        "Hızla savurarak"
+       ],
+       "aciklama": "Yük altında bel dönmesi incinmenin sık nedenidir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Yükü gövdeye yakın tutmanın yararı nedir?",
+       "dogru": "Bele binen zorlanmayı azaltır",
+       "yanlislar": [
+        "Yükü gerçekte hafifletir",
+        "Görüşü kapatır",
+        "Kolların uzamasını sağlar"
+       ],
+       "aciklama": "Uzaktaki yük, bele daha büyük kuvvet uygular."
+      },
+      {
+       "soru": "Hangisi bel incinmesi riskini artırır?",
+       "dogru": "Belden dönerek kaldırmak",
+       "yanlislar": [
+        "Yükü ikiye bölmek",
+        "Bel hizasından almak",
+        "Taşıma arabası kullanmak"
+       ],
+       "aciklama": "Dönme ve eğilme yükle birleşince risk artar."
+      }
+     ],
+     "kaynak": "Elle Taşıma İşleri Yönetmeliği md. 5 ve ekler (24/7/2013). Yönetmelikte herkese uygulanacak tek bir kg sınırı yoktur. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "patlama",
+     "baslik": "Parlama ve patlama",
+     "ozet": "Yanıcı buhar, hava ve bir kıvılcım yeter.",
+     "gorsel": "boya_yangini-uzak",
+     "sayfalar": [
+      {
+       "baslik": "Üçü bir araya gelmesin",
+       "metin": "Yanıcı gaz, buhar ya da toz havayla karışır ve bir tutuşturucu bulursa patlayabilir. Un ve odun tozu da patlar.",
+       "maddeler": [
+        "Tutuşturucu yalnızca alev değildir.",
+        "Kıvılcım, sıcak yüzey, statik elektrik ve uygun olmayan elektrikli alet de tutuşturur."
+       ]
+      },
+      {
+       "baslik": "Önlem sırası",
+       "metin": "İşveren üç adımı bu sırayla uygular.",
+       "maddeler": [
+        "Patlayıcı ortamın oluşmasını önle: sızıntıyı gider, havalandır.",
+        "Önlenemiyorsa tutuşmayı önle.",
+        "Patlama olursa insanları etkilemeyecek düzeni kur."
+       ]
+      },
+      {
+       "baslik": "Sen ne yaparsın?",
+       "metin": "Patlayıcı ortam oluşabilecek yerlerin girişinde uyarı işareti bulunur.",
+       "maddeler": [
+        "İzinsiz ateşli iş yapma, telefon ve uygun olmayan alet sokma.",
+        "Kapların kapağını kapalı tut.",
+        "Gaz kokusu alırsan elektrik düğmesine dokunma, uzaklaş, haber ver."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Kazan dairesinde gaz kokusu var, ışık kapalı. Ne yaparsın?",
+       "dogru": "Düğmeye dokunmadan çıkar, haber veririm",
+       "yanlislar": [
+        "Işığı açıp kaçağın yerini kendim ararım",
+        "Çakmakla kaçağı bulurum",
+        "Fanın fişini takarım"
+       ],
+       "aciklama": "Elektrik düğmesinin kıvılcımı gazı tutuşturabilir."
+      },
+      {
+       "soru": "Un tozu havada asılıyken neden tehlikelidir?",
+       "dogru": "Kıvılcımla patlayabilir",
+       "yanlislar": [
+        "Yalnızca görüşü azaltır",
+        "Zemini kayganlaştırır",
+        "Tehlikesi yoktur"
+       ],
+       "aciklama": "Havadaki yanıcı ince toz patlayıcı ortam oluşturur."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Patlamadan korunmada ilk adım hangisidir?",
+       "dogru": "Patlayıcı ortamın oluşmasını önlemek",
+       "yanlislar": [
+        "Yangın tüpü sayısını artırmak",
+        "Herkese baret vermek",
+        "Patlamadan sonra hızlı tahliye yapmak"
+       ],
+       "aciklama": "Sonraki adımlar tutuşmayı ve etkiyi önlemektir."
+      },
+      {
+       "soru": "Solvent aktarırken kapların topraklanması neyi önler?",
+       "dogru": "Statik elektrik kıvılcımını",
+       "yanlislar": [
+        "Solventin donmasını",
+        "Kapların zamanla paslanmasını",
+        "Kokunun yayılmasını"
+       ],
+       "aciklama": "Akış sırasında biriken yük kıvılcım çıkarabilir."
+      }
+     ],
+     "kaynak": "Çalışanların Patlayıcı Ortamların Tehlikelerinden Korunması Hakkında Yönetmelik (30/4/2013). Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "yangin",
+     "baslik": "Yangın",
+     "ozet": "İlk anda küçüktür. Doğru tüp ve açık bir kaçış yolu gerekir.",
+     "gorsel": "boya_yangini-kotu",
+     "sayfalar": [
+      {
+       "baslik": "Yangın sınıfları",
+       "metin": "Söndürücü yanan maddeye göre seçilir.",
+       "maddeler": [
+        "A: odun, kâğıt, kumaş. Çok maksatlı kuru toz ya da sulu söndürücü.",
+        "B: benzin, boya, solvent. Kuru toz, karbondioksit ya da köpük.",
+        "C: gaz. Kuru toz ya da karbondioksit.",
+        "D: metal. Kuru metal tozu.",
+        "Enerji altındaki cihaza ve yanan yağa su sıkma."
+       ]
+      },
+      {
+       "baslik": "Önce haber ver",
+       "metin": "Yangını gören önce uyarır. Söndürmeyi yalnızca yangın küçükse, eğitimliysen ve arkanda çıkış varsa dene.",
+       "maddeler": [
+        "Alarmı çalıştır, 112'yi ara.",
+        "Çıkışı arkana al.",
+        "Tüp bitti ve yangın sürüyorsa çık, kapıyı kapat."
+       ]
+      },
+      {
+       "baslik": "Tüp nasıl kullanılır?",
+       "metin": "Dört adımı sırayla uygula.",
+       "maddeler": [
+        "Pimi çek.",
+        "Hortumu alevin dibine tut.",
+        "Tetiği sık.",
+        "Tabanı sağa sola süpür."
+       ]
+      },
+      {
+       "baslik": "Cihaz hazır mı?",
+       "metin": "Söndürücü görünür yerde durur, önü ve arkası kapatılmaz. Yılda bir kontrol edilir.",
+       "maddeler": [
+        "Göstergesine ve kontrol tarihine bak.",
+        "Cihaza ulaşma mesafesi en fazla 25 metredir."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Yağ tavası alev aldı. Hangisi yangını büyütür?",
+       "dogru": "Üstüne su dökmek",
+       "yanlislar": [
+        "Ocağı kapatmak",
+        "Kapağını kapatmak",
+        "Yangın battaniyesi örtmek"
+       ],
+       "aciklama": "Su, kızgın yağın altında buharlaşıp yağı sıçratır."
+      },
+      {
+       "soru": "Tüpü alevin neresine tutarsın?",
+       "dogru": "Dibine",
+       "yanlislar": [
+        "Tepesine",
+        "Dumanına",
+        "Karşı duvara"
+       ],
+       "aciklama": "Yakıtın bulunduğu taban söndürülür."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Boya ve tiner yangını hangi sınıftadır?",
+       "dogru": "B sınıfı",
+       "yanlislar": [
+        "A sınıfı",
+        "C sınıfı",
+        "D sınıfı"
+       ],
+       "aciklama": "Yanıcı sıvılar B sınıfıdır."
+      },
+      {
+       "soru": "Bir tüpü kullandın, yangın büyüyor. Ne yaparsın?",
+       "dogru": "Çıkar, kapıyı kapatır, toplanma yerine giderim",
+       "yanlislar": [
+        "Alevin arkasına geçip ikinci tüpü ararım",
+        "Eşyaları kurtarırım",
+        "Pencereleri açıp beklerim"
+       ],
+       "aciklama": "Büyüyen yangın itfaiyenin işidir."
+      }
+     ],
+     "kaynak": "Binaların Yangından Korunması Hakkında Yönetmelik md. 99 (taşınabilir söndürme cihazları). Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "is_ekipmani",
+     "baslik": "İş ekipmanının güvenli kullanımı",
+     "ozet": "Dönen parça bekler, elin geldiğinde durmaz.",
+     "gorsel": "makine_el-kotu",
+     "sayfalar": [
+      {
+       "baslik": "Koruyucular yerinde kalır",
+       "metin": "Hareketli parçaya erişimi koruyucu engeller. Koruyucu kolayca çıkarılamaz ve devre dışı bırakılamaz olmalıdır.",
+       "maddeler": [
+        "Koruyucusuz makineyi çalıştırma.",
+        "Sensörü bantlama, çift el kumandasını sabitleme.",
+        "Acil durdurma düğmesinin yerini bil."
+       ]
+      },
+      {
+       "baslik": "Bakım, duran makinede yapılır",
+       "metin": "Sıkışan parçayı makine çalışırken almaya kalkma.",
+       "maddeler": [
+        "Durdur, enerjisini kes, kilitle, etiketle.",
+        "Kalan enerjiyi boşalt: basınç, yay, asılı parça.",
+        "Çalışmadığını dene, sonra elini uzat."
+       ]
+      },
+      {
+       "baslik": "Araçlar ve kaldırma",
+       "metin": "Forklifti yalnızca yetkili kişi kullanır. Yükün altından geçilmez, çatalın üstünde insan kaldırılmaz.",
+       "maddeler": [
+        "Azami yük levhasına uy.",
+        "Görüş kapalıysa geri sür ya da işaretçi kullan.",
+        "Kaldırma araçlarının periyodik kontrolü zamanında yapılır."
+       ]
+      },
+      {
+       "baslik": "Giysi ve takı",
+       "metin": "Bol kol, kolye, yüzük ve açık uzun saç dönen parçaya dolanır.",
+       "maddeler": [
+        "Dönen parçada eldiven de tehlikeli olabilir. Talimata bak."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Preste parça sıkıştı. İlk ne yaparsın?",
+       "dogru": "Makineyi durdurur, enerjisini keserim",
+       "yanlislar": [
+        "Elimle hızlıca çekerim",
+        "Makine çalışırken uzun bir çubukla iterim",
+        "Koruyucuyu açıp beklerim"
+       ],
+       "aciklama": "Makine beklenmedik anda çalışabilir."
+      },
+      {
+       "soru": "Işıklı sensör işi yavaşlatıyor, üstünü bantladılar. Ne dersin?",
+       "dogru": "Durdururum, koruma devre dışı bırakılamaz",
+       "yanlislar": [
+        "Hızlandığı için iyi fikir",
+        "Yalnızca deneyimli usta kullanırsa sorun olmaz",
+        "Bant şeffafsa olur"
+       ],
+       "aciklama": "Etkisizleştirilen koruyucu, koruyucusuz makine demektir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Bakımdan önce makineyi kilitleyip etiketlemenin amacı nedir?",
+       "dogru": "Beklenmedik çalışmayı önlemek",
+       "yanlislar": [
+        "Makinenin çalınmasını önlemek",
+        "Bakım süresini kısaltmak",
+        "Garantiyi korumak"
+       ],
+       "aciklama": "Başka biri düğmeye bassa da makine çalışmaz."
+      },
+      {
+       "soru": "Raftan ürün almak için forklift çatalında yükselmek neden yasaktır?",
+       "dogru": "Çatal insan kaldırmak için yapılmamıştır",
+       "yanlislar": [
+        "Forklift yavaşlar",
+        "Forkliftin aküsü daha çabuk boşalabilir",
+        "Yalnızca yağmurda yasaktır"
+       ],
+       "aciklama": "İnsan, yalnızca bu iş için tasarlanan ekipmanla kaldırılır."
+      }
+     ],
+     "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Ek-1 (2.4, 2.8, 2.13, 3.1, 3.2) ve Ek-3. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "ekran",
+     "baslik": "Ekranlı araçlarla çalışma",
+     "ozet": "Boyun, bilek ve göz sessizce yorulur.",
+     "gorsel": "av_ofis-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Ekran ve koltuk",
+       "metin": "Ekran, sana uygun uzaklıkta ve göz hizasında olmalıdır.",
+       "maddeler": [
+        "Dizüstünü yükselt, ayrı klavye kullan.",
+        "Sırtını koltuğa daya, ayakların yere bassın.",
+        "Klavyeyi dirsek hizanda tut."
+       ]
+      },
+      {
+       "baslik": "Göz ve ışık",
+       "metin": "Pencere ışığı ekranda parlamasın.",
+       "maddeler": [
+        "Ekranı pencereye dik yerleştir.",
+        "Gözünü kısa sürelerle uzağa bakarak dinlendir.",
+        "İşe başlamadan önce ve görme şikâyetinde göz muayenesi yapılır."
+       ]
+      },
+      {
+       "baslik": "Ara ver",
+       "metin": "İşveren, düzenli ara ya da başka işle dönüşüm sağlayacak şekilde planlama yapar.",
+       "maddeler": [
+        "Kalk, yürü, omzunu gevşet.",
+        "Telefonu boynunla tutma."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Dizüstünde çalışırken boynun ağrıyor. İlk düzeltme hangisi?",
+       "dogru": "Ekranı göz hizasına yükseltmek",
+       "yanlislar": [
+        "Ekran parlaklığını artırmak",
+        "Koltuğu alçaltmak",
+        "Daha hızlı yazmak"
+       ],
+       "aciklama": "Alçak ekran başı öne eğdirir."
+      },
+      {
+       "soru": "Ekranın arkasında parlak pencere var. Ne yaparsın?",
+       "dogru": "Ekranı pencereye dik çeviririm",
+       "yanlislar": [
+        "Gözlerimi kısarım",
+        "Yazıları küçültürüm",
+        "Işıkları kapatırım"
+       ],
+       "aciklama": "Yansıma ve parlama böyle azalır."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Ekranlı araçla çalışanların göz muayenesi ne zaman yapılır?",
+       "dogru": "İşe başlamadan önce ve şikâyet olunca",
+       "yanlislar": [
+        "Yalnızca emeklilikte",
+        "Yalnızca gözlük takanlarda, yılda bir kez",
+        "Hiçbir zaman gerekmez"
+       ],
+       "aciklama": "Muayene sonucuna göre uygun araç gereç sağlanır."
+      },
+      {
+       "soru": "Uzun ekran işinde hangisi uygundur?",
+       "dogru": "Düzenli ara vermek ya da iş değiştirmek",
+       "yanlislar": [
+        "Öğle arasını atlamak",
+        "Aynı duruşta kalmak",
+        "Araları biriktirip gün sonunda kullanmak"
+       ],
+       "aciklama": "Yönetmelik periyodik ara ya da dönüşüm ister."
+      }
+     ],
+     "kaynak": "Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik md. 6, 7, 9 ve ek (16/4/2013). Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "elektrik",
+     "baslik": "Elektrik",
+     "ozet": "Görünmez, sesi yoktur, ikinci şans vermez.",
+     "gorsel": "pano_bakim-kesik",
+     "sayfalar": [
+      {
+       "baslik": "Tehlike nerede?",
+       "metin": "Açık pano, soyulmuş kablo, ıslak zemin ve bozuk topraklama en sık karşılaşılan tehlikelerdir.",
+       "maddeler": [
+        "Ezilmiş ya da bantlı kabloyu kullanma.",
+        "Üçlü prizi üçlü prize takma.",
+        "Islak elle fişe dokunma."
+       ]
+      },
+      {
+       "baslik": "Yetkili olmayan dokunmaz",
+       "metin": "Panoyu yalnızca ehliyetli ve görevlendirilmiş kişi açar.",
+       "maddeler": [
+        "Enerjiyi kes.",
+        "Kilitle ve etiketle.",
+        "Gerilim olmadığını ölç.",
+        "Gerekiyorsa topraklama ve kısa devre yap."
+       ]
+      },
+      {
+       "baslik": "Biri çarpılırsa",
+       "metin": "Ona hemen dokunma, akım sana da geçer.",
+       "maddeler": [
+        "Önce şalteri kapat.",
+        "112'yi ara.",
+        "Solumuyorsa kalp masajına başla.",
+        "Yüksek gerilimde yaklaşma, kesildiği doğrulanmadan bekle."
+       ]
+      },
+      {
+       "baslik": "Kaçak akım rölesi",
+       "metin": "Akım kaçağını algılayıp devreyi hızla keser. Sürekli atıyorsa bir arıza vardır.",
+       "maddeler": [
+        "Röleyi devre dışı bırakma.",
+        "Deneme düğmesiyle düzenli dene."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Arkadaşın kabloya yapışmış, titriyor. İlk ne yaparsın?",
+       "dogru": "Şalteri kapatırım",
+       "yanlislar": [
+        "Kolundan çekerim",
+        "Üstüne su dökerim",
+        "Omzundan sarsarım"
+       ],
+       "aciklama": "Akım kesilmeden dokunan da çarpılır."
+      },
+      {
+       "soru": "Kaçak akım rölesi sürekli atıyor. Ne yaparsın?",
+       "dogru": "Kullanmayı bırakır, yetkiliye bildiririm",
+       "yanlislar": [
+        "Röleyi sökerim",
+        "Şalteri bantla sabitlerim",
+        "Attıkça yeniden kaldırır, işe devam ederim"
+       ],
+       "aciklama": "Atması bir kaçak olduğunu gösterir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Panoda çalışmadan önce kilitlemeden sonra ne yapılır?",
+       "dogru": "Gerilim olmadığı ölçülür",
+       "yanlislar": [
+        "Eldiven çıkarılır",
+        "Pano kapağı sökülür",
+        "Şalter yeniden açılır"
+       ],
+       "aciklama": "Yanlış şalter kapatılmış olabilir; ölçmeden güvenilmez."
+      },
+      {
+       "soru": "Uzatma kablosunun izolasyonu soyulmuş. Doğrusu nedir?",
+       "dogru": "Kullanımdan kaldırmak",
+       "yanlislar": [
+        "Bantlayıp kullanmak",
+        "Halının altından geçirmek",
+        "Yalnızca kuru günde kullanmak"
+       ],
+       "aciklama": "Hasarlı kablo çarpılma ve yangın sebebidir."
+      }
+     ],
+     "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Ek-1. Elektrikte güvenli çalışma adımları genel iş güvenliği bilgisidir, uzman onayı bekliyor. Genel ilk yardım bilgisi; hekim ya da ilk yardım eğitmeni onayı bekliyor."
+    },
+    {
+     "id": "kaza_nedenleri",
+     "baslik": "Kazaların sebepleri ve korunma",
+     "ozet": "Kaza kader değildir. Arkasında bir zincir vardır.",
+     "gorsel": "merdiven_dusme-kotu",
+     "sayfalar": [
+      {
+       "baslik": "Tehlike, risk, kaza",
+       "metin": "Tehlike zarar verebilecek şeydir. Risk, o zararın olma ihtimali ile ağırlığının birleşimidir.",
+       "maddeler": [
+        "Islak zemin tehlikedir.",
+        "Oradan her gün yüz kişinin geçmesi riski büyütür."
+       ]
+      },
+      {
+       "baslik": "Görünen ve kök neden",
+       "metin": "\"Dikkatsizdi\" demek nedeni bulmaz. Neden diye sormayı sürdür.",
+       "maddeler": [
+        "Merdivenden düştü. Neden? Merdiven kaydı.",
+        "Neden? Lastiği aşınmıştı.",
+        "Neden? Kimse düzenli kontrol etmiyordu.",
+        "Çözüm: kontrol düzeni ve uygun ekipman."
+       ]
+      },
+      {
+       "baslik": "Risk değerlendirmesi",
+       "metin": "İşveren tehlikeleri belirler, riskleri derecelendirir ve önlem alır. Çalışanların görüşü alınır.",
+       "maddeler": [
+        "Çok tehlikelide en geç 2, tehlikelide 4, az tehlikelide 6 yılda bir yenilenir.",
+        "Kaza, yeni makine ya da yöntem değişikliğinde beklemeden yenilenir."
+       ]
+      },
+      {
+       "baslik": "El merdiveni",
+       "metin": "El merdiveni kısa süreli ve düşük riskli iş içindir.",
+       "maddeler": [
+        "Sağlam ve düz zemine kur, kaymasını önle.",
+        "Yüzün merdivene dönük, üç noktadan tutunarak çık.",
+        "Son basamağa çıkma, yana uzanma."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "\"İşçi dikkatsizdi\" sonucu neden yetersizdir?",
+       "dogru": "Kök nedeni ve önlemi göstermez",
+       "yanlislar": [
+        "Çok uzun olduğu için",
+        "Her zaman yanlış olduğu için",
+        "Yalnızca hekim yazabildiği için"
+       ],
+       "aciklama": "Aynı koşul başka birini de yaralar."
+      },
+      {
+       "soru": "Merdivende rafın ucuna uzanman gerekiyor. Ne yaparsın?",
+       "dogru": "İner, merdiveni yaklaştırırım",
+       "yanlislar": [
+        "Bir ayağımı rafa koyarım",
+        "Merdiveni üstündeyken kaydırırım",
+        "Son basamağa çıkıp uzanırım"
+       ],
+       "aciklama": "Yana uzanmak dengeyi bozar."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Yeni bir makine geldi. Risk değerlendirmesi ne olur?",
+       "dogru": "Beklemeden yenilenir",
+       "yanlislar": [
+        "Süresi dolunca bakılır",
+        "Yalnızca kaza olursa bakılır",
+        "Makineyi satan firma yapar"
+       ],
+       "aciklama": "Değişen koşul yeni tehlike getirir."
+      },
+      {
+       "soru": "Çok tehlikeli işyerinde risk değerlendirmesi en geç kaç yılda bir yenilenir?",
+       "dogru": "2 yılda bir",
+       "yanlislar": [
+        "5 yılda bir",
+        "6 yılda bir",
+        "10 yılda bir"
+       ],
+       "aciklama": "Tehlikelide 4, az tehlikelide 6 yıldır."
+      }
+     ],
+     "kaynak": "İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği md. 7-12; İş Ekipmanları Yönetmeliği Ek-2 md. 4. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "isaretler",
+     "baslik": "Güvenlik ve sağlık işaretleri",
+     "ozet": "Rengini bilirsen yazıyı okumadan anlarsın.",
+     "gorsel": "boya_yangini-sondu",
+     "sayfalar": [
+      {
+       "baslik": "Dört temel anlam",
+       "metin": "İşaretin rengi ve biçimi ne istediğini söyler.",
+       "maddeler": [
+        "Kırmızı daire: yasak. Yapma.",
+        "Sarı üçgen: uyarı. Dikkat et.",
+        "Mavi daire: zorunlu. Bunu yap.",
+        "Yeşil kare ya da dikdörtgen: acil çıkış ve ilk yardım."
+       ]
+      },
+      {
+       "baslik": "Kırmızı kare",
+       "metin": "Kırmızı kare ya da dikdörtgen yangınla mücadele donanımının yerini gösterir.",
+       "maddeler": [
+        "Söndürücü, hortum, alarm düğmesi."
+       ]
+      },
+      {
+       "baslik": "İşaret tek başına yetmez",
+       "metin": "İşaret, tehlike yeterince azaltılamadığında kullanılan tamamlayıcı bir önlemdir.",
+       "maddeler": [
+        "Önünü kapatma, boyatma.",
+        "Sesli alarmı ve el işaretlerini de öğren.",
+        "Anlamadığın işareti sor."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Mavi daire içinde kulaklık resmi gördün. Ne anlarsın?",
+       "dogru": "Kulak koruyucu takmak zorunlu",
+       "yanlislar": [
+        "Kulaklıkla müzik dinlemek yasak",
+        "İleride gürültü bitiyor",
+        "Kulaklık satışı var"
+       ],
+       "aciklama": "Mavi daire bir zorunluluk bildirir."
+      },
+      {
+       "soru": "Sarı üçgen içinde şimşek ne demektir?",
+       "dogru": "Elektrik tehlikesi",
+       "yanlislar": [
+        "Hızlı yürü",
+        "Şarj noktası",
+        "Elektrikçi odası boş"
+       ],
+       "aciklama": "Sarı üçgen uyarı işaretidir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Yangın söndürücünün yerini hangi işaret gösterir?",
+       "dogru": "Kırmızı kare",
+       "yanlislar": [
+        "Yeşil daire",
+        "Mavi üçgen",
+        "Sarı daire"
+       ],
+       "aciklama": "Yangınla mücadele işaretleri kırmızı zeminli karedir."
+      },
+      {
+       "soru": "Duman var, çıkışı arıyorsun. Hangi renge yönelirsin?",
+       "dogru": "Yeşile",
+       "yanlislar": [
+        "Maviye",
+        "Sarıya",
+        "Mora"
+       ],
+       "aciklama": "Acil çıkış ve ilk yardım işaretleri yeşildir."
+      }
+     ],
+     "kaynak": "Sağlık ve Güvenlik İşaretleri Yönetmeliği (11/9/2013). Renk ve biçimleri gösteren ekin resmî metnine ulaşılamadı; bilgi yaygın kullanıma göre yazıldı, uzman özellikle bakmalı."
+    },
+    {
+     "id": "kkd",
+     "baslik": "Kişisel koruyucu donanım",
+     "ozet": "Son savunma hattın. Doğru seçilmezse sahte güven verir.",
+     "gorsel": "gurultu_makine-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Ne zaman kullanılır?",
+       "metin": "Risk toplu korumayla yeterince azaltılamadığında kişisel koruyucu devreye girer.",
+       "maddeler": [
+        "İşveren ücretsiz verir.",
+        "CE işareti ve Türkçe kullanım kılavuzu bulunur.",
+        "Nasıl kullanılacağı uygulamalı gösterilir."
+       ]
+      },
+      {
+       "baslik": "Doğru olanı seç",
+       "metin": "Her maske her tehlikeyi tutmaz.",
+       "maddeler": [
+        "Toz maskesi gazı ve buharı tutmaz.",
+        "Gaz maskesi oksijen eksikliğinde işe yaramaz.",
+        "Kimyasala uygun eldiveni bilgi formundan öğren.",
+        "Taşlamada göz koruması şarttır."
+       ]
+      },
+      {
+       "baslik": "Tak, kontrol et, koru",
+       "metin": "Yüze oturmayan maske sızdırır.",
+       "maddeler": [
+        "Her kullanımdan önce yırtık ve çatlak ara.",
+        "Darbe almış bareti değiştir.",
+        "Kirli maskeyi cebinde taşıma, başkasıyla paylaşma."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Solvent buharı var, elinde toz maskesi var. Yeterli mi?",
+       "dogru": "Hayır, buharı tutmaz",
+       "yanlislar": [
+        "Evet, iki tane takarsam",
+        "Evet, kısa sürede",
+        "Evet, ıslatırsam"
+       ],
+       "aciklama": "Buhar için uygun gaz filtresi, oksijen azsa hava beslemeli cihaz gerekir."
+      },
+      {
+       "soru": "Baretin üstüne ağır bir parça düştü, çatlak görünmüyor. Ne yaparsın?",
+       "dogru": "Değiştirilmesini isterim",
+       "yanlislar": [
+        "Boyayıp kullanırım",
+        "Ters takarım",
+        "İçine bez koyarım"
+       ],
+       "aciklama": "Darbe, gözle görünmeyen hasar bırakabilir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Koruyucu donanımın parasını kim öder?",
+       "dogru": "İşveren, tamamını",
+       "yanlislar": [
+        "Çalışan, tamamını",
+        "İkisi yarı yarıya",
+        "Yalnızca ilk alışta işveren"
+       ],
+       "aciklama": "Donanım çalışana ücretsiz verilir."
+      },
+      {
+       "soru": "Maskenin kenarından nefesin kaçıyor. Bu ne demektir?",
+       "dogru": "Yüze oturmuyor, korumuyor",
+       "yanlislar": [
+        "Filtre iyi çalışıyor",
+        "Maske yeni demektir",
+        "Soluk almak kolaylaşmıştır"
+       ],
+       "aciklama": "Sızdıran maskeden kirli hava da girer."
+      }
+     ],
+     "kaynak": "Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik md. 5-8. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "guvenlik_kulturu",
+     "baslik": "Güvenlik kültürü",
+     "ozet": "Kimse bakmıyorken de doğru olanı yapmak.",
+     "gorsel": "makine_el-iyi",
+     "sayfalar": [
+      {
+       "baslik": "Kural kimin için?",
+       "metin": "Güvenlik kültürü, kuralın denetim için değil eve sağ dönmek için uygulandığı yerdir.",
+       "maddeler": [
+        "Ustanın kestirme yolu yeni gelenin kuralı olur.",
+        "\"Hep böyle yaptık\" kanıt değildir."
+       ]
+      },
+      {
+       "baslik": "Konuş ve dinle",
+       "metin": "Tehlikeyi söyleyen kişi cezalandırılmamalıdır.",
+       "maddeler": [
+        "Kişiyi değil, davranışı ve koşulu konuş.",
+        "Seni uyarana teşekkür et.",
+        "Ramak kalayı paylaş."
+       ]
+      },
+      {
+       "baslik": "Eğitim ne zaman yapılır?",
+       "metin": "İşe başlamadan önce en az iki saat, uygulamalı ve yüz yüze işe başlama eğitimi verilir. Temel eğitim bunun ayrıca yapılan bölümüdür.",
+       "maddeler": [
+        "Az tehlikelide 8, tehlikelide 12, çok tehlikelide 16 ders saatidir.",
+        "Tekrarı 3, 2 ve 1 yılda birdir.",
+        "Altı aydan uzun ayrılıktan sonra bilgi yenileme eğitimi yapılır."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Usta \"Koruyucuyu çıkar, hızlı olur\" dedi. Ne yaparsın?",
+       "dogru": "Çıkarmam, nedenini söyler, bildiririm",
+       "yanlislar": [
+        "Usta bilir, çıkarırım",
+        "Yalnızca bugün çıkarır, yarın geri takarım",
+        "Ustaya çıkarttırırım"
+       ],
+       "aciklama": "Güvenlik donanımı keyfi olarak çıkarılmaz."
+      },
+      {
+       "soru": "Yeni gelen arkadaşın seni baret konusunda uyardı. Ne yaparsın?",
+       "dogru": "Teşekkür edip takarım",
+       "yanlislar": [
+        "Kıdemimi hatırlatırım",
+        "Onu amire şikâyet ederim",
+        "Duymazdan gelirim"
+       ],
+       "aciklama": "Uyarının kolay olduğu yerde kaza azalır."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "İşe başlama eğitimi ne zaman verilir?",
+       "dogru": "İşe başlamadan önce",
+       "yanlislar": [
+        "İlk ayın sonunda",
+        "İlk kazadan sonra",
+        "Deneme süresi bitince"
+       ],
+       "aciklama": "En az iki saat, uygulamalı ve yüz yüzedir."
+      },
+      {
+       "soru": "Çok tehlikeli işyerinde temel eğitim en geç ne sıklıkla tekrarlanır?",
+       "dogru": "Yılda bir",
+       "yanlislar": [
+        "İki yılda bir",
+        "Üç yılda bir",
+        "Beş yılda bir"
+       ],
+       "aciklama": "Tehlikelide iki, az tehlikelide üç yılda birdir."
+      }
+     ],
+     "kaynak": "Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik md. 6-11; 6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 17, 19. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "acil_durum",
+     "baslik": "Acil durum, tahliye ve kurtarma",
+     "ozet": "Alarm çaldığında düşünmeye değil, yürümeye başla.",
+     "gorsel": "yol",
+     "sayfalar": [
+      {
+       "baslik": "Plan önceden yapılır",
+       "metin": "Acil durum planı; yangın, patlama, kimyasal yayılım, deprem ve sel gibi olayları kapsar. Kaçış yolları krokide gösterilir.",
+       "maddeler": [
+        "En yakın iki çıkışını bil.",
+        "Toplanma yerini bil.",
+        "Söndürme, kurtarma, koruma ve ilk yardım ekiplerini tanı."
+       ]
+      },
+      {
+       "baslik": "Alarm çaldığında",
+       "metin": "İşi güvenli biçimde durdur ve çık.",
+       "maddeler": [
+        "Asansöre binme.",
+        "Eşya için geri dönme.",
+        "Dumanda eğilerek ilerle.",
+        "Kapıyı ardından kapat, kilitleme.",
+        "Toplanma yerinde sayıma katıl."
+       ]
+      },
+      {
+       "baslik": "Kurtarma ekibin işidir",
+       "metin": "Plansız kurtarmaya girenler sık sık ikinci kurban olur.",
+       "maddeler": [
+        "Uygun donanım yoksa girme.",
+        "Eksik kişiyi görevliye söyle."
+       ]
+      },
+      {
+       "baslik": "Tatbikat",
+       "metin": "Acil durum tatbikatı en geç yılda bir yapılır.",
+       "maddeler": [
+        "Görülen eksik, plana işlenir.",
+        "Tatbikatı gerçek gibi ciddiye al."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Alarm çaldı, telefonun masada kaldı. Ne yaparsın?",
+       "dogru": "Çıkmayı sürdürürüm",
+       "yanlislar": [
+        "Koşup alırım",
+        "Arkadaşımı yollarım",
+        "Asansörle dönerim"
+       ],
+       "aciklama": "Eşya için geri dönmek can kaybettirir."
+      },
+      {
+       "soru": "Toplanma yerinde bir arkadaşın yok. Ne yaparsın?",
+       "dogru": "Son görüldüğü yeri görevliye söylerim",
+       "yanlislar": [
+        "Tek başıma içeri girerim",
+        "Eve gitmiş olabileceğini düşünüp beklerim",
+        "Sayım bitince söylerim"
+       ],
+       "aciklama": "Arama ve kurtarmayı donanımlı ekip yapar."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Yangında hangi yolla inersin?",
+       "dogru": "Yangın merdiveniyle",
+       "yanlislar": [
+        "Asansörle",
+        "Yük asansörüyle",
+        "Pencereden atlayarak"
+       ],
+       "aciklama": "Asansör durabilir ve dumanla dolabilir."
+      },
+      {
+       "soru": "Acil durum tatbikatı en geç ne sıklıkla yapılır?",
+       "dogru": "Yılda bir",
+       "yanlislar": [
+        "İki yılda bir",
+        "Üç yılda bir",
+        "Beş yılda bir"
+       ],
+       "aciklama": "Tatbikatta görülen eksikler plana işlenir."
+      }
+     ],
+     "kaynak": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik md. 6-13. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    }
+   ]
+  },
+  {
+   "id": "ozgu",
+   "ad": "İşe özgü riskler",
+   "simge": "baret",
+   "dersler": [
+    {
+     "id": "yuksekte",
+     "baslik": "Yüksekte çalışma",
+     "ozet": "Düşme, ölümlü iş kazalarının önde gelen nedenlerindendir.",
+     "gorsel": "ders-yuksek",
+     "sayfalar": [
+      {
+       "baslik": "Önce yükselmemek",
+       "metin": "İşi yerde yapabiliyorsan çıkma. Çıkman gerekiyorsa toplu koruma önce gelir.",
+       "maddeler": [
+        "Korkuluk ve çalışma platformu.",
+        "Yetmiyorsa güvenlik ağı.",
+        "En son, sağlam noktaya bağlı paraşüt tipi kemer."
+       ]
+      },
+      {
+       "baslik": "Kemer tek başına kurtarmaz",
+       "metin": "Bağlı olmayan kemer işe yaramaz.",
+       "maddeler": [
+        "Bağlantı noktasını yetkili kişi belirler.",
+        "Kullanmadan önce dikiş, kanca ve etiketini kontrol et.",
+        "Asılı kalan kişi için kurtarma planı hazır olur."
+       ]
+      },
+      {
+       "baslik": "Boşluk ve kenar",
+       "metin": "Kapaksız boşluk ve korkuluksuz kenar kabul edilmez.",
+       "maddeler": [
+        "Kapağı sabitle ve işaretle.",
+        "Rüzgâr, yağmur ve buzda işi durdur.",
+        "Altından geçişi kapat."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Düz çatıda bir saatlik iş var. İlk tercih hangisi?",
+       "dogru": "Kenara korkuluk kurmak",
+       "yanlislar": [
+        "Kenardan uzak dur demek",
+        "Yalnızca baret takmak",
+        "Halatı bele bağlamak"
+       ],
+       "aciklama": "Toplu koruma kişisel korumadan önce gelir."
+      },
+      {
+       "soru": "Kemerin var, bağlayacak nokta yok. Ne yaparsın?",
+       "dogru": "Çalışmaya başlamam, bildiririm",
+       "yanlislar": [
+        "Kemeri takar, dikkatli çalışırım",
+        "Boruya bağlarım",
+        "Arkadaşıma tuttururum"
+       ],
+       "aciklama": "Uygun bağlantısı olmayan kemer düşmeyi durdurmaz."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Yüksekte korunmada doğru sıra hangisidir?",
+       "dogru": "Yükselmemek, korkuluk, ağ, kemer",
+       "yanlislar": [
+        "Kemer, ağ, korkuluk, yükselmemek",
+        "Baret, kemer, uyarı, korkuluk",
+        "Uyarı, baret, kemer, ağ"
+       ],
+       "aciklama": "Tehlikeden kaçınmak ve toplu koruma başta gelir."
+      },
+      {
+       "soru": "Kemerle asılı kalan işçi için ne hazır olmalıdır?",
+       "dogru": "Hızlı kurtarma planı ve ekipmanı",
+       "yanlislar": [
+        "Yalnızca yedek kemer",
+        "Uzun bir merdiven fotoğrafı",
+        "Ertesi gün için çalışma izni"
+       ],
+       "aciklama": "Uzun süre asılı kalmak dolaşımı bozar."
+      }
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 5; Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği, yüksekte çalışma hükümleri. Mevzuat dışındaki uygulama ayrıntıları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "kapali_alan",
+     "baslik": "Kapalı alan",
+     "ozet": "Kurtarmaya giren ikinci kişi de çoğu kez çıkamaz.",
+     "gorsel": "ders-kapali",
+     "sayfalar": [
+      {
+       "baslik": "Kapalı alan neresidir?",
+       "metin": "Girişi dar, sürekli çalışma için yapılmamış, havası bozulabilen yerdir.",
+       "maddeler": [
+        "Tank, silo, kuyu, rögar, kazan, su deposu."
+       ]
+      },
+      {
+       "baslik": "Girmeden önce",
+       "metin": "İzin olmadan girilmez.",
+       "maddeler": [
+        "Hatları kapat, kilitle.",
+        "Oksijeni, yanıcı ve zehirli gazı dışarıdan, üst, orta ve dipte ölç.",
+        "Temiz hava üfle, ölçümü sürdür.",
+        "Dışarıda gözcü ve kurtarma düzeni bulundur."
+       ]
+      },
+      {
+       "baslik": "Biri içeride bayılırsa",
+       "metin": "Peşinden girme.",
+       "maddeler": [
+        "112'yi ara, hava tüplü solunum cihazı olan ekip iste.",
+        "Havalandır.",
+        "Halatı ve vinci varsa dışarıdan çek.",
+        "Oksijen tüpü açma, yangını körükler."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Arkadaşın tankın dibinde bayıldı. Ne yaparsın?",
+       "dogru": "Girmem, yardım çağırır, havalandırırım",
+       "yanlislar": [
+        "Nefesimi tutup inerim",
+        "Toz maskesi takar, hızla inip çıkarırım",
+        "İpsiz iner, sırtlarım"
+       ],
+       "aciklama": "Kurtarmaya giren de birkaç solukta bayılabilir."
+      },
+      {
+       "soru": "Gaz ölçümü nerede yapılır?",
+       "dogru": "Dışarıdan, üst, orta ve dipte",
+       "yanlislar": [
+        "Yalnızca kapağın ağzında",
+        "İçeri girdikten sonra",
+        "Yalnızca koku varsa"
+       ],
+       "aciklama": "Gazlar ağırlığına göre farklı seviyelerde birikir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Kapalı alanda dışarıdaki gözcünün görevi nedir?",
+       "dogru": "İçeridekini izlemek, girmeden yardım çağırmak",
+       "yanlislar": [
+        "Bayılan olursa hemen içeri girip onu çıkarmak",
+        "Malzeme almaya gitmek",
+        "Mola saatini tutmak"
+       ],
+       "aciklama": "Gözcü yerinden ayrılmaz ve içeri girmez."
+      },
+      {
+       "soru": "Kapalı alan hangi yöntemle havalandırılır?",
+       "dogru": "Temiz hava üfleyerek",
+       "yanlislar": [
+        "Kaynak oksijeni vererek",
+        "Kapağı kapatarak",
+        "Su püskürterek"
+       ],
+       "aciklama": "Saf oksijen yangın tehlikesini büyütür."
+      }
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 5; Kimyasal Maddeler ve Patlayıcı Ortamlar yönetmelikleri. Kapalı alan giriş adımları genel iş güvenliği bilgisidir, uzman onayı bekliyor."
+    },
+    {
+     "id": "sicak_is",
+     "baslik": "Kaynak ve sıcak işler",
+     "ozet": "Kıvılcım söndü sanırsın, bir saat sonra alev alır.",
+     "gorsel": "ders-kaynak",
+     "sayfalar": [
+      {
+       "baslik": "İzin ve çevre",
+       "metin": "Kaynak, kesme ve taşlama için yazılı izin düzeni kur.",
+       "maddeler": [
+        "Yanıcıları uzaklaştır, taşınamayanı yanmaz örtüyle kapat.",
+        "Döşemedeki ve duvardaki delikleri kapat.",
+        "Uygun söndürücüyü yanında tut."
+       ]
+      },
+      {
+       "baslik": "Yangın nöbetçisi",
+       "metin": "Biri yalnızca kıvılcımı izler.",
+       "maddeler": [
+        "İş bitince de alanı gözlemeyi sürdür.",
+        "Gizli kalan kor saatler sonra yangın çıkarabilir."
+       ]
+      },
+      {
+       "baslik": "Kendini koru",
+       "metin": "Kaynak ışığı gözü ve deriyi yakar, dumanı akciğere zarar verir.",
+       "maddeler": [
+        "Kaynak maskesi, deri eldiven ve uygun giysi kullan.",
+        "Dumanı çıktığı yerde emdir.",
+        "Gaz tüplerini dik, bağlı ve ısıdan uzak tut.",
+        "Oksijen ekipmanına yağ sürme."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Boşalmış solvent varilini kesmeni istediler. Ne yaparsın?",
+       "dogru": "Başlamam, içinde buhar kalmış olabilir",
+       "yanlislar": [
+        "Boşsa hemen keserim",
+        "Kapağını sıkıca kapatıp yavaşça keserim",
+        "Çakmakla kontrol ederim"
+       ],
+       "aciklama": "Boş varildeki buhar kıvılcımla patlar."
+      },
+      {
+       "soru": "Kaynak bitti. Nöbetçi ne yapar?",
+       "dogru": "Alanı bir süre daha gözler",
+       "yanlislar": [
+        "Hemen eve gider",
+        "Söndürücüyü depoya kaldırır",
+        "Örtüleri ıslatıp çıkar"
+       ],
+       "aciklama": "Kor sonradan alevlenebilir."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Kaynak yapılacak yerde taşınamayan ahşap dolap var. Doğru önlem?",
+       "dogru": "Yanmaz örtüyle kapatmak",
+       "yanlislar": [
+        "Üstüne karton koymak",
+        "Kapağını açmak",
+        "Dolabı görmezden gelmek"
+       ],
+       "aciklama": "Kıvılcım metrelerce sıçrayabilir."
+      },
+      {
+       "soru": "Oksijen tüpünün vanası için hangisi yanlıştır?",
+       "dogru": "Yağla yağlamak",
+       "yanlislar": [
+        "Yavaş açmak",
+        "İş bitince kapatmak",
+        "Darbeden korumak"
+       ],
+       "aciklama": "Yağ, oksijenle temas edince tutuşabilir."
+      }
+     ],
+     "kaynak": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 5; Patlayıcı Ortamlar Yönetmeliği. Sıcak iş adımları genel iş güvenliği bilgisidir (karşılaştırma: NFPA 51B), uzman onayı bekliyor."
+    },
+    {
+     "id": "tehlikeli_kimyasal",
+     "baslik": "Tehlikeli ve kanserojen maddeler",
+     "ozet": "Bugün hissetmediğin madde yirmi yıl sonra hastalık yapabilir.",
+     "gorsel": "kimyasal_goz-yikama",
+     "sayfalar": [
+      {
+       "baslik": "Önce değiştir",
+       "metin": "Kanserojen madde, teknik olarak mümkünse daha az zararlısıyla değiştirilir.",
+       "maddeler": [
+        "Değiştirilemiyorsa kapalı sistemde kullan.",
+        "Miktarı ve maruz kalan kişi sayısını azalt.",
+        "Ölçüm yap, sınır değeri aşma."
+       ]
+      },
+      {
+       "baslik": "Örnekler",
+       "metin": "Asbest, benzen, silis içeren ince toz ve bazı krom bileşikleri kansere yol açabilir.",
+       "maddeler": [
+        "Eski yalıtımı ne olduğunu bilmeden kırma.",
+        "Asbest sökümünü yalnızca bu iş için yetkili ekip yapar."
+       ]
+      },
+      {
+       "baslik": "Dökülme ve sıçrama",
+       "metin": "Ne olduğunu bilmeden temizlemeye girişme.",
+       "maddeler": [
+        "Alanı boşalt, havalandır, bilgi formuna bak.",
+        "Uygun koruyucusu olmayan kimse alana girmez.",
+        "Göze sıçrarsa hemen bol suyla en az 15 dakika yıka ve 112'yi ara.",
+        "Kirlenen giysiyi çıkar."
+       ]
+      }
+     ],
+     "ara": [
+      {
+       "soru": "Yıkımda eski, lifli bir yalıtım çıktı. Ne yaparsın?",
+       "dogru": "İşi durdurur, asbest şüphesiyle bildiririm",
+       "yanlislar": [
+        "Islatıp çöpe atarım",
+        "Matkapla parçalarım",
+        "Toz maskesi takıp sökmeye dikkatle devam ederim"
+       ],
+       "aciklama": "Kırılan asbest lifleri havaya karışır."
+      },
+      {
+       "soru": "Gözüne kimyasal sıçradı. İlk ne yaparsın?",
+       "dogru": "Hemen bol suyla uzun süre yıkarım",
+       "yanlislar": [
+        "Gözümü ovarım",
+        "Göz damlası ararım",
+        "Bandajla kapatırım"
+       ],
+       "aciklama": "İlk saniyeler göz hasarını belirler."
+      }
+     ],
+     "sinav": [
+      {
+       "soru": "Kanserojen maddede işverenin ilk adımı hangisidir?",
+       "dogru": "Daha az zararlısıyla değiştirmek",
+       "yanlislar": [
+        "Eldiven dağıtmak",
+        "Çalışanı sık değiştirmek",
+        "Uyarı yazısı asmak"
+       ],
+       "aciklama": "Teknik olarak mümkünse önce ikame edilir."
+      },
+      {
+       "soru": "Bilinmeyen bir kimyasal döküldü. Doğrusu hangisi?",
+       "dogru": "Alanı boşaltıp bilgi formuna bakmak",
+       "yanlislar": [
+        "Hemen suyla yıkamak",
+        "Koklayarak tanımak",
+        "Üstüne bol miktarda çamaşır suyu dökmek"
+       ],
+       "aciklama": "Yanlış madde tepkime ve zehirli gaz oluşturabilir."
+      }
+     ],
+     "kaynak": "Kanserojen veya Mutajen Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik md. 5-9; Kimyasal Maddeler Yönetmeliği md. 7, 8. Genel ilk yardım bilgisi; hekim ya da ilk yardım eğitmeni onayı bekliyor."
+    }
+   ]
+  }
+ ],
+ "avlar": [
+  {
+   "id": "av_depo",
+   "baslik": "Depo turu",
+   "yer": "Lojistik deposu, sevkiyat koridoru",
+   "tehlikeler": [
+    {
+     "id": "sondurucu",
+     "ad": "Önü kapatılmış söndürücü",
+     "neden": "Yangında cihaza ulaşılamaz.",
+     "onlem": "Kolileri kaldırmak, önünü sürekli boş tutmak",
+     "yanlislar": [
+      "Söndürücüyü kolilerin üstüne koymak",
+      "Yanına ikinci bir uyarı yazısı asmak"
+     ],
+     "aciklama": "Cihaz görünür ve kolay ulaşılır yerde olmalıdır.",
+     "ders": "yangin"
+    },
+    {
+     "id": "cikis",
+     "ad": "Paletle kapatılmış acil çıkış",
+     "neden": "Tahliyede herkes içeride kalır.",
+     "onlem": "Paletleri hemen başka yere almak",
+     "yanlislar": [
+      "Vardiya sonunda kaldırmak",
+      "Kapının başına nöbetçi koymak"
+     ],
+     "aciklama": "Çıkış önü geçici olarak bile kapatılmaz.",
+     "ders": "temizlik"
+    },
+    {
+     "id": "dokulme",
+     "ad": "Zeminde yağ birikintisi",
+     "neden": "Yaya kayar, forklift duramaz.",
+     "onlem": "Alanı kapatıp hemen temizletmek",
+     "yanlislar": [
+      "Üstüne karton sermek",
+      "Kurumasını beklemek"
+     ],
+     "aciklama": "Karton da kayar ve tehlikeyi gizler.",
+     "ders": "temizlik"
+    },
+    {
+     "id": "palet",
+     "ad": "Raftan taşan palet",
+     "neden": "Palet düşerse alttakini ezer.",
+     "onlem": "Altını boşaltıp yükü yeniden yerleştirmek",
+     "yanlislar": [
+      "Aşağıdan itip düzeltmek",
+      "Streç film sarmak"
+     ],
+     "aciklama": "Taşan yüke alttan dokunmak düşmesine neden olabilir.",
+     "ders": "is_ekipmani"
+    },
+    {
+     "id": "yaya",
+     "ad": "Forklift yolunda telefona bakan yaya",
+     "neden": "Operatör yükün arkasını görmez.",
+     "onlem": "Yaya yolunu ayırmak ve işaretlemek",
+     "yanlislar": [
+      "Yayaya kulaklık vermek",
+      "Forkliftin kornasını kaldırmak"
+     ],
+     "aciklama": "Araç ve yaya yolunun ayrılması ikisini birden korur.",
+     "ders": "bagimlilik"
+    }
+   ],
+   "kaynak": "İşyeri Bina ve Eklentileri, İş Ekipmanları ve Yangından Korunma yönetmelikleri."
+  },
+  {
+   "id": "av_atolye",
+   "baslik": "Atölye turu",
+   "yer": "Metal işleme atölyesi",
+   "tehlikeler": [
+    {
+     "id": "torna",
+     "ad": "Koruyucusu olmayan torna",
+     "neden": "Dönen ayna eli ve giysiyi kapar.",
+     "onlem": "Koruyucu takılana kadar kullanmamak",
+     "yanlislar": [
+      "Eldivenle çalışmak",
+      "Devri düşürüp çalışmak"
+     ],
+     "aciklama": "Dönen parçada eldiven elin kapılmasını kolaylaştırabilir.",
+     "ders": "is_ekipmani"
+    },
+    {
+     "id": "kivilcim",
+     "ad": "Gözlüksüz taşlama",
+     "neden": "Kıvılcım ve parça göze saplanır.",
+     "onlem": "Taş koruyucusu ve gözlük kullanmak",
+     "yanlislar": [
+      "Başı geriye çekmek",
+      "Kısa süre taşlamak"
+     ],
+     "aciklama": "Makine koruyucusu ile göz koruması birlikte gerekir.",
+     "ders": "kkd"
+    },
+    {
+     "id": "pano",
+     "ad": "Açık elektrik panosu",
+     "neden": "Gerilimli parçaya dokunulabilir.",
+     "onlem": "Yetkiliye kapattırıp kilitletmek",
+     "yanlislar": [
+      "Önüne koli koymak",
+      "Kapağı bantlamak"
+     ],
+     "aciklama": "Panoya yalnızca yetkili kişi müdahale eder.",
+     "ders": "elektrik"
+    },
+    {
+     "id": "kablo",
+     "ad": "Geçitte hasarlı kablo",
+     "neden": "Takılma ve çarpılma tehlikesi var.",
+     "onlem": "Kullanımdan kaldırmak, geçişi boşaltmak",
+     "yanlislar": [
+      "Bantlayıp yerinde bırakmak",
+      "Üstüne paspas sermek"
+     ],
+     "aciklama": "Paspas kabloyu gizler ve ezilmesini artırır.",
+     "ders": "elektrik"
+    },
+    {
+     "id": "bidon",
+     "ad": "Etiketsiz kimyasal bidonu",
+     "neden": "İçindekinin ne olduğu bilinmiyor.",
+     "onlem": "Kullanımdan ayırıp tanımlatmak",
+     "yanlislar": [
+      "Koklayıp üstüne yazmak",
+      "Lavaboya dökmek"
+     ],
+     "aciklama": "Bilinmeyen madde koklanmaz ve dökülmez.",
+     "ders": "etmenler"
+    },
+    {
+     "id": "dagini",
+     "ad": "Yere bırakılmış malzeme",
+     "neden": "Takılıp makineye düşülebilir.",
+     "onlem": "Toplayıp yerine kaldırmak",
+     "yanlislar": [
+      "Kenara itmek",
+      "Çevresinden dolaşmak"
+     ],
+     "aciklama": "Düzen, takılmayı kaynağında önler.",
+     "ders": "temizlik"
+    }
+   ],
+   "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği Ek-1; Kimyasal Maddeler Yönetmeliği md. 9."
+  },
+  {
+   "id": "av_ofis",
+   "baslik": "Ofis turu",
+   "yer": "Muhasebe ofisi",
+   "tehlikeler": [
+    {
+     "id": "durus",
+     "ad": "Alçak ekranda öne eğik duruş",
+     "neden": "Boyun ve sırt zamanla ağrır.",
+     "onlem": "Ekranı göz hizasına yükseltmek",
+     "yanlislar": [
+      "Koltuğu daha da alçaltmak",
+      "Yazıyı küçültmek"
+     ],
+     "aciklama": "Ekran göz hizasında ve uygun uzaklıkta olmalıdır.",
+     "ders": "ekran"
+    },
+    {
+     "id": "koltuk",
+     "ad": "Tekerlekli koltuğa çıkan çalışan",
+     "neden": "Koltuk kayar, düşme olur.",
+     "onlem": "Sağlam basamak kullanmak",
+     "yanlislar": [
+      "Koltuğu birine tutturmak",
+      "Koltuğun kolçağına basmak"
+     ],
+     "aciklama": "Yükselmek için bu işe uygun ekipman kullanılır.",
+     "ders": "kaza_nedenleri"
+    },
+    {
+     "id": "cikis",
+     "ad": "Kolilerle kapatılmış çıkış",
+     "neden": "Yangında kapı açılamaz.",
+     "onlem": "Kolileri depoya kaldırmak",
+     "yanlislar": [
+      "Kolileri düzgün dizmek",
+      "Kapıya \"Dikkat\" yazmak"
+     ],
+     "aciklama": "Çıkış önünde hiçbir malzeme durmaz.",
+     "ders": "acil_durum"
+    },
+    {
+     "id": "priz",
+     "ad": "Aşırı yüklenmiş çoklu priz",
+     "neden": "Kablo ısınır, yangın çıkar.",
+     "onlem": "Yükü azaltıp yeterli priz yaptırmak",
+     "yanlislar": [
+      "Bir çoklu priz daha eklemek",
+      "Prizi halının altına saklamak"
+     ],
+     "aciklama": "Üst üste çoklu priz hattı aşırı yükler.",
+     "ders": "elektrik"
+    },
+    {
+     "id": "isitici",
+     "ad": "Kâğıtların dibinde ısıtıcı",
+     "neden": "Kâğıt tutuşabilir.",
+     "onlem": "Isıtıcıyı kapatıp yanıcılardan ayırmak",
+     "yanlislar": [
+      "Isıtıcıyı duvara çevirmek",
+      "Üstüne bez örtmek"
+     ],
+     "aciklama": "Isıtıcı örtülmez ve yanıcılardan uzak durur.",
+     "ders": "yangin"
+    },
+    {
+     "id": "kablo",
+     "ad": "Yürüyüş yolunda kablo",
+     "neden": "Takılıp düşülebilir.",
+     "onlem": "Kabloyu duvar boyunca kanala almak",
+     "yanlislar": [
+      "Kabloyu halıyla örtmek",
+      "Herkese dikkatli ol demek"
+     ],
+     "aciklama": "Tehlike uyarıyla değil, kaldırılarak önlenir.",
+     "ders": "temizlik"
+    }
+   ],
+   "kaynak": "Ekranlı Araçlar Yönetmeliği eki; İşyeri Bina ve Eklentileri Yönetmeliği; Yangından Korunma Yönetmeliği."
+  }
+ ],
+ "vakaDersleri": {
+  "makine_el": [
+   "is_ekipmani",
+   "ilkyardim"
+  ],
+  "forklift_kaza": [
+   "temizlik",
+   "is_ekipmani"
+  ],
+  "boya_yangini": [
+   "yangin",
+   "acil_durum"
+  ],
+  "pano_bakim": [
+   "elektrik",
+   "ilkyardim"
+  ],
+  "kimyasal_goz": [
+   "etmenler",
+   "kkd"
+  ],
+  "merdiven_dusme": [
+   "kaza_nedenleri",
+   "ilkyardim"
+  ],
+  "gurultu_makine": [
+   "etmenler",
+   "kkd"
+  ],
+  "toz_kesim": [
+   "meslek_hastaligi",
+   "korunma"
+  ],
+  "bel_incinme": [
+   "elle_tasima"
+  ],
+  "taciz_ofis": [
+   "psikososyal"
+  ]
+ }
+}

@@ -1,0 +1,607 @@
+{
+ "id": "pano_bakim",
+ "surum": 1,
+ "baslik": "Panoda elektrik çarpması",
+ "kategori": "Elektrik",
+ "anons": "\"Elektrik panosunun önünde biri çarpıldı, yerde!\"",
+ "yer": "Gıda fabrikası, pano odası",
+ "kisi": "38 yaş, bakım teknisyeni",
+ "ilkBakis": "Pano kapağı açık, ikaz ışıkları yanıyor. Teknisyen paspasın dışında hareketsiz yatıyor, tornavidası yanında. Arkadaşı ona uzanıyor.",
+ "sahne": "pano_bakim",
+ "baslangicBar": 52,
+ "ekip": 2,
+ "hedefSure": 190,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "dondu"
+    ]
+   },
+   "saniyede": -0.05
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "masaj"
+    ]
+   },
+   "saniyede": 0.08
+  },
+  {
+   "saniyede": 0.3
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "enerji",
+   "ad": "Enerji, vana",
+   "simge": "simsek",
+   "taraf": "SAG"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "kilit",
+   "ad": "Kilitleme ve etiketleme seti",
+   "onerilen": true
+  },
+  {
+   "id": "oed",
+   "ad": "Otomatik şok cihazı (OED)",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "su",
+   "ad": "Su hortumu"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "gerilim",
+   "ad": "Gerilim",
+   "birim": "V",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "olculdu"
+      ]
+     },
+     "metin": "0"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "kesildi"
+      ]
+     },
+     "metin": "?"
+    },
+    {
+     "metin": "400"
+    }
+   ]
+  },
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "dondu"
+      ]
+     },
+     "metin": "Gözlerini açtı"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "bakildi"
+      ]
+     },
+     "metin": "Yanıt yok"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Solunum",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "dondu"
+      ]
+     },
+     "metin": "Var"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "bakildi"
+      ]
+     },
+     "metin": "Yok"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "dur",
+   "ad": "\"Dokunma!\" diye bağır, arkadaşını durdur",
+   "grup": "saha",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı elini geri çekti."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Akım yaralıdan dokunan kişiye geçer.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı."
+  },
+  {
+   "id": "kes",
+   "ad": "Ana şalteri kapat",
+   "grup": "enerji",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Şalter indi, panodaki ışıklar söndü."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kesildi"
+    ]
+   },
+   "gerekce": "Enerji kesilmeden yaralıya yaklaşılmaz.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "pano"
+  },
+  {
+   "id": "kilit",
+   "ad": "Şalteri kilitle, gerilim olmadığını ölç",
+   "grup": "enerji",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kilit takıldı. Ölçü aleti sıfır gösterdi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "olculdu"
+    ]
+   },
+   "gerekce": "Yanlış şalter kapatılmış olabilir. Yokluğu ölçerek anlaşılır.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hepsi": [
+     "kesildi"
+    ]
+   },
+   "kosulMesaj": "Önce ana şalteri kapat.",
+   "malzeme": "kilit",
+   "olcumler": [
+    "gerilim"
+   ]
+  },
+  {
+   "id": "yaklas",
+   "ad": "Teknisyenin yanına geç",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Yanına diz çöktün. Tepki vermiyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Gerilim yok. Artık dokunabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "bak",
+   "ad": "Seslen, solunumuna bak",
+   "grup": "kisi",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Yanıt yok, normal soluk almıyor."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "bakildi"
+    ]
+   },
+   "gerekce": "En fazla 10 saniyede karar ver.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ]
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi arat, şok cihazını getirt",
+   "grup": "bildir",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı 112'yi hoparlörle aradı, cihazı getirdi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "arandi"
+    ]
+   },
+   "gerekce": "Elektrik çarpması kalbin ritmini bozabilir. Şok cihazı hayat kurtarır.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "masaj",
+   "ad": "Kalp masajına başla",
+   "grup": "ilk",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Göğsün ortasına, dakikada 100-120 hızla bastırılıyor."
+    }
+   ],
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "masaj"
+    ]
+   },
+   "gerekce": "Beyne kan gitmesini sağlayan budur. Ara verme.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "bakildi"
+    ]
+   },
+   "kosulMesaj": "Önce yanıtına ve solunumuna bak."
+  },
+  {
+   "id": "oed",
+   "ad": "Şok cihazını tak, sesli yönlendirmeye uy",
+   "grup": "ilk",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "\"Şok önerildi, dokunmayın.\" Şoktan sonra masaj sürdü. Teknisyen soluk aldı ve gözlerini açtı."
+    }
+   ],
+   "etki": {
+    "bar": 22,
+    "ekle": [
+     "dondu"
+    ]
+   },
+   "gerekce": "Cihaz ritmi kendisi inceler, yalnızca gerekirse şok verir.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "oed",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "masaj"
+    ]
+   },
+   "kosulMesaj": "Cihaz hazırlanırken kalp masajına başla."
+  },
+  {
+   "id": "izle",
+   "ad": "Yanında kal, solunumunu izle",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Düzenli soluyor. Elinde küçük bir yanık var, üstü örtüldü."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "izlendi"
+    ]
+   },
+   "gerekce": "Kalbi yeniden durabilir. Hastanede izlenmesi gerekir.",
+   "zorunlu": true,
+   "sira": 5,
+   "malzeme": "ilkyardim",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "dondu"
+    ]
+   },
+   "kosulMesaj": "Henüz kendi soluğu yok."
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşına işin nasıl başladığını sor",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Hat dursun istemedik. Enerjiyi kesmeden sigortayı değiştirecekti. İş izni yazılmadı.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Enerji altında çalışma kararı kök nedendir.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Olayı kaydet, bildirimleri başlat",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Pano kilitli bırakıldı, olay yeri korundu."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "dondu"
+    ]
+   },
+   "kosulMesaj": "Önce teknisyenle ilgilen."
+  },
+  {
+   "id": "cek",
+   "ad": "Kolundan tutup panodan uzaklaştır",
+   "grup": "kisi",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Akım sana da geçer. İki kişi çarpılmış olur.",
+   "zararEtki": {
+    "bar": -30
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "kesildi"
+    ]
+   },
+   "kosulMesaj": "Enerji kesildi."
+  },
+  {
+   "id": "su",
+   "ad": "Yüzüne su serp",
+   "grup": "ilk",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Elektrik ortamında su çarpılma tehlikesi yaratır, solunumu da geri getirmez.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "dondu"
+    ]
+   },
+   "kosulMesaj": "Teknisyen kendine geldi."
+  },
+  {
+   "id": "ac",
+   "ad": "Hattı kurtarmak için enerjiyi geri ver",
+   "grup": "enerji",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yaralı ve kurtaranlar panonun yanında. Enerji verilmez.",
+   "zararEtki": {
+    "bar": -28
+   },
+   "bolge": "pano",
+   "kosul": {
+    "hepsi": [
+     "kesildi"
+    ]
+   },
+   "kosulMesaj": "Enerji zaten açık."
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "dakika",
+   "kosul": {
+    "sureMin": 40,
+    "hicbiri": [
+     "masaj",
+     "dondu"
+    ]
+   },
+   "metin": "Dudakları morarıyor!",
+   "etki": {
+    "bar": -8
+   }
+  },
+  {
+   "id": "uretim",
+   "kosul": {
+    "sureMin": 60
+   },
+   "metin": "Üretim şefi telefonda: \"Hat ne zaman açılacak?\"",
+   "etki": {
+    "bar": -1
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Bu işin güvenli yolu neydi?",
+  "aciklama": "Arkadaşının anlattığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "Kalın eldiven giyip hızlı çalışmak",
+    "aciklama": "Eldiven tek başına enerji altında çalışmayı güvenli yapmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Tek elle çalışmak",
+    "aciklama": "Çarpılma tehlikesini ortadan kaldırmaz."
+   },
+   {
+    "id": "y2",
+    "metin": "Yanında bir arkadaşın beklemesi",
+    "aciklama": "Yardımı hızlandırır, çarpılmayı önlemez."
+   },
+   {
+    "id": "dogru",
+    "metin": "Enerjiyi kesmek, kilitlemek, yokluğunu ölçmek",
+    "dogru": true,
+    "aciklama": "İş, yetkili kişi tarafından gerilimsiz ortamda yapılır."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği Ek-1. Temel yaşam desteği adımları ERC kılavuzuna göre yazıldı, hekim onayı bekliyor. 5510 sayılı Kanun md. 13: iş kazası kolluğa derhal, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

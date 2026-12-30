@@ -12,6 +12,7 @@ import androidx.lifecycle.viewModelScope
 import com.nobet.motor.*
 import com.nobet.veri.Ilerleme
 import com.nobet.veri.VakaGirdisi
+import com.nobet.veri.egitimYukle
 import com.nobet.veri.kutuphaneYukle
 import com.nobet.veri.soruBankasiYukle
 import com.nobet.veri.vakalariYukle
@@ -32,6 +33,14 @@ sealed interface Ekran {
     data object Gelisim : Ekran
     data object Soru : Ekran
     data object TurSonu : Ekran
+    data object Dersler : Ekran
+    data object DersOku : Ekran
+    data class DersBitti(val dersId: String, val acilanVakalar: List<String>) : Ekran
+    data object SinavCoz : Ekran
+    data object SinavSonu : Ekran
+    data object Avlar : Ekran
+    data object AvOyna : Ekran
+    data class Kilitli(val vaka: Vaka) : Ekran
     data class Sonuc(val puan: PuanDokumu, val rekor: Boolean, val yeni: Yenilik = Yenilik()) : Ekran
 }
 
@@ -47,6 +56,7 @@ class OyunVM(app: Application) : AndroidViewModel(app) {
     val vakalar: List<VakaGirdisi> = vakalariYukle(app)
     val sorular: SoruBankasi? = soruBankasiYukle(app)
     val kutuphane: Kutuphane? = kutuphaneYukle(app)
+    val egitim: EgitimDurumu? = egitimYukle(app)?.let { EgitimDurumu(it, ilerleme) { e -> ekran = e } }
     var arama by mutableStateOf("")
     val kutuphaneKaydir = ScrollState(0)
 
@@ -58,7 +68,9 @@ class OyunVM(app: Application) : AndroidViewModel(app) {
     var basari by mutableStateOf(ilerleme.basari(hazirIdler, soruIdler)); private set
     var rozetler by mutableStateOf(ilerleme.rozetler); private set
     var turYeniligi by mutableStateOf(Yenilik()); private set
-    val gunluk get() = gununVakasi(hazirIdler, bugun)?.let(::vakaBul)
+    val gunluk get() = gununVakasi(hazirIdler, bugun)?.let(::vakaBul)?.takeIf(::acik)
+    /** Eğitimi olan uygulamada vaka, dersleri bitince açılır. */
+    fun acik(v: Vaka) = egitim?.eksikDersler(v.id).isNullOrEmpty()
     /** Gece yarısını aşan nöbet, başladığı günün vakası sayılır. */
     private var baslangicGunu = bugun
 
@@ -139,7 +151,7 @@ class OyunVM(app: Application) : AndroidViewModel(app) {
         ekran = Ekran.Ana
     }
 
-    fun vakaAc(v: Vaka) { ekran = Ekran.Brifing(v) }
+    fun vakaAc(v: Vaka) { ekran = if (acik(v)) Ekran.Brifing(v) else Ekran.Kilitli(v) }
     fun hazirlik(v: Vaka) { ekran = Ekran.Hazirlik(v) }
 
     fun yolaCik(v: Vaka, canta: Set<String>) {

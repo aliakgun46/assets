@@ -1,0 +1,616 @@
+{
+ "id": "makine_el",
+ "surum": 1,
+ "baslik": "Preste el sıkışması",
+ "kategori": "Makine",
+ "anons": "\"Preste bir işçi elini kaptırdı, makine hâlâ çalışıyor!\"",
+ "yer": "Metal parça fabrikası, pres hattı",
+ "kisi": "24 yaş, pres operatörü, üçüncü haftası",
+ "ilkBakis": "İşçi presin önünde, sol eliyle makineyi itiyor. Koruyucu kapak takılı değil. Bir arkadaşı koşup elini çekmeye hazırlanıyor.",
+ "sahne": "makine_el",
+ "baslangicBar": 56,
+ "ekip": 3,
+ "hedefSure": 190,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "sarildi"
+    ]
+   },
+   "saniyede": -0.04
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "kilitli"
+    ]
+   },
+   "saniyede": 0.1
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "durdu"
+    ]
+   },
+   "saniyede": 0.16
+  },
+  {
+   "saniyede": 0.3
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "makine",
+   "ad": "Makine",
+   "simge": "carkli",
+   "taraf": "SAG"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL",
+   "olcum": "bilinc"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "gozlem",
+   "ad": "Gözlem",
+   "simge": "goz",
+   "taraf": "SOL",
+   "olcum": "olcu"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "gazli",
+   "ad": "Steril gazlı bez",
+   "onerilen": true
+  },
+  {
+   "id": "kilit",
+   "ad": "Kilitleme ve etiketleme seti",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "maske",
+   "ad": "Toz maskesi"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "su",
+   "ad": "Su hortumu"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "bilinc",
+   "ad": "Bilinç",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sarildi"
+      ]
+     },
+     "metin": "Açık, sakin"
+    },
+    {
+     "metin": "Açık, ağrılı"
+    }
+   ]
+  },
+  {
+   "id": "kanama",
+   "ad": "Kanama",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sarildi"
+      ]
+     },
+     "metin": "Durdu"
+    },
+    {
+     "kosul": {
+      "barAlt": 30
+     },
+     "metin": "Sızıyor"
+    },
+    {
+     "metin": "Var"
+    }
+   ]
+  },
+  {
+   "id": "olcu",
+   "ad": "Kapak",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "incelendi"
+      ]
+     },
+     "metin": "Sökülmüş"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "durdur",
+   "ad": "Acil durdurma düğmesine bas",
+   "grup": "makine",
+   "sure": 3,
+   "sonuc": [
+    {
+     "metin": "Pres durdu. Çene yarı açık kaldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Yaralıdan önce tehlike durdurulur. Çalışan makine ikinci kez vurabilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "dugme"
+  },
+  {
+   "id": "uyar",
+   "ad": "Arkadaşına \"Elini çekme!\" diye seslen",
+   "grup": "saha",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Arkadaşı durdu. Çevredekiler geri çekildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "uyarildi"
+    ]
+   },
+   "gerekce": "Zorla çekmek dokuyu daha çok yaralar.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Yaralının yanına geç",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Yanındasın. Eli serbest kaldı, parmaklarında ezik ve kanama var."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Makine durdu. Yanına güvenle yaklaşabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "kilit",
+   "ad": "Enerjiyi kes, kilitle ve etiketle",
+   "grup": "makine",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Ana şalter kapatıldı, kilit takıldı. Çalışmadığı denendi."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "kilitli"
+    ]
+   },
+   "gerekce": "Düğmeye yanlışlıkla basılsa da pres bir daha hareket edemez.",
+   "zorunlu": true,
+   "sira": 1,
+   "malzeme": "kilit",
+   "bolge": "pres"
+  },
+  {
+   "id": "bas",
+   "ad": "Kanamaya temiz bezle bas",
+   "grup": "ilk",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Sürekli baskı uygulandı, el kalp hizasının üstünde tutuldu."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "basildi"
+    ]
+   },
+   "gerekce": "Doğrudan baskı kanamayı durdurmanın ilk yoludur.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "gazli",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "kilitli"
+    ]
+   },
+   "kosulMesaj": "Önce makinenin enerjisini kes ve kilitle."
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara",
+   "grup": "bildir",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Yer, ezilme yaralanması ve bilincin açık olduğu söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "arandi"
+    ]
+   },
+   "gerekce": "Ezilen el dışarıdan küçük görünse de kırık ve damar yaralanması olabilir.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "sar",
+   "ad": "Eli sar ve destekle, işçiyi oturt",
+   "grup": "ilk",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "El gevşekçe sarıldı, yüzüğü şişmeden çıkarıldı. İşçi oturdu, rengi biraz geldi."
+    }
+   ],
+   "etki": {
+    "bar": 9,
+    "ekle": [
+     "sarildi"
+    ]
+   },
+   "gerekce": "Oturmak bayılıp düşmeyi önler. Şişen parmakta yüzük dolaşımı keser.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "ilkyardim",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "basildi"
+    ]
+   },
+   "kosulMesaj": "Önce kanamaya bas."
+  },
+  {
+   "id": "konus",
+   "ad": "Konuş, renginin solup solmadığını izle",
+   "grup": "kisi",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "\"Parmak uçlarımı hissediyorum.\" Bilinci açık."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "konustu"
+    ]
+   },
+   "gerekce": "Solgunluk, soğuk ter ve uyku hâli kötüleşmenin işaretidir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "kanama"
+   ]
+  },
+  {
+   "id": "incele",
+   "ad": "Koruyucu kapağın nerede olduğuna bak",
+   "grup": "gozlem",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kapak makinenin arkasında duruyor. Çift el kumandasının biri bantla sabitlenmiş."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "incelendi"
+    ]
+   },
+   "gerekce": "Kök neden, koruyucunun devre dışı bırakılmasıdır.",
+   "zorunlu": true,
+   "sira": 6,
+   "bolge": "pres",
+   "olcumler": [
+    "olcu"
+   ]
+  },
+  {
+   "id": "oyku",
+   "ad": "Arkadaşından ne olduğunu öğren",
+   "grup": "oyku",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "\"Kapak işi yavaşlatıyordu, iki haftadır takmıyoruz. Yeni geldiği için kimse ona anlatmadı.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Eğitim ve denetim eksiği böyle ortaya çıkar.",
+   "zorunlu": true
+  },
+  {
+   "id": "teslim",
+   "ad": "Ambulans ekibine bilgi ver",
+   "grup": "bildir",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Ne zaman, nasıl ezildiği ve yapılanlar anlatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "ekip"
+    ]
+   },
+   "gerekce": "Süre ve ezilme biçimi tedaviyi etkiler.",
+   "zorunlu": true,
+   "sira": 7,
+   "kosul": {
+    "hepsi": [
+     "arandi",
+     "sarildi"
+    ]
+   },
+   "kosulMesaj": "Önce 112'yi ara ve eli sar."
+  },
+  {
+   "id": "kapat",
+   "ad": "Olayı kaydet, bildirimleri başlat",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kaza kaydı açıldı, tanık ifadeleri alındı. Pres kullanıma kapatıldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 8,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "sarildi"
+    ]
+   },
+   "kosulMesaj": "Önce yaralıyla ilgilen."
+  },
+  {
+   "id": "cek",
+   "ad": "Elini kuvvetle çekip kurtar",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Sıkışan eli çekmek parmak kopmasına yol açabilir. Önce makine durdurulur ve açılır.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "durdu"
+    ]
+   },
+   "kosulMesaj": "Makine zaten durdu."
+  },
+  {
+   "id": "dene",
+   "ad": "Presi bir kez çalıştırıp dene",
+   "grup": "makine",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yaralı ve kurtaran hâlâ makinenin başında. Kaza yerindeki makine çalıştırılmaz.",
+   "zararEtki": {
+    "bar": -24
+   },
+   "bolge": "dugme"
+  },
+  {
+   "id": "buz",
+   "ad": "Yaranın içine doğrudan buz koy",
+   "grup": "ilk",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Buz dokuyu dondurup zararı büyütür. Yara temiz bezle örtülür.",
+   "zararEtki": {
+    "bar": -10
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "yaklasti"
+    ]
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "solgun",
+   "kosul": {
+    "sureMin": 60,
+    "hicbiri": [
+     "sarildi"
+    ]
+   },
+   "metin": "İşçi sendeliyor, yüzü soldu!",
+   "etki": {
+    "bar": -6
+   }
+  },
+  {
+   "id": "merakli",
+   "kosul": {
+    "sureMin": 45,
+    "hicbiri": [
+     "kilitli"
+    ]
+   },
+   "metin": "Diğer hattan gelenler makinenin çevresine toplandı.",
+   "etki": {
+    "bar": -4
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Pres yeniden ne zaman çalıştırılır?",
+  "aciklama": "Makinenin arkasında ne bulduğunu hatırla.",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "Operatör daha dikkatli olacağına söz verince",
+    "aciklama": "Dikkat, açık bir çenenin yerini tutmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Makinenin üstüne uyarı yazısı asılınca",
+    "aciklama": "Yazı eli korumaz. Koruyucu gerekir."
+   },
+   {
+    "id": "y2",
+    "metin": "Bir sonraki vardiya gelince",
+    "aciklama": "Tehlike vardiyayla değişmez."
+   },
+   {
+    "id": "dogru",
+    "metin": "Koruyucu ve çift el kumandası onarılıp kontrol edilince",
+    "dogru": true,
+    "aciklama": "Koruyucu kolayca çıkarılamamalı ve devre dışı bırakılamamalıdır. Çalışanlar da uygulamalı eğitilir."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği Ek-1 (2.4, 2.8, 2.13). İlk yardım adımları hekim onayı bekliyor. 5510 sayılı Kanun md. 13: iş kazası kolluğa derhal, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

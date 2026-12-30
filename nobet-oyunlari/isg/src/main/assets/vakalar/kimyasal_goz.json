@@ -1,0 +1,588 @@
+{
+ "id": "kimyasal_goz",
+ "surum": 1,
+ "baslik": "Göze kimyasal sıçraması",
+ "kategori": "Kimyasal",
+ "anons": "\"Laboratuvarda bir çalışanın gözüne kimyasal sıçradı!\"",
+ "yer": "Temizlik ürünleri fabrikası, dolum bölümü",
+ "kisi": "26 yaş, dolum işçisi",
+ "ilkBakis": "İşçi iki eliyle yüzünü tutuyor, gözlerini açamıyor. Yerde devrilmiş bidon ve yayılan sıvı var. Göz yıkama ünitesi birkaç adım ötede.",
+ "sahne": "kimyasal_goz",
+ "baslangicBar": 56,
+ "ekip": 3,
+ "hedefSure": 190,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "yikandi"
+    ]
+   },
+   "saniyede": -0.04
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "yikiyor"
+    ]
+   },
+   "saniyede": 0.04
+  },
+  {
+   "saniyede": 0.32
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "sogut",
+   "ad": "Serinletme",
+   "simge": "damla",
+   "taraf": "SAG"
+  },
+  {
+   "id": "bildir",
+   "ad": "Bildirim",
+   "simge": "telefon",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "kkdset",
+   "ad": "Kimyasal gözlük, eldiven, önlük",
+   "onerilen": true
+  },
+  {
+   "id": "sds",
+   "ad": "Güvenlik bilgi formları",
+   "onerilen": true
+  },
+  {
+   "id": "telsiz",
+   "ad": "Telsiz",
+   "onerilen": true
+  },
+  {
+   "id": "emici",
+   "ad": "Kimyasal emici",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "bandaj",
+   "ad": "Baskı bandajı"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "sure",
+   "ad": "Yıkama",
+   "birim": "dk",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "yikandi"
+      ]
+     },
+     "metin": "15"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "yikiyor"
+      ]
+     },
+     "metin": "2"
+    },
+    {
+     "metin": "0"
+    }
+   ]
+  },
+  {
+   "id": "agri",
+   "ad": "Ağrı",
+   "birim": "/10",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "yikandi"
+      ]
+     },
+     "metin": "3"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "yikiyor"
+      ]
+     },
+     "metin": "6"
+    },
+    {
+     "metin": "9"
+    }
+   ]
+  },
+  {
+   "id": "madde",
+   "ad": "Madde",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "form"
+      ]
+     },
+     "metin": "Güçlü baz"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "kkd",
+   "ad": "Gözlük, eldiven ve önlük tak",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Koruyucular takıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "kkd"
+    ]
+   },
+   "gerekce": "Aynı kimyasal sana da sıçrayabilir. Uygun koruyucusuz kimse alana girmez.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "kkdset"
+  },
+  {
+   "id": "uzak",
+   "ad": "Dökülen sıvının çevresini boşalt",
+   "grup": "saha",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Diğer çalışanlar geri çekildi, havalandırma açıldı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "bos"
+    ]
+   },
+   "gerekce": "Basan ya da soluyan ikinci kişiler de etkilenebilir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "dokulme"
+  },
+  {
+   "id": "yaklas",
+   "ad": "Dökülmeyi dolaşıp yanına git",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Sıvıya basmadan yanına ulaştın."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Korundun ve alan boşaldı. Sıvıya basmadan yaklaş.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "gotur",
+   "ad": "Kolundan tut, göz yıkama ünitesine götür",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "İki adımda ünitenin başına geldiniz, su açıldı."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "yikiyor"
+    ]
+   },
+   "gerekce": "İlk saniyeler gözün kaderini belirler. Başka hiçbir şey beklenmez.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "dus"
+  },
+  {
+   "id": "yika",
+   "ad": "Göz kapağını aç, en az 15 dakika yıka",
+   "grup": "sogut",
+   "sure": 20,
+   "sonuc": [
+    {
+     "metin": "Göz kapakları açık tutuldu, varsa lens çıkarıldı. Su içten dışa aktı. Ağrı azaldı."
+    }
+   ],
+   "etki": {
+    "bar": 14,
+    "ekle": [
+     "yikandi"
+    ]
+   },
+   "gerekce": "Baz, dokunun derinine işler. Uzun yıkama gerekir. Oyunda süre kısaltıldı.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "yikiyor"
+    ]
+   },
+   "kosulMesaj": "Önce yıkama ünitesine götür.",
+   "olcumler": [
+    "sure",
+    "agri"
+   ]
+  },
+  {
+   "id": "ara",
+   "ad": "112'yi ara",
+   "grup": "bildir",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Göze kimyasal sıçradığı ve yıkamanın sürdüğü söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "arandi"
+    ]
+   },
+   "gerekce": "Yıkama sürerken aranır. Göz mutlaka hekim tarafından görülmelidir.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "telsiz"
+  },
+  {
+   "id": "form",
+   "ad": "Güvenlik bilgi formunu bul",
+   "grup": "ilk",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Ürün güçlü bir baz. Formda uzun süre suyla yıkama ve acil hekim yazıyor."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "form"
+    ]
+   },
+   "gerekce": "Hekim, maddenin ne olduğunu bilmek ister.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "sds",
+   "olcumler": [
+    "madde"
+   ]
+  },
+  {
+   "id": "giysi",
+   "ad": "Bulaşan giysiyi çıkart, deriyi yıkat",
+   "grup": "ilk",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Önlüğü çıkarıldı, kolları yıkandı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "giysi"
+    ]
+   },
+   "gerekce": "Islak giysi deriyi yakmayı sürdürür.",
+   "zorunlu": true,
+   "sira": 5,
+   "kosul": {
+    "hepsi": [
+     "yikiyor"
+    ]
+   },
+   "kosulMesaj": "Önce gözü yıkamaya başla."
+  },
+  {
+   "id": "topla",
+   "ad": "Döküleni emiciyle sınırla",
+   "grup": "saha",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Emici döküldü, atık etiketli kaba alındı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "toplandi"
+    ]
+   },
+   "gerekce": "Formdaki yönteme göre toplanır, gidere verilmez.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "emici",
+   "bolge": "dokulme",
+   "kosul": {
+    "hepsi": [
+     "form"
+    ]
+   },
+   "kosulMesaj": "Ne olduğunu bilmeden toplama. Önce bilgi formuna bak."
+  },
+  {
+   "id": "oyku",
+   "ad": "Ne yaptığını sor",
+   "grup": "oyku",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "\"Pompa bozuktu, bidonu elle boşaltıyordum. Gözlüğüm buğulanınca çıkardım.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Bozuk pompa ve buğulanan gözlük kök nedenlerdir.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Olayı kaydet, bildirimleri başlat",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Kaza kaydı açıldı, bilgi formunun kopyası hastaneye gönderildi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "yikandi"
+    ]
+   },
+   "kosulMesaj": "Önce yıkamayı tamamla."
+  },
+  {
+   "id": "notr",
+   "ad": "Gözüne sirke damlat",
+   "grup": "ilk",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Nötrleştirmeye çalışmak ısı çıkarır ve yanığı ağırlaştırır. Yalnızca su kullanılır.",
+   "zararEtki": {
+    "bar": -26
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "ov",
+   "ad": "Gözünü temiz bezle ov",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Ovmak kimyasalı yayar, gözün yüzeyini çizer.",
+   "zararEtki": {
+    "bar": -18
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "yikandi"
+    ]
+   },
+   "kosulMesaj": "Göz yıkandı."
+  },
+  {
+   "id": "kapat_goz",
+   "ad": "Gözünü bandajla kapatıp hastaneye gönder",
+   "grup": "kisi",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Yıkamadan kapatmak kimyasalı gözde tutar.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "yikandi"
+    ]
+   },
+   "kosulMesaj": "Göz yıkandı."
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "agri",
+   "kosul": {
+    "sureMin": 30,
+    "hicbiri": [
+     "yikiyor"
+    ]
+   },
+   "metin": "\"Göremiyorum!\" diye bağırıyor.",
+   "etki": {
+    "bar": -9
+   }
+  },
+  {
+   "id": "basan",
+   "kosul": {
+    "sureMin": 75,
+    "hicbiri": [
+     "toplandi"
+    ]
+   },
+   "metin": "Biri az daha sıvıya basıyordu.",
+   "etki": {
+    "bar": -3
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "En kalıcı önlem hangisi?",
+  "aciklama": "Bidonun nasıl boşaltıldığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y1",
+    "metin": "Bidonu daha yavaş boşaltmak",
+    "aciklama": "Sıçrama yavaş boşaltırken de olur."
+   },
+   {
+    "id": "y2",
+    "metin": "Göz yıkama ünitesinin yanına levha asmak",
+    "aciklama": "Yıkama kazadan sonrası içindir."
+   },
+   {
+    "id": "dogru",
+    "metin": "Kapalı ve pompalı aktarım sistemi kurmak",
+    "dogru": true,
+    "aciklama": "Sıvı açığa çıkmazsa sıçrayamaz. Koruyucu gözlük buna ek olarak kullanılır."
+   },
+   {
+    "id": "y0",
+    "metin": "Daha pahalı gözlük almak",
+    "aciklama": "Gözlük gerekir ama tehlikeyi kaynağında gidermez."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik md. 6-9. Göz yıkama süresi genel ilk yardım bilgisidir, hekim onayı bekliyor. 5510 sayılı Kanun md. 13: iş kazası kolluğa derhal, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

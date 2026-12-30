@@ -1,0 +1,555 @@
+{
+ "id": "gurultu_makine",
+ "surum": 1,
+ "baslik": "Kulağı çınlayan işçi",
+ "kategori": "Gürültü",
+ "anons": "\"Kesim bölümünde bir işçi kulağının çınladığını söylüyor.\"",
+ "yer": "Ahşap ve metal kesim atölyesi",
+ "kisi": "47 yaş, kesim operatörü, 11 yıldır aynı makinede",
+ "ilkBakis": "Makinenin sesi yüzünden bağırarak konuşuyorsunuz. Duvarda kulak koruyucu işareti var ama kimse takmıyor. İşçi elini kulağına götürüyor.",
+ "sahne": "gurultu_makine",
+ "baslangicBar": 56,
+ "ekip": 2,
+ "hedefSure": 170,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "kabin"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "takti"
+    ]
+   },
+   "saniyede": 0.08
+  },
+  {
+   "saniyede": 0.22
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "gozlem",
+   "ad": "Gözlem",
+   "simge": "goz",
+   "taraf": "SOL",
+   "olcum": "olcu"
+  },
+  {
+   "id": "makine",
+   "ad": "Makine",
+   "simge": "carkli",
+   "taraf": "SAG"
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "simge": "stetoskop",
+   "taraf": "SOL"
+  },
+  {
+   "id": "duzen",
+   "ad": "Çalışma düzeni",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "sesolcer",
+   "ad": "Ses düzeyi ölçer",
+   "onerilen": true
+  },
+  {
+   "id": "kulaklik",
+   "ad": "Kulak koruyucular",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "foto",
+   "ad": "Fotoğraf makinesi",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  },
+  {
+   "id": "buz",
+   "ad": "Buz torbaları"
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "olcu",
+   "ad": "Gürültü",
+   "birim": "dB(A)",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "kabin"
+      ]
+     },
+     "metin": "78"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "olculdu"
+      ]
+     },
+     "metin": "93"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "cinlama",
+   "ad": "Çınlama",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "ara"
+      ]
+     },
+     "metin": "Azaldı"
+    },
+    {
+     "metin": "Sürekli"
+    }
+   ]
+  },
+  {
+   "id": "takan",
+   "ad": "Koruyucu takan",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "takti"
+      ]
+     },
+     "metin": "5 / 5"
+    },
+    {
+     "metin": "0 / 5"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "tak",
+   "ad": "Önce sen kulak koruyucu tak",
+   "grup": "saha",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Koruyucuyu taktın, oturduğunu kontrol ettin."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "taktin"
+    ]
+   },
+   "gerekce": "İşareti görüp takmadan girersen kimse kuralı önemsemez.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "kulaklik",
+   "bolge": "levha"
+  },
+  {
+   "id": "durdur",
+   "ad": "Operatöre kesimi durdurmasını işaret et",
+   "grup": "makine",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Makine durdu, konuşmak kolaylaştı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Dönen bıçağın yanında dikkat dağıtılmaz. Önce iş durur.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "makine"
+  },
+  {
+   "id": "yaklas",
+   "ad": "İşçinin yanına geç",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "\"Akşam televizyonu çok açıyorum, evde kızıyorlar.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Kesim durdu. Yanına gidip konuşabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "ara",
+   "ad": "İşçiyi sessiz bir yerde dinlendir",
+   "grup": "saglik",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Sessiz odaya geçti. Çınlama azaldı ama sürüyor."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "ara"
+    ]
+   },
+   "gerekce": "Kulağın dinlenmesi gerekir. Çınlama, hasarın erken belirtisi olabilir.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci"
+  },
+  {
+   "id": "olc",
+   "ad": "Operatörün kulak hizasında gürültüyü ölç",
+   "grup": "gozlem",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Kesim sırasında 93 dB(A). En yüksek eylem değeri 85."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "olculdu"
+    ]
+   },
+   "gerekce": "Bu ilk ölçümdür. Resmî maruziyeti yetkili laboratuvar belirler.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "sesolcer",
+   "bolge": "makine",
+   "olcumler": [
+    "olcu"
+   ]
+  },
+  {
+   "id": "dagit",
+   "ad": "Herkese uygun kulak koruyucu ver, takmayı göster",
+   "grup": "duzen",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Beş kişi de taktı, nasıl oturacağı uygulamalı gösterildi."
+    }
+   ],
+   "etki": {
+    "bar": 7,
+    "ekle": [
+     "takti"
+    ]
+   },
+   "gerekce": "85 dB(A) ve üstünde kullanım zorunludur ve denetlenir. Ama bu geçici adımdır.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "kulaklik",
+   "olcumler": [
+    "takan"
+   ]
+  },
+  {
+   "id": "hekim",
+   "ad": "İşitme testi için işyeri hekimine yönlendir",
+   "grup": "saglik",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Randevu alındı. Sonucun gizli kalacağı söylendi."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "hekim"
+    ]
+   },
+   "gerekce": "Gürültüye bağlı kayıp geri gelmez, erken tanı ilerlemesini durdurur.",
+   "zorunlu": true,
+   "sira": 4,
+   "bolge": "isci"
+  },
+  {
+   "id": "kabin",
+   "ad": "Makineyi ses yalıtımlı kabine aldır",
+   "grup": "makine",
+   "sure": 18,
+   "sonuc": [
+    {
+     "metin": "Kabin takıldı, gevşek parçalar sıkıldı. Ölçüm 78 dB(A) gösterdi."
+    }
+   ],
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "kabin"
+    ]
+   },
+   "gerekce": "Gürültü kaynağında azaltılır. Oyunda günler süren iş kısaltıldı.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "makine",
+   "kosul": {
+    "hepsi": [
+     "olculdu"
+    ]
+   },
+   "kosulMesaj": "Önce ölç, ne kadar azaltman gerektiğini bil.",
+   "olcumler": [
+    "olcu"
+   ]
+  },
+  {
+   "id": "donus",
+   "ad": "Bakım ve dönüşümlü çalışma planı yaz",
+   "grup": "duzen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Bakım haftalık yapılacak, kimse bütün gün aynı makinede kalmayacak."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "plan"
+    ]
+   },
+   "gerekce": "Süreyi kısaltmak toplam maruziyeti azaltır.",
+   "zorunlu": true,
+   "sira": 6
+  },
+  {
+   "id": "oyku",
+   "ad": "Neden takılmadığını sor",
+   "grup": "oyku",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "\"Kulaklıklar eskiydi, kulağımızı acıtıyordu. Söyledik, yenisi gelmedi.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Uygun olmayan donanım kullanılmaz. Çözüm dinleyerek bulunur.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Ölçümü ve önlemleri kaydet",
+   "grup": "kayit",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Risk değerlendirmesi güncellenecek. Yetkili laboratuvardan ölçüm istendi."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Hekim meslek hastalığından şüphelenirse yetkili sağlık kuruluşuna gönderir.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "kabin"
+    ]
+   },
+   "kosulMesaj": "Önce gürültüyü azaltacak önlemi al."
+  },
+  {
+   "id": "pamuk",
+   "ad": "Kulağına pamuk tıkattır",
+   "grup": "duzen",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Pamuk yeterli koruma sağlamaz, güvende olduğunu sandırır.",
+   "zararEtki": {
+    "bar": -12
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "alis",
+   "ad": "\"Zamanla alışırsın\" de",
+   "grup": "oyku",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Kulak gürültüye alışmaz, işitme kaybolur.",
+   "zararEtki": {
+    "bar": -16
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "muzik",
+   "ad": "Kulaklıkla yüksek müzik öner",
+   "grup": "duzen",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Gürültünün üstüne yeni gürültü ekler, uyarı sesini de kapatır.",
+   "zararEtki": {
+    "bar": -14
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "sirene",
+   "kosul": {
+    "sureMin": 50,
+    "hicbiri": [
+     "kabin",
+     "takti"
+    ]
+   },
+   "metin": "Geri giden forkliftin uyarısını kimse duymadı!",
+   "etki": {
+    "bar": -6
+   }
+  },
+  {
+   "id": "baski",
+   "kosul": {
+    "sureMin": 80,
+    "hicbiri": [
+     "kabin"
+    ]
+   },
+   "metin": "Usta: \"Sipariş var, makineyi açalım.\"",
+   "etki": {
+    "bar": -3
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Kalıcı çözüm neydi?",
+  "aciklama": "Ölçümün ne zaman düştüğünü hatırla.",
+  "secenekler": [
+   {
+    "id": "dogru",
+    "metin": "Gürültüyü makinede azaltmak",
+    "dogru": true,
+    "aciklama": "Kapatma, yalıtım ve bakım herkesi birden korur."
+   },
+   {
+    "id": "y0",
+    "metin": "Kulaklıkların rengini değiştirmek",
+    "aciklama": "Rengi değil, uygunluğu önemlidir. Yine de kaynağı susturmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Duvara ikinci bir işaret asmak",
+    "aciklama": "İşaret zaten vardı, işe yaramamıştı."
+   },
+   {
+    "id": "y2",
+    "metin": "İşçiye daha sessiz bir hobi önermek",
+    "aciklama": "Maruziyet işte oluşuyor."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "Çalışanların Gürültü ile İlgili Risklerden Korunmalarına Dair Yönetmelik md. 5, 8, 9 (28/7/2013). Ses değerleri örnektir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

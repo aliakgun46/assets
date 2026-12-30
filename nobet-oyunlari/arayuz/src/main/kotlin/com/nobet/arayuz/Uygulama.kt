@@ -49,6 +49,14 @@ fun NobetUygulamasi(t: UygulamaTanimi, vm: OyunVM) = NobetTema(t.renkler) {
             Ekran.Kutuphane -> { BackHandler(onBack = vm::anaya); vm.kutuphane?.let { KutuphaneEkrani(vm, it) } }
             is Ekran.MaddeOku -> { BackHandler { vm.maddedenDon(e) }; vm.kutuphane?.maddeler?.find { it.id == e.id }?.let { MaddeEkrani(vm, it) { vm.maddedenDon(e) } } }
             Ekran.Gelisim -> { BackHandler(onBack = vm::anaya); GelisimEkrani(t, vm) }
+            Ekran.Dersler -> { BackHandler(onBack = vm::anaya); vm.egitim?.let { DerslerEkrani(vm, it) } }
+            Ekran.DersOku -> { BackHandler { vm.egitim?.dersGeri() }; vm.egitim?.let { DersEkrani(it) } }
+            is Ekran.DersBitti -> { BackHandler { vm.egitim?.derslerAc() }; vm.egitim?.let { DersBittiEkrani(vm, it, e) } }
+            Ekran.SinavCoz -> { vm.egitim?.let { SinavEkrani(vm, it) } }
+            Ekran.SinavSonu -> { BackHandler(onBack = vm::anaya); vm.egitim?.let { SinavSonuEkrani(t, vm, it) } }
+            Ekran.Avlar -> { BackHandler(onBack = vm::anaya); vm.egitim?.let { AvlarEkrani(vm, it) } }
+            Ekran.AvOyna -> { BackHandler { vm.egitim?.avlarAc() }; vm.egitim?.let { AvEkrani(it) } }
+            is Ekran.Kilitli -> { BackHandler(onBack = vm::anaya); vm.egitim?.let { KilitliEkrani(vm, it, e.vaka) } }
             is Ekran.Sonuc -> { BackHandler(onBack = vm::anaya); SonucEkrani(t, vm, e) }
         }
     }

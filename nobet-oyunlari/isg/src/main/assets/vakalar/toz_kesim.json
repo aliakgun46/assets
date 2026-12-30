@@ -1,0 +1,566 @@
+{
+ "id": "toz_kesim",
+ "surum": 1,
+ "baslik": "Taş kesiminde toz bulutu",
+ "kategori": "Toz",
+ "anons": "\"Tezgâh kesim bölümü toz içinde, bir işçi sürekli öksürüyor.\"",
+ "yer": "Mermer ve kuvars tezgâh atölyesi",
+ "kisi": "31 yaş, tezgâh kesim işçisi, dört yıldır bu işte",
+ "ilkBakis": "Kuru kesim yapılıyor, hava bulanık. İşçinin yüzünde maske yok, giysisi bembeyaz. Zemindeki toz basınçlı havayla temizleniyormuş.",
+ "sahne": "toz_kesim",
+ "baslangicBar": 54,
+ "ekip": 2,
+ "hedefSure": 175,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "emis"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "durdu"
+    ]
+   },
+   "saniyede": 0.12
+  },
+  {
+   "saniyede": 0.26
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "makine",
+   "ad": "Makine",
+   "simge": "carkli",
+   "taraf": "SAG"
+  },
+  {
+   "id": "hava",
+   "ad": "Hava",
+   "simge": "oksijen",
+   "taraf": "SAG"
+  },
+  {
+   "id": "saglik",
+   "ad": "Sağlık",
+   "simge": "stetoskop",
+   "taraf": "SOL"
+  },
+  {
+   "id": "duzen",
+   "ad": "Çalışma düzeni",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "gozlem",
+   "ad": "Gözlem",
+   "simge": "goz",
+   "taraf": "SOL",
+   "olcum": "olcu"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "filtre",
+   "ad": "Uygun toz filtreli maske",
+   "onerilen": true
+  },
+  {
+   "id": "emis",
+   "ad": "Seyyar toz emici",
+   "onerilen": true
+  },
+  {
+   "id": "tozolcer",
+   "ad": "Toz ölçüm cihazı",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "buz",
+   "ad": "Buz torbaları"
+  },
+  {
+   "id": "merdiven",
+   "ad": "El merdiveni"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "olcu",
+   "ad": "Toz",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "emis"
+      ]
+     },
+     "metin": "Düşük"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "olculdu"
+      ]
+     },
+     "metin": "Çok yüksek"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "solunum",
+   "ad": "Öksürük",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "cikti"
+      ]
+     },
+     "metin": "Azaldı"
+    },
+    {
+     "metin": "Sürekli"
+    }
+   ]
+  },
+  {
+   "id": "yontem",
+   "ad": "Kesim",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sulu"
+      ]
+     },
+     "metin": "Sulu"
+    },
+    {
+     "metin": "Kuru"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "maske",
+   "ad": "Uygun filtreli maskeni tak",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Maske yüzüne oturdu, sızdırmazlığını kontrol ettin."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "maske"
+    ]
+   },
+   "gerekce": "Silis tozu gözle görünmeyecek kadar incedir.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "malzeme": "filtre"
+  },
+  {
+   "id": "durdur",
+   "ad": "Kuru kesimi durdur",
+   "grup": "makine",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Kesici sustu, toz çökmeye başladı."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Kaynak durmadan ortam temizlenmez.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "tezgah"
+  },
+  {
+   "id": "yaklas",
+   "ad": "İşçinin yanına geç",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Öksürerek \"Hep böyle\" diyor."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Kesim durdu, korunuyorsun. Yaklaşabilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "cik",
+   "ad": "İşçiyi temiz havaya çıkar",
+   "grup": "hava",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "Dışarıda oturdu, yüzünü yıkadı. Öksürük azaldı."
+    }
+   ],
+   "etki": {
+    "bar": 6,
+    "ekle": [
+     "cikti"
+    ]
+   },
+   "gerekce": "Önce kişiyi maruziyetten uzaklaştır.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci"
+  },
+  {
+   "id": "olc",
+   "ad": "Havadaki tozu ölç",
+   "grup": "gozlem",
+   "sure": 10,
+   "sonuc": [
+    {
+     "metin": "Cihaz çok yüksek toz gösterdi. Silis oranı için örnek alındı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "olculdu"
+    ]
+   },
+   "gerekce": "Kuvars tezgâhta silis oranı çok yüksektir. Resmî ölçümü yetkili laboratuvar yapar.",
+   "zorunlu": true,
+   "sira": 2,
+   "malzeme": "tozolcer",
+   "bolge": "toz",
+   "olcumler": [
+    "olcu"
+   ]
+  },
+  {
+   "id": "sulu",
+   "ad": "Sulu kesime geç",
+   "grup": "makine",
+   "sure": 12,
+   "sonuc": [
+    {
+     "metin": "Su hattı bağlandı. Elektriğin suya uygun ve kaçak akım korumalı olduğu kontrol edildi."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "sulu"
+    ]
+   },
+   "gerekce": "Su, tozu havaya kalkmadan tutar.",
+   "zorunlu": true,
+   "sira": 3,
+   "bolge": "tezgah",
+   "olcumler": [
+    "yontem"
+   ]
+  },
+  {
+   "id": "emis",
+   "ad": "Tezgâh başına toz emici kur",
+   "grup": "hava",
+   "sure": 14,
+   "sonuc": [
+    {
+     "metin": "Emiş ağzı kesim noktasına yaklaştırıldı. Hava berraklaştı."
+    }
+   ],
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "emis"
+    ]
+   },
+   "gerekce": "Toz çıktığı yerde yakalanırsa kimse solumaz.",
+   "zorunlu": true,
+   "sira": 4,
+   "malzeme": "emis",
+   "bolge": "toz",
+   "kosul": {
+    "hepsi": [
+     "sulu"
+    ]
+   },
+   "kosulMesaj": "Önce sulu kesime geç.",
+   "olcumler": [
+    "olcu"
+   ]
+  },
+  {
+   "id": "hekim",
+   "ad": "İşyeri hekimine yönlendir",
+   "grup": "saglik",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Akciğer muayenesi ve film için sevk edildi."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "hekim"
+    ]
+   },
+   "gerekce": "Toza bağlı hastalık yıllarca belirti vermeyebilir.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "isci"
+  },
+  {
+   "id": "temiz",
+   "ad": "Basınçlı havayı yasakla, ıslak temizliğe geç",
+   "grup": "duzen",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Zemin ıslak temizlendi, kompresör hortumu kaldırıldı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "temiz"
+    ]
+   },
+   "gerekce": "Üflemek çöken tozu yeniden havaya kaldırır.",
+   "zorunlu": true,
+   "sira": 6
+  },
+  {
+   "id": "oyku",
+   "ad": "Neden kuru kestiklerini sor",
+   "grup": "oyku",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "\"Su sıçratıyor, müşteri bekliyor. Maske de bitmişti.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Zaman baskısı ve malzeme eksiği birlikte etkili olmuş.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Ölçümü ve önlemleri kaydet",
+   "grup": "kayit",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Toz ölçümü, eğitim ve sağlık gözetimi planlandı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Benzer tezgâhlardaki herkes için aynı önlem gerekir.",
+   "zorunlu": true,
+   "sira": 7,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "emis"
+    ]
+   },
+   "kosulMesaj": "Önce tozu kaynağında önle."
+  },
+  {
+   "id": "ufle",
+   "ad": "Tozu basınçlı havayla üfle",
+   "grup": "hava",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "İnce toz havaya kalkar, saatlerce solunur.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "bolge": "tezgah"
+  },
+  {
+   "id": "bez",
+   "ad": "Ağzına ince bir bez bağlat",
+   "grup": "duzen",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Bez ince tozu tutmaz, korunduğunu sandırır.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "sut",
+   "ad": "Süt içirip işe döndür",
+   "grup": "saglik",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Süt akciğerdeki tozu temizlemez. Maruziyet sürer.",
+   "zararEtki": {
+    "bar": -14
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "yaklasti"
+    ]
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "yayildi",
+   "kosul": {
+    "sureMin": 40,
+    "hicbiri": [
+     "sulu"
+    ]
+   },
+   "metin": "Toz yan bölüme yayılıyor.",
+   "etki": {
+    "bar": -6
+   }
+  },
+  {
+   "id": "oksuruk",
+   "kosul": {
+    "sureMin": 75,
+    "hicbiri": [
+     "emis"
+    ]
+   },
+   "metin": "İkinci bir işçi de öksürmeye başladı.",
+   "etki": {
+    "bar": -5
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Tozdan korunmada doğru sıra hangisi?",
+  "aciklama": "Hangi adımdan sonra havanın açıldığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "Önce maske, sorun sürerse sulu kesim",
+    "aciklama": "Maske son savunmadır, tek başına bırakılmaz."
+   },
+   {
+    "id": "y1",
+    "metin": "Pencere açmak ve sık mola vermek",
+    "aciklama": "Yardımcı olur ama ince tozu yeterince azaltmaz."
+   },
+   {
+    "id": "y2",
+    "metin": "Yalnızca yılda bir akciğer filmi",
+    "aciklama": "Film hastalığı gösterir, önlemez."
+   },
+   {
+    "id": "dogru",
+    "metin": "Sulu kesim ve emiş, ardından uygun maske",
+    "dogru": true,
+    "aciklama": "Önce kaynak, sonra ortam, en son kişi korunur."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "Tozla Mücadele Yönetmeliği; Kanserojen veya Mutajen Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik. Toz ölçüm değeri bilerek sayıyla verilmedi. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}

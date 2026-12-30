@@ -56,6 +56,36 @@ class Ilerleme(context: Context) {
         putStringSet("soru_yanlis", if (dogru) yanlisSorular - id else yanlisSorular + id)
     }
 
+    /** Bir kez biten ders vakaları açar ve kapanmaz. */
+    var bitenDersler: Set<String>
+        get() = kume("ders_biten")
+        set(v) = p.edit { putStringSet("ders_biten", v) }
+
+    /** Sınav hakkı bitince yeniden çalışılması gereken dersler. */
+    var tekrarDersler: Set<String>
+        get() = kume("ders_tekrar")
+        set(v) = p.edit { putStringSet("ders_tekrar", v) }
+
+    var zayifDersler: Set<String>
+        get() = kume("ders_zayif")
+        set(v) = p.edit { putStringSet("ders_zayif", v) }
+
+    private fun sayi(ad: String) = p.getInt(ad, -1).takeIf { it >= 0 }
+    var seviyeNotu: Int?
+        get() = sayi("not_seviye")
+        set(v) = p.edit { putInt("not_seviye", v ?: -1) }
+    /** Son sınavın en iyi notu. */
+    var sinavNotu: Int?
+        get() = sayi("not_sinav")
+        set(v) = p.edit { putInt("not_sinav", v ?: -1) }
+    /** Geçilemeyen son sınavların sayısı; dersler yeniden istenince sıfırlanır. */
+    var sinavBasarisiz: Int
+        get() = p.getInt("sinav_basarisiz", 0)
+        set(v) = p.edit { putInt("sinav_basarisiz", v) }
+
+    fun avPuani(id: String): Int? = sayi("av_$id")
+    fun avKaydet(id: String, puan: Int) { if (puan > (avPuani(id) ?: -1)) p.edit { putInt("av_$id", puan) } }
+
     var ses: Boolean
         get() = p.getBoolean("ses", true)
         set(v) = p.edit { putBoolean("ses", v) }

@@ -45,4 +45,13 @@ Metinler 29 Aralık 2026'da Resmî Gazete ve mevzuat.gov.tr'den okundu. Bu özet
 | Ekranlı Araçlar | ekran göz hizasında, ara verme, göz muayenesi | RG özgün (16/4/2013) |
 | Gebe veya Emziren | günde en çok 7,5 saat; doğumdan sonra 1 yıl gece yasağı | RG özgün (16/8/2013) |
 | Kurullar | ayda en az bir; tehlikelide 2, az tehlikelide 3 aya çıkabilir | RG özgün (18/1/2013) |
-| Kimyasal, Biyolojik, Toz, Patlayıcı Ortam, Kanserojen | indirildi, içerik yazılırken okunacak | okunmadı |
+| Kimyasal | md. 6 güvenlik bilgi formu; md. 7 önce ikame, en son KKD; md. 8 acil durumda KKD'siz girilmez; md. 9 eğitim | RG özgün (12/8/2013) |
+| Biyolojik | dört risk grubu | RG özgün |
+| Patlayıcı Ortam | oluşumu önle, tutuşmayı önle, etkiyi azalt; bölge 0/1/2 ve 20/21/22 | RG özgün (30/4/2013) |
+| Tozla Mücadele | ikame, kaynağında önleme, temiz hava, sonra KKD; ölçüm | RG özgün |
+| Kanserojen/Mutajen | ikame, kapalı sistem, miktarı ve kişi sayısını azaltma, sınır değer | güncel |
+| Bina ve Eklentiler | acil çıkış kapısı dışa açılır, raylı/döner/kilitli olmaz; araç geçişinde ayrı yaya kapısı | güncel |
+| İş Ekipmanları Ek-1, 2 | 2.4 acil durdurma, 2.8 koruyucular, 2.13 bakım; 3.1 forklift; 4. merdiven | güncel |
+| Yangından Korunma md. 99 | sınıfa göre cihaz; en fazla 25 m; yılda bir kontrol; 4. yıl sonunda toz yenileme | güncel |
+
+**Eksik:** Sağlık ve Güvenlik İşaretleri Yönetmeliği'nin renk ve biçim ekine ulaşılamadı. İşaretler dersi yaygın kullanıma göre yazıldı, uzman bu eki ayrıca denetlemeli.

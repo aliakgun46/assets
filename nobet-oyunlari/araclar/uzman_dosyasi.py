@@ -24,6 +24,14 @@ AYAR = dict(
         oncelik=["Bütün ilaç adlarını, dozları, veriliş yollarını ve tekrar sürelerini ülkemizdeki güncel uygulamayla karşılaştır.",
             "Kaynakların çoğu Avrupa ve İngiltere kılavuzlarıdır. Türkiye'deki ambulans ekibinin yetkisini aşan adım varsa yaz.",
             "Oyundaki süreler gerçek süre değildir, oyun akışı için kısaltıldı."]),
+    isg=dict(ad="İSG Nöbeti", renk="0F5B3C", zemin="DDF0E5", kim=["İş güvenliği uzmanı (tercihen A sınıfı)", "İşyeri hekimi", "Psikolog (psikososyal ders ve vaka için)"],
+        giris="Mevzuat, tehlike ve önlemleri iş güvenliği uzmanı; sağlık ve ilk yardım içeriğini işyeri hekimi incelemelidir.",
+        oncelik=["Güvenlik işaretlerinin renk ve biçimini gösteren resmî eke ulaşılamadı. \"Güvenlik ve sağlık işaretleri\" dersini yönetmelik ekiyle karşılaştır.",
+            "Gürültü, titreşim, elle taşıma, ekranlı araçlar ve ilkyardım yönetmelikleri Resmî Gazete'deki ilk hâlinden okundu. Sonraki değişiklikleri denetle.",
+            "Kapalı alan, sıcak iş, elektrik, merdiven ve ilk yardım adımlarının bir bölümü mevzuatta tek tek yazmaz, genel uygulama bilgisidir.",
+            "İş kazası ve meslek hastalığının hukuki sonuçları dersinde kişisel sorumluluk bölümünü ayrıca incele.",
+            "Göz yıkama, kalp masajı, omurga şüphesi ve bel incinmesi adımları hekim denetimi bekliyor.",
+            "Kapalı alan ve sıcak iş derslerinin resimleri Şantiye Nöbeti'nden alındı."]),
 )
 RITIM = dict(sinus="sinüs", st="ST yükselmesi", af="atriyal fibrilasyon", vf="ventriküler fibrilasyon", nea="nabızsız elektriksel aktivite", asistoli="asistoli")
 OLCUT = "karşılaştırılmadı"
@@ -33,13 +41,15 @@ def ozet(m):
     m = {k: v for k, v in m.items() if k != "uzmanOnayi"}
     return hashlib.sha256(json.dumps(m, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:6]
 def dosyalar(app):
-    a = os.path.join(KOK, app, "src/main/assets"); return sorted(glob.glob(a + "/vakalar/*.json")), a + "/sorular.json", a + "/kutuphane.json"
+    a = os.path.join(KOK, app, "src/main/assets"); return sorted(glob.glob(a + "/vakalar/*.json")), a + "/sorular.json", a + "/kutuphane.json", a + "/egitim.json"
 def maddeler(app):
     """Kod -> (dosya, belge, madde)"""
-    v, s, k = dosyalar(app); r = {}
+    v, s, k, e = dosyalar(app); r = {}
     for y in v: d = oku(y); r["V:" + d["id"]] = (y, d, d)
-    d = oku(s); r.update({"S:" + m["id"]: (s, d, m) for m in d["sorular"]})
-    d = oku(k); r.update({"K:" + m["id"]: (k, d, m) for b in d["bolumler"] for m in b["maddeler"]})
+    if os.path.exists(s): d = oku(s); r.update({"S:" + m["id"]: (s, d, m) for m in d["sorular"]})
+    if os.path.exists(k): d = oku(k); r.update({"K:" + m["id"]: (k, d, m) for b in d["bolumler"] for m in b["maddeler"]})
+    if os.path.exists(e):
+        d = oku(e); r.update({"D:" + m["id"]: (e, d, m) for b in d["bolumler"] for m in b["dersler"]}); r.update({"A:" + m["id"]: (e, d, m) for m in d["avlar"]})
     return r
 
 # ---- yazma
@@ -54,8 +64,9 @@ def tablo(b, basliklar, en, zemin):
     for g, e in zip(t._tbl.tblGrid.findall(qn("w:gridCol")), en): g.set(qn("w:w"), str(int(e * 567)))
     for h, m, e in zip(t.rows[0].cells, basliklar, en): h.width = Cm(e); yaz(h, m, True); boya(h, zemin)
     u = OxmlElement("w:tblHeader"); u.set(qn("w:val"), "true"); t.rows[0]._tr.get_or_add_trPr().append(u); return t
-def satir(t, en):
-    r = t.add_row(); c = OxmlElement("w:cantSplit"); r._tr.get_or_add_trPr().append(c)
+def satir(t, en, bolunmez=True):
+    r = t.add_row()
+    if bolunmez: r._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
     for h, e in zip(r.cells, en): h.width = Cm(e)
     return r.cells
 def karar(b, kod, m, zemin):
@@ -70,7 +81,7 @@ def sonuclar(i): return " / ".join(s["metin"] for s in i.get("sonuc", []) if s["
 
 def dosya_yaz(app, cikti):
     A = AYAR[app]; R, Z = A["renk"], A["zemin"]; surum = re.search(r'versionName = "([^"]+)"', open(os.path.join(KOK, app, "build.gradle.kts")).read())[1]
-    v, s, k = dosyalar(app); V = [oku(y) for y in v]; S = oku(s); K = oku(k); kart = [m for x in K["bolumler"] for m in x["maddeler"]]
+    v, s, k, e = dosyalar(app); V = [oku(y) for y in v]; S = oku(s) if os.path.exists(s) else dict(konular=[], sorular=[]); K = oku(k) if os.path.exists(k) else dict(bolumler=[]); E = oku(e) if os.path.exists(e) else dict(bolumler=[], avlar=[]); ders = [m for x in E["bolumler"] for m in x["dersler"]]; kart = [m for x in K["bolumler"] for m in x["maddeler"]]
     b = Document(); bol = b.sections[0]; bol.page_width, bol.page_height = Cm(21), Cm(29.7)
     for y in ("left_margin", "right_margin", "top_margin", "bottom_margin"): setattr(bol, y, Cm(2))
     n = b.styles["Normal"]; n.font.name = "Calibri"; n.font.size = Pt(11); n.element.rPr.rFonts.set(qn("w:eastAsia"), "Calibri")
@@ -83,7 +94,7 @@ def dosya_yaz(app, cikti):
     for tur, m in (("begin", None), (None, "PAGE"), ("end", None)):
         e = OxmlElement("w:fldChar" if tur else "w:instrText"); e.set(qn("w:fldCharType"), tur) if tur else setattr(e, "text", m); c._r.append(e)
     b.add_heading(f"{A['ad']}: uzman inceleme dosyası", 0)
-    b.add_paragraph(f"Bu dosyada oyunun {surum} sürümündeki {len(V)} vaka, {len(S['sorular'])} soru ve {len(kart)} bilgi kartı var. Oyun, onaylanmayan içerikle yayımlanmıyor. " + A["giris"])
+    b.add_paragraph(f"Bu dosyada oyunun {surum} sürümündeki {" ve ".join(", ".join(f"{n} {a_}" for n, a_ in ((len(ders), "ders"), (len(E["avlar"]), "tehlike avı"), (len(V), "vaka"), (len(S["sorular"]), "soru"), (len(kart), "bilgi kartı")) if n).rsplit(", ", 1))} var. Oyun, onaylanmayan içerikle yayımlanmıyor. " + A["giris"])
     baslik(b, "Nasıl doldurulur?", 1, R)
     for m in ("Her maddenin Karar kutusuna U (uygun) ya da D (düzeltilsin) yaz. Boş kalan madde onaylanmamış sayılır.", "D yazdıysan yanındaki kutuya doğrusunu ve varsa kaynağını ekle.", "Kod sütununu değiştirme. Kararını uygulamaya bu kodla aktarıyoruz.", "Aşağıdaki tabloyu doldur ve dosyayı Word biçiminde geri gönder. İki uzman ayrı dosya doldurabilir."): b.add_paragraph(m, style="List Number")
     baslik(b, "İnceleyen uzman", 1, R); en = [5.5, 11.5]; t = tablo(b, ["Bilgi", "Yanıt"], en, Z)
@@ -119,12 +130,12 @@ def dosya_yaz(app, cikti):
         for x in sorted(q["secenekler"], key=lambda x: not x.get("dogru")):
             p = b.add_paragraph(style="List Bullet"); p.add_run(("Doğru: " if x.get("dogru") else "Yanlış: ") + x["metin"]).bold = bool(x.get("dogru")); p.add_run(". " + (x.get("aciklama") or ""))
         baslik(b, "Bu vaka için kararın", 3, R); karar(b, "V:" + d["id"], d, Z)
-    def liste(ad, gruplar, on, doldur):
+    def liste(ad, gruplar, on, doldur, bol=True):
         baslik(b, ad, 1, R).paragraph_format.page_break_before = True
         for g_ad, ms in gruplar:
             baslik(b, g_ad, 2, R); en = [2.9, 8.7, 1.8, 3.6]; t = tablo(b, ["Kod", "İçerik", "Karar (U / D)", "Düzeltme ya da not"], en, Z)
             for m in ms:
-                h = satir(t, en); yaz(h[0], on + m["id"], boy=9); yaz(h[0], ozet(m), boy=8, renk="777777", ilk=False); doldur(h[1], m)
+                h = satir(t, en, bol); yaz(h[0], on + m["id"], boy=9); yaz(h[0], ozet(m), boy=8, renk="777777", ilk=False); doldur(h[1], m)
                 yaz(h[1], "Kaynak: " + m["kaynak"], OLCUT in m["kaynak"], 9, "555555", False)
     def soru(h, m):
         yaz(h, m["soru"], True); yaz(h, "Doğru: " + m["dogru"], ilk=False, renk="1F6B45"); yaz(h, "Yanlış: " + " · ".join(m["yanlislar"]), ilk=False); yaz(h, m["aciklama"], ilk=False)
@@ -133,11 +144,22 @@ def dosya_yaz(app, cikti):
         for x in m["bloklar"]:
             yaz(h, x["ad"], True, ilk=False)
             for j, y in enumerate(x["satirlar"]): yaz(h, (f"{j + 1}. " if x.get("tur") == "SIRALI" else "– ") + y.replace("|", ": "), ilk=False)
-    liste("Soru bankası", [(x["ad"], [m for m in S["sorular"] if m["konu"] == x["id"]]) for x in S["konular"]], "S:", soru)
-    liste("Bilgi kartları", [(x["ad"], x["maddeler"]) for x in K["bolumler"]], "K:", kart_)
+    def ders_(h, m):
+        yaz(h, m["baslik"], True); yaz(h, m["ozet"], ilk=False)
+        for x in m["sayfalar"]:
+            yaz(h, x["baslik"], True, ilk=False); yaz(h, x["metin"], ilk=False)
+            for y in x.get("maddeler", []): yaz(h, "– " + y, ilk=False)
+        for a_, l in (("Ders sorusu", m["ara"]), ("Sınav sorusu", m["sinav"])):
+            for q in l: yaz(h, f"{a_}: {q['soru']}", True, ilk=False); yaz(h, "Doğru: " + q["dogru"], ilk=False, renk="1F6B45"); yaz(h, "Yanlış: " + " · ".join(q["yanlislar"]), ilk=False); yaz(h, q["aciklama"], ilk=False)
+    def av_(h, m):
+        yaz(h, f"{m['baslik']}: {m['yer']}", True)
+        for t in m["tehlikeler"]: yaz(h, t["ad"], True, ilk=False); yaz(h, t["neden"], ilk=False); yaz(h, "Doğru önlem: " + t["onlem"], ilk=False, renk="1F6B45"); yaz(h, "Yanlış: " + " · ".join(t["yanlislar"]), ilk=False); yaz(h, t["aciklama"], ilk=False)
+    if ders: liste("Dersler", [(x["ad"], x["dersler"]) for x in E["bolumler"]], "D:", ders_, bol=False); liste("Tehlike avları", [("Avlar", E["avlar"])], "A:", av_)
+    if S["sorular"]: liste("Soru bankası", [(x["ad"], [m for m in S["sorular"] if m["konu"] == x["id"]]) for x in S["konular"]], "S:", soru)
+    if kart: liste("Bilgi kartları", [(x["ad"], x["maddeler"]) for x in K["bolumler"]], "K:", kart_)
     for f in b.styles["Title"].element.rPr.findall(qn("w:color")): b.styles["Title"].element.rPr.remove(f)
     b.styles["Title"].font.color.rgb = RGBColor.from_string(R); b.settings.element.find(qn("w:zoom")).set(qn("w:percent"), "100")
-    b.save(cikti); print(cikti, len(V), len(S["sorular"]), len(kart))
+    b.save(cikti); print(cikti, len(V), len(S["sorular"]), len(kart), len(ders), len(E["avlar"]))
 
 # ---- aktarma
 def aktar(app, dosya, kaydet):
@@ -146,7 +168,7 @@ def aktar(app, dosya, kaydet):
         for r in t.rows:
             h = [c.text.strip() for c in r.cells]
             if len(h) == 2: bilgi[h[0]] = h[1]
-            m = re.match(r"^([VSK]:\w+)\s+([0-9a-f]{6})$", h[0])
+            m = re.match(r"^([VSKDA]:\w+)\s+([0-9a-f]{6})$", h[0])
             if m: K.append((m[1], m[2], h[-2], h[-1]))
     ad, unvan, tarih = (bilgi.get(x, "") for x in ("Ad soyad", "Unvan", "Tarih (gün.ay.yıl)"))
     onay, duzelt, eski, bos, anlasilmaz = [], [], [], [], []
@@ -167,7 +189,7 @@ def aktar(app, dosya, kaydet):
     kaldir = [kod for kod, _ in duzelt if kod in M]
     for kod in onay + kaldir:
         yol = M[kod][0]; d = yazilan.setdefault(yol, oku(yol))
-        hedef = d if kod[0] == "V" else next(m for m in (d["sorular"] if kod[0] == "S" else [m for x in d["bolumler"] for m in x["maddeler"]]) if m["id"] == kod[2:])
+        hedef = d if kod[0] == "V" else next(m for m in (d["sorular"] if kod[0] == "S" else d["avlar"] if kod[0] == "A" else [m for x in d["bolumler"] for m in x["dersler" if kod[0] == "D" else "maddeler"]]) if m["id"] == kod[2:])
         eski_onay = hedef.pop("uzmanOnayi", None)
         if kod in kaldir: continue  # bir uzman düzeltme istediyse önceki onay da düşer
         yeni = dict(ad=ad, unvan=unvan, tarih=f"{y}-{int(a):02}-{int(g):02}")

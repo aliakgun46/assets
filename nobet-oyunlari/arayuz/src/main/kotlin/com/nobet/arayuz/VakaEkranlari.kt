@@ -60,7 +60,8 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
         }
     }
     val hazir = vm.vakalar.filterIsInstance<VakaGirdisi.Hazir>().map { it.vaka }
-    val siradaki = hazir.firstOrNull { vm.ilerleme.enIyi(it.id) == null }
+    val siradaki = hazir.firstOrNull { vm.ilerleme.enIyi(it.id) == null && vm.acik(it) }
+    vm.egitim?.let { EgitimBlogu(vm, it) }
     RutbeSatiri(t, vm)
     siradaki?.let { v -> VakaKarti(t, v, "Sıradaki vaka") { vm.vakaAc(v) } }
     vm.gunluk?.let { v -> if (siradaki == null) { VakaKarti(t, v, "Günün vakası") { vm.vakaAc(v) }; Metin(seriMetni(vm), Yazi.govde, r = renk.soluk) } else GunlukSatiri(vm, v) { vm.vakaAc(v) } }
@@ -74,7 +75,7 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
     Metin("Bütün vakalar (${hazir.count { vm.ilerleme.enIyi(it.id) != null }}/${hazir.size} oynandı)", Yazi.baslik)
     vm.vakalar.sortedBy { (it as? VakaGirdisi.Hazir)?.vaka?.kategori ?: "~" }.forEach { g ->
         when (g) {
-            is VakaGirdisi.Hazir -> VakaSatiri(t, g.vaka, vm.ilerleme.enIyi(g.id)) { vm.vakaAc(g.vaka) }
+            is VakaGirdisi.Hazir -> VakaSatiri(t, g.vaka, vm.ilerleme.enIyi(g.id), vm.egitim?.eksikDersler(g.id).orEmpty().size) { vm.vakaAc(g.vaka) }
             is VakaGirdisi.Bozuk -> Column(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).padding(16.dp)) {
                 Metin("Bu vaka açılamadı", Yazi.alt, r = renk.soluk)
                 Metin("Uygulamayı güncellemeyi dene.", Yazi.kucuk, r = renk.soluk)
@@ -85,7 +86,7 @@ internal fun AnaEkran(t: UygulamaTanimi, vm: OyunVM) = Column(Modifier.fillMaxSi
 }
 
 @Composable
-private fun Karo(isaret: String, ad: String, alt: String, modifier: Modifier, tik: () -> Unit) =
+internal fun Karo(isaret: String, ad: String, alt: String, modifier: Modifier, tik: () -> Unit) =
     Column(modifier.clip(Kose).background(renk.kart).clickable(onClickLabel = "Aç", role = Role.Button, onClick = tik).padding(16.dp), Arrangement.spacedBy(6.dp)) {
         Icon(simge(isaret), null, Modifier.size(28.dp), renk.metin)
         Metin(ad, Yazi.alt); Metin(alt, Yazi.kucuk, r = renk.soluk)
@@ -107,13 +108,14 @@ private fun GunlukSatiri(vm: OyunVM, v: Vaka, tik: () -> Unit) =
     }
 
 @Composable
-private fun VakaSatiri(t: UygulamaTanimi, v: Vaka, enIyi: Int?, tik: () -> Unit) =
+private fun VakaSatiri(t: UygulamaTanimi, v: Vaka, enIyi: Int?, eksikDers: Int, tik: () -> Unit) =
     Row(Modifier.fillMaxWidth().clip(Kose).background(renk.kart).clickable(onClickLabel = "Vakayı aç", role = Role.Button, onClick = tik), verticalAlignment = Alignment.CenterVertically) {
         Kapak(t.sahneler[v.sahne], Modifier.size(104.dp, 92.dp), .52f)
         Column(Modifier.weight(1f).padding(horizontal = 14.dp, vertical = 10.dp), Arrangement.spacedBy(4.dp)) {
             Metin(v.baslik, Yazi.alt)
-            Metin(if (v.taslak) "${v.kategori} · Taslak" else v.kategori, Yazi.kucuk, r = renk.soluk)
+            Metin(if (eksikDers > 0) "Önce $eksikDers ders" else if (v.taslak) "${v.kategori} · Taslak" else v.kategori, Yazi.kucuk, r = renk.soluk)
         }
+        if (eksikDers > 0) Icon(simge("kilit"), "Kilitli", Modifier.padding(end = 16.dp).size(24.dp), renk.soluk)
         if (enIyi != null) Metin("$enIyi", Yazi.baslik, Modifier.padding(end = 16.dp).semantics { contentDescription = "En iyi puan $enIyi" }, barRengi(enIyi.toDouble()))
     }
 

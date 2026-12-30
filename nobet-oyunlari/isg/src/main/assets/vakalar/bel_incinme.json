@@ -1,0 +1,606 @@
+{
+ "id": "bel_incinme",
+ "surum": 1,
+ "baslik": "Yük kaldırırken bel incinmesi",
+ "kategori": "Ergonomi",
+ "anons": "\"Sevkiyatta bir işçi koliyi kaldırırken belini tuttu, doğrulamıyor.\"",
+ "yer": "Kargo dağıtım deposu",
+ "kisi": "36 yaş, yükleme işçisi",
+ "ilkBakis": "İşçi öne eğik kalmış, eli belinde. Önünde büyük bir koli var. Vardiyada yüzlerce koli elle taşınıyor, taşıma arabası köşede duruyor.",
+ "sahne": "bel_incinme",
+ "baslangicBar": 56,
+ "ekip": 2,
+ "hedefSure": 170,
+ "cantaSiniri": 6,
+ "girisOlgusu": "yaklasti",
+ "degisim": [
+  {
+   "kosul": {
+    "hepsi": [
+     "araba"
+    ]
+   },
+   "saniyede": -0.06
+  },
+  {
+   "kosul": {
+    "hepsi": [
+     "yatti"
+    ]
+   },
+   "saniyede": 0.06
+  },
+  {
+   "saniyede": 0.21
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "saha",
+   "ad": "Saha güvenliği",
+   "simge": "cevre",
+   "taraf": "SOL"
+  },
+  {
+   "id": "kisi",
+   "ad": "Etkilenen kişi",
+   "simge": "kisi",
+   "taraf": "SOL"
+  },
+  {
+   "id": "ilk",
+   "ad": "İlk yardım",
+   "simge": "kalp",
+   "taraf": "SAG"
+  },
+  {
+   "id": "tasima",
+   "ad": "Taşıma",
+   "simge": "kurtarma",
+   "taraf": "SAG"
+  },
+  {
+   "id": "gozlem",
+   "ad": "Gözlem",
+   "simge": "goz",
+   "taraf": "SOL",
+   "olcum": "olcu"
+  },
+  {
+   "id": "duzen",
+   "ad": "Çalışma düzeni",
+   "simge": "baret",
+   "taraf": "SAG"
+  },
+  {
+   "id": "oyku",
+   "ad": "Konuş",
+   "simge": "konus",
+   "taraf": "ALT"
+  },
+  {
+   "id": "kayit",
+   "ad": "Kayıt",
+   "simge": "belge",
+   "taraf": "SAG"
+  }
+ ],
+ "malzemeler": [
+  {
+   "id": "araba",
+   "ad": "Taşıma arabası",
+   "onerilen": true
+  },
+  {
+   "id": "soguk",
+   "ad": "Soğuk kompres",
+   "onerilen": true
+  },
+  {
+   "id": "ilkyardim",
+   "ad": "İlk yardım çantası",
+   "onerilen": true
+  },
+  {
+   "id": "form",
+   "ad": "Olay kayıt formu",
+   "onerilen": true
+  },
+  {
+   "id": "tup",
+   "ad": "ABC kuru kimyevi toz tüpü"
+  },
+  {
+   "id": "maske",
+   "ad": "Toz maskesi"
+  },
+  {
+   "id": "megafon",
+   "ad": "Megafon"
+  },
+  {
+   "id": "serit",
+   "ad": "Emniyet şeridi ve dubalar"
+  }
+ ],
+ "olcumler": [
+  {
+   "id": "agri",
+   "ad": "Ağrı",
+   "birim": "/10",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sogutuldu"
+      ]
+     },
+     "metin": "4"
+    },
+    {
+     "kosul": {
+      "hepsi": [
+       "yatti"
+      ]
+     },
+     "metin": "6"
+    },
+    {
+     "metin": "8"
+    }
+   ]
+  },
+  {
+   "id": "his",
+   "ad": "Bacak hissi",
+   "birim": "",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "sordu"
+      ]
+     },
+     "metin": "Normal"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  },
+  {
+   "id": "olcu",
+   "ad": "Koli",
+   "birim": "kg",
+   "canli": false,
+   "degerler": [
+    {
+     "kosul": {
+      "hepsi": [
+       "tartildi"
+      ]
+     },
+     "metin": "34"
+    },
+    {
+     "metin": "?"
+    }
+   ]
+  }
+ ],
+ "islemler": [
+  {
+   "id": "dur",
+   "ad": "\"Bırak, kaldırma\" de, bandı durdur",
+   "grup": "saha",
+   "sure": 4,
+   "sonuc": [
+    {
+     "metin": "Koli yerde kaldı, bant durdu."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "durdu"
+    ]
+   },
+   "gerekce": "Ağrıyla kaldırmayı sürdürmek incinmeyi büyütür.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı.",
+   "bolge": "koli"
+  },
+  {
+   "id": "ac",
+   "ad": "Çevresindeki yükleri uzaklaştır",
+   "grup": "saha",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "Ayağının dibindeki koliler çekildi."
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "acildi"
+    ]
+   },
+   "gerekce": "Dengesini yitirirse üstüne düşeceği bir şey kalmamalı.",
+   "guvenlik": true,
+   "disarida": true,
+   "kosul": {
+    "hicbiri": [
+     "yaklasti"
+    ]
+   },
+   "kosulMesaj": "Olay noktasına çoktan yaklaştın. Bu adım daha önce yapılmalıydı."
+  },
+  {
+   "id": "yaklas",
+   "ad": "Yanına git, destek ol",
+   "grup": "saha",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "Koluna girmeden, yanında duruyorsun. \"Bir şey kesildi sanki.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "yaklasti"
+    ]
+   },
+   "gerekce": "Alan boşaldı. Yanına geçebilirsin.",
+   "oner": true,
+   "disarida": true
+  },
+  {
+   "id": "sor",
+   "ad": "Bacağında uyuşma, güçsüzlük var mı sor",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Uyuşma yok, iki ayağını da oynatabiliyor."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "sordu"
+    ]
+   },
+   "gerekce": "Bacakta güçsüzlük, kasıkta uyuşma ya da idrar yapamama acil durumdur.",
+   "zorunlu": true,
+   "sira": 1,
+   "bolge": "isci",
+   "olcumler": [
+    "his"
+   ]
+  },
+  {
+   "id": "yat",
+   "ad": "Rahat ettiği duruşu bulmasına yardım et",
+   "grup": "ilk",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Dizleri bükük yattı, ağrısı biraz azaldı."
+    }
+   ],
+   "etki": {
+    "bar": 8,
+    "ekle": [
+     "yatti"
+    ]
+   },
+   "gerekce": "Zorla doğrultma. Kişinin en az ağrı duyduğu duruş doğrudur.",
+   "zorunlu": true,
+   "sira": 2,
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "sordu"
+    ]
+   },
+   "kosulMesaj": "Önce tehlikeli belirti var mı sor.",
+   "olcumler": [
+    "agri"
+   ]
+  },
+  {
+   "id": "soguk",
+   "ad": "Beze sarılı soğuk kompres uygula",
+   "grup": "ilk",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Kompres kısa süreliğine kondu."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "sogutuldu"
+    ]
+   },
+   "gerekce": "Doğrudan buz deriyi yakar, araya bez konur.",
+   "zorunlu": true,
+   "sira": 3,
+   "malzeme": "soguk",
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "yatti"
+    ]
+   },
+   "kosulMesaj": "Önce rahat bir duruş bulsun.",
+   "olcumler": [
+    "agri"
+   ]
+  },
+  {
+   "id": "hekim",
+   "ad": "Sağlık muayenesine gönder",
+   "grup": "kisi",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "İşyeri hekimi görecek. Araç ayarlandı, yalnız gönderilmedi."
+    }
+   ],
+   "etki": {
+    "bar": 5,
+    "ekle": [
+     "hekim"
+    ]
+   },
+   "gerekce": "Ne zaman işe döneceğine hekim karar verir.",
+   "zorunlu": true,
+   "sira": 4
+  },
+  {
+   "id": "tart",
+   "ad": "Koliyi tart, taşıma yolunu ölç",
+   "grup": "gozlem",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "34 kg, tutacağı yok. 25 metre taşınıyor, yerden alınıyor."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "tartildi"
+    ]
+   },
+   "gerekce": "Risk yalnızca kilo değildir. Şekil, yükseklik, uzaklık ve sıklık birlikte bakılır.",
+   "zorunlu": true,
+   "sira": 5,
+   "bolge": "koli",
+   "olcumler": [
+    "olcu"
+   ]
+  },
+  {
+   "id": "araba",
+   "ad": "İşi taşıma arabasıyla yeniden kur",
+   "grup": "tasima",
+   "sure": 13,
+   "sonuc": [
+    {
+     "metin": "Koliler bel hizasındaki masadan arabaya alınıyor, elle taşıma kalmadı."
+    }
+   ],
+   "etki": {
+    "bar": 12,
+    "ekle": [
+     "araba"
+    ]
+   },
+   "gerekce": "İşverenin ilk görevi yükü elle taşıtmamaktır.",
+   "zorunlu": true,
+   "sira": 6,
+   "malzeme": "araba",
+   "bolge": "koli",
+   "kosul": {
+    "hepsi": [
+     "tartildi"
+    ]
+   },
+   "kosulMesaj": "Önce yükü ve yolu değerlendir."
+  },
+  {
+   "id": "sira",
+   "ad": "Dönüşüm ve dinlenme planı yaz",
+   "grup": "duzen",
+   "sure": 8,
+   "sonuc": [
+    {
+     "metin": "Saat başı iş değişimi ve kısa ara planlandı."
+    }
+   ],
+   "etki": {
+    "bar": 3,
+    "ekle": [
+     "plan"
+    ]
+   },
+   "gerekce": "Yetersiz dinlenme, incinme riskini artırır.",
+   "zorunlu": true,
+   "sira": 7
+  },
+  {
+   "id": "oyku",
+   "ad": "Arabayı neden kullanmadığını sor",
+   "grup": "oyku",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "\"Tekerleği takılıyor. Banda da yetişemiyorum.\""
+    }
+   ],
+   "etki": {
+    "ekle": [
+     "oyku"
+    ]
+   },
+   "gerekce": "Bozuk araç ve yüksek tempo kök nedenlerdir.",
+   "zorunlu": true
+  },
+  {
+   "id": "kapat",
+   "ad": "Olayı kaydet, bildirimleri başlat",
+   "grup": "kayit",
+   "sure": 9,
+   "sonuc": [
+    {
+     "metin": "Olay iş kazası olarak kaydedildi, araba onarıma alındı."
+    }
+   ],
+   "etki": {
+    "bar": 4,
+    "ekle": [
+     "kapatildi"
+    ]
+   },
+   "gerekce": "Kolluğa derhal, SGK'ya 3 iş günü içinde bildirilir.",
+   "zorunlu": true,
+   "sira": 8,
+   "malzeme": "form",
+   "kosul": {
+    "hepsi": [
+     "yatti"
+    ]
+   },
+   "kosulMesaj": "Önce işçiyle ilgilen."
+  },
+  {
+   "id": "dogrult",
+   "ad": "Tutup hızla doğrult",
+   "grup": "kisi",
+   "sure": 5,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Zorlamak kas ve disk yaralanmasını ağırlaştırabilir.",
+   "zararEtki": {
+    "bar": -22
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hicbiri": [
+     "yatti"
+    ]
+   },
+   "kosulMesaj": "Artık rahat bir duruşta."
+  },
+  {
+   "id": "masaj",
+   "ad": "Beline bastırarak masaj yap",
+   "grup": "ilk",
+   "sure": 7,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Ne olduğu bilinmeyen incinmeye bastırmak zarar verebilir.",
+   "zararEtki": {
+    "bar": -18
+   },
+   "bolge": "isci"
+  },
+  {
+   "id": "korse",
+   "ad": "Bel korsesi takıp işe döndür",
+   "grup": "duzen",
+   "sure": 6,
+   "sonuc": [
+    {
+     "metin": "-"
+    }
+   ],
+   "zarar": {},
+   "zararAciklama": "Korse yükü hafifletmez, incinen kişiyi yeniden zorlar.",
+   "zararEtki": {
+    "bar": -20
+   },
+   "bolge": "isci",
+   "kosul": {
+    "hepsi": [
+     "yaklasti"
+    ]
+   }
+  }
+ ],
+ "olaylar": [
+  {
+   "id": "bant",
+   "kosul": {
+    "sureMin": 55,
+    "hicbiri": [
+     "araba"
+    ]
+   },
+   "metin": "Bant yeniden çalıştı, koliler birikiyor!",
+   "etki": {
+    "bar": -4
+   }
+  },
+  {
+   "id": "kramp",
+   "kosul": {
+    "sureMin": 35,
+    "hicbiri": [
+     "yatti"
+    ]
+   },
+   "metin": "Ani bir kasılma! İşçi inledi.",
+   "etki": {
+    "bar": -6
+   }
+  }
+ ],
+ "teslim": {
+  "soru": "Yeni düzende en önemli değişiklik hangisi?",
+  "aciklama": "Arabanın neden kullanılmadığını hatırla.",
+  "secenekler": [
+   {
+    "id": "y0",
+    "metin": "Herkese doğru kaldırma videosu izletmek",
+    "aciklama": "Eğitim gerekir ama ağır yükü hafifletmez."
+   },
+   {
+    "id": "y1",
+    "metin": "Güçlü işçileri seçmek",
+    "aciklama": "Güçlü kişi de aynı yükte incinir."
+   },
+   {
+    "id": "y2",
+    "metin": "Bel korsesi dağıtmak",
+    "aciklama": "Korse yükün elle taşınmasını önlemez."
+   },
+   {
+    "id": "dogru",
+    "metin": "Sağlam taşıma aracı ve bel hizasında yükleme",
+    "dogru": true,
+    "aciklama": "Elle taşımayı ortadan kaldırmak en etkili adımdır."
+   }
+  ],
+  "ad": "Kalıcı önlem"
+ },
+ "kaynak": "Elle Taşıma İşleri Yönetmeliği md. 5 ve ekleri (24/7/2013). Yönetmelikte herkese uygulanacak tek bir kg sınırı yoktur. İlk yardım adımları hekim onayı bekliyor. 5510 sayılı Kanun md. 13: iş kazası kolluğa derhal, SGK'ya en geç kazadan sonraki 3 iş günü içinde bildirilir. İçeriğin güncel mevzuata ve sahaya uygunluğu uzman onayı bekliyor."
+}
