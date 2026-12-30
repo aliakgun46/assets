@@ -1,0 +1,27 @@
+name: Belediye sitesini canliya gonder
+on:
+  push:
+    branches: [claude/festive-franklin-7ugynh]
+    paths: ['belediye-sitesi/**', '.github/workflows/canliya-gonder.yml', '.github/canliya-gonder.py']
+permissions:
+  contents: read
+concurrency:
+  group: canli
+  cancel-in-progress: false
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            belediye-sitesi
+            .github
+      - run: python3 .github/canliya-gonder.py
+        env:
+          FTP_SUNUCU: ${{ secrets.FTP_SUNUCU }}
+          FTP_KULLANICI: ${{ secrets.FTP_KULLANICI }}
+          FTP_SIFRE: ${{ secrets.FTP_SIFRE }}
+          FTP_KLASOR: ${{ secrets.FTP_KLASOR }}
