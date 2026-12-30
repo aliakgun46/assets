@@ -9,6 +9,12 @@ if (dbSurum() < SURUM) { // yeni sürümün dosyaları yüklendi, veritabanı s�
     mesaj('Site ' . SURUM . '. sürüme güncellendi. Yeni bölümler soldaki menüde.');
 }
 
+// Gizli dosyalar yüklemede sık unutulur: ana klasörün koruma kuralları yoksa eklenir (hostingin kendi satırları kalır)
+$ht = KOK . '/.htaccess';
+$kural = (string) file_get_contents(KOK . '/inc/kok-htaccess.txt');
+$eski = is_file($ht) ? (string) file_get_contents($ht) : '';
+$korumaYok = !str_contains($eski, 'FilesMatch "(?i)(^\\.|\\.(sql|md|') && @file_put_contents($ht, ($eski === '' ? '' : rtrim($eski) . "\n\n") . $kural, LOCK_EX) === false;
+
 $sayilar = [];
 foreach (sorgu('SELECT tur, COUNT(*) n, SUM(yayinda) y FROM icerik GROUP BY tur') as $r) {
     $sayilar[$r['tur']] = [(int) $r['n'], (int) $r['y']];
@@ -18,6 +24,9 @@ $son = sorgu('SELECT id, tur, baslik, guncelleme FROM icerik ORDER BY guncelleme
 panelUst('Özet', 'index');
 if (is_dir(KOK . '/install')) {
     echo '<p class="uyari">Kurulum bitti. Güvenlik için hostingdeki <b>install</b> klasörünü silin.</p>';
+}
+if ($korumaYok) {
+    echo '<p class="uyari">Ana klasördeki <b>.htaccess</b> dosyası yazılamadı. <b>inc/kok-htaccess.txt</b> içindeki satırları bu dosyaya ekleyin.</p>';
 }
 echo '<h1>Hoş geldiniz</h1>';
 if ($u['rol'] === 'admin') {

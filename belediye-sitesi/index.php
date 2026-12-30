@@ -1,7 +1,8 @@
 <?php
 declare(strict_types=1);
 
-/* index.html sayfasını veritabanındaki içerikle sunar. */
+/* index.html sayfasını veritabanındaki içerikle sunar.
+   Şablonu inc/sablon.html dosyasından okur; index.html yalnızca panelsiz ön izlemedir, silinebilir. */
 require __DIR__ . '/inc/fonksiyonlar.php';
 require __DIR__ . '/inc/turler.php';
 require __DIR__ . '/inc/hava.php';
@@ -96,7 +97,7 @@ header('Referrer-Policy: strict-origin-when-cross-origin');
 
 $json = json_encode($canli, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
 $ad = e(($canli['SITE']->ad ?? 'Harputova') . ' Belediyesi');
-echo strtr((string) file_get_contents(__DIR__ . '/index.html'), [
+echo strtr((string) file_get_contents(__DIR__ . '/inc/sablon.html'), [
     'Harputova Belediyesi' => $ad,
     '<script src="js/app.js"></script>' => '<script type="application/json" id="canli">' . $json . '</script><script src="js/canli.js"></script><script src="js/app.js"></script>',
 ]);

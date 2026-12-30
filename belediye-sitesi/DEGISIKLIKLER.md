@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## Sürüm 3.2 - 30.12.2026
+Site artık `index.html` silinse de çalışır; ana klasördeki `.htaccess` eksikse panele girince kendiliğinden eklenir.
+Yeni: `inc/sablon.html`, `inc/kok-htaccess.txt`. Değişen: `index.php`, `panel/index.php`
+
 ## Sürüm 3 düzeltme - 30.12.2026
 Başkan bölümündeki çizim yerine gerçek portre fotoğrafı (`img/baskan.webp`). Gerçek kullanımda panelden **Sayfa Metinleri > Başkanın Özgeçmişi** ile değiştirin.
 Değişen: `img/`, `js/app.js`, `js/data.js`, `css/style.css`, `inc/turler.php`, `inc/foto.php`, `panel/icerik.php`, `.htaccess`, `sql/ornek-icerik.json`, `FOTOGRAFLAR.md`
