@@ -6,7 +6,7 @@
  "anons": "\"Boya atölyesinde varil alev aldı, içeride biri var!\"",
  "yer": "Mobilya fabrikası, boya atölyesi",
  "kisi": "22 yaş, boya işçisi",
- "ilkBakis": "Solvent bulaşmış bezlerin durduğu varil yanıyor. Arkada boya rafları, sağda söndürücü ve açık çıkış var. İşçi donup kalmış, elinde bir kova su arıyor.",
+ "ilkBakis": "Solvent bulaşmış bezlerin durduğu varil yanıyor. Arkada boya rafları, sağda söndürücü ve açık çıkış var. İşçi donup kalmış, çevrede bir kova su arıyor.",
  "sahne": "boya_yangini",
  "baslangicBar": 56,
  "ekip": 3,
@@ -186,7 +186,7 @@
        "cikti"
       ]
      },
-     "metin": "Dışarıda"
+     "metin": "Çıktı"
     },
     {
      "metin": "Şaşkın"

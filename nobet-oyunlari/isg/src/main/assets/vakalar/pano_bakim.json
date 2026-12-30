@@ -427,6 +427,10 @@
    "sira": 5,
    "malzeme": "ilkyardim",
    "bolge": "isci",
+   "olcumler": [
+    "bilinc",
+    "solunum"
+   ],
    "kosul": {
     "hepsi": [
      "dondu"

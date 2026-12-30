@@ -33,7 +33,7 @@ import kotlinx.coroutines.delay
 /** [oran] 1 ise sahnenin tam genişliği, küçükse ortasına yakınlaşmış hâli görünür. */
 @Composable
 fun Kapak(s: Sahne?, modifier: Modifier, oran: Float = 1f) = Canvas(modifier.clipToBounds()) {
-    if (s != null) { val k = size.width / (s.en * oran); translate(-s.en * (1 - oran) / 2 * k, if (oran < 1) -40f * k else 0f) { scale(k, k, Offset.Zero) { val kucuk = s.kucuk; if (oran < 1 && kucuk != null) kucuk(this) else s.ciz(this, null, 0f) } } }
+    if (s != null) { val k = size.width / (s.en * oran); translate(-s.en * (1 - oran) / 2 * k, s.odakY?.let { (size.height / 2 - it * k).coerceIn(minOf(0f, size.height - s.boy * k), 0f) } ?: if (oran < 1) -40f * k else 0f) { scale(k, k, Offset.Zero) { val kucuk = s.kucuk; if (oran < 1 && kucuk != null) kucuk(this) else s.ciz(this, null, 0f) } } }
 }
 
 @Composable

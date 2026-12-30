@@ -55,7 +55,7 @@ private inline fun DrawScope.withScale(k: Float, blok: DrawScope.() -> Unit) {
  */
 fun gorselSahne(
     id: String, g: GorselSahne, adlar: Map<String, String>, ilk: String = "kotu", kare: (OyunDurumu) -> String = { ilk },
-    parcalar: Map<String, (OyunDurumu?) -> Boolean> = emptyMap(), oynak: Set<String> = emptySet(),
+    parcalar: Map<String, (OyunDurumu?) -> Boolean> = emptyMap(), oynak: Set<String> = emptySet(), odak: String? = null,
     ustune: DrawScope.(OyunDurumu?, Map<String, Rect>) -> Unit = { _, _ -> },
 ): Sahne {
     val bolgeler = g.kareler.mapValues { (_, k) -> k.bolgeler.map { (b, r) -> Bolge(b, adlar[b] ?: b, Rect(r[0], r[1], r[2], r[3])) } }
@@ -70,7 +70,7 @@ fun gorselSahne(
             }
         }
     }
-    return Sahne(SAHNE_EN, SAHNE_BOY, bolgeler.getValue(ilk), kucuk = { ciz(ilk, null, 0f, 1f, 2); ustune(null, alanlar) }, simdikiBolgeler = { bolgeler.getValue(kare(it)) }) { d, z ->
+    return Sahne(SAHNE_EN, SAHNE_BOY, bolgeler.getValue(ilk), kucuk = { ciz(ilk, null, 0f, 1f, 2); ustune(null, alanlar) }, simdikiBolgeler = { bolgeler.getValue(kare(it)) }, odakY = odak?.let(alanlar::get)?.center?.y) { d, z ->
         val yeni = d?.let(kare) ?: ilk
         if (d == null) { onceki = null; simdi = ilk } else if (yeni != simdi) { onceki = simdi.takeIf { d.sure > 0 }; simdi = yeni; degisim = System.nanoTime() }
         // Gerçek saat: telefonda animasyonlar kapalıysa z ilerlemez ama görüntü yine değişmelidir.

@@ -15,7 +15,7 @@ private val Yerler = mapOf("isci" to "Çalışan", "pres" to "Pres", "dugme" to 
 /** Vaka dosyasındaki "sahne" alanı bu adlardan biridir. */
 val Sahneler: Map<String, Sahne> by lazy {
     val g = Gorseller.oku()
-    fun olay(id: String, kare: (OyunDurumu) -> String) = id to gorselSahne(id, g.getValue(id), Yerler, kare = kare)
+    fun olay(id: String, kare: (OyunDurumu) -> String) = id to gorselSahne(id, g.getValue(id), Yerler, kare = kare, odak = "isci")
     mapOf(
         olay("makine_el") { d -> if (d.var_("ekip")) "iyi" else if (d.var_("sarildi")) "kesik" else "kotu" },
         olay("forklift_kaza") { d -> if (d.var_("ortulu")) "iyi" else if (d.var_("cevrildi") && d.var_("kontak")) "guvenli" else "kotu" },
