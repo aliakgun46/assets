@@ -232,7 +232,7 @@ function pdfGecerli(string $y): bool
 /** Yalnızca sitenin kendi resim klasörleri kabul edilir. */
 function fotoGecerli(string $y): bool
 {
-    return preg_match('~^(img|uploads)/[a-z0-9-]+\.jpg$~D', $y) === 1 && is_file(KOK . '/' . $y);
+    return preg_match('~^((img|uploads)/[a-z0-9-]+\.jpg|img/[a-z0-9-]+\.webp)$~D', $y) === 1 && is_file(KOK . '/' . $y);
 }
 
 /** Formu doğrular: [temiz veri, hatalar] */

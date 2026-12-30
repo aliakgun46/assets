@@ -79,3 +79,4 @@ Tüm fotoğraflar [Pexels](https://www.pexels.com/license/) lisansıyla kullanı
 | img/bina-2.jpg | https://www.pexels.com/photo/5326972/ |
 | img/bina-3.jpg | https://www.pexels.com/photo/19138708/ |
 | img/bina-4.jpg | https://www.pexels.com/photo/8070162/ |
+| img/baskan.webp | https://www.pexels.com/photo/10041269/ (arka planı temizlendi; başkan rolünde temsilî bir stok fotoğraf modelidir) |

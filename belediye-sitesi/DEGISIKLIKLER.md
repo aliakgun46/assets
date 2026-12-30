@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## Sürüm 3 düzeltme - 30.12.2026
+Başkan bölümündeki çizim yerine gerçek portre fotoğrafı (`img/baskan.webp`). Gerçek kullanımda panelden **Sayfa Metinleri > Başkanın Özgeçmişi** ile değiştirin.
+Değişen: `img/`, `js/app.js`, `js/data.js`, `css/style.css`, `inc/turler.php`, `inc/foto.php`, `panel/icerik.php`, `.htaccess`, `sql/ornek-icerik.json`, `FOTOGRAFLAR.md`
+
 ## Sürüm 3 - 27.12.2026
 Sitedeki bütün bölümler panele bağlandı, formlar gerçekten çalışıyor.
 

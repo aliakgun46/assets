@@ -174,7 +174,7 @@ if ($duzenle !== '') {
                 array_unshift($l, $x);
             }
             foreach ($l as $f) {
-                echo '<label><input type="radio" name="img" value="' . e($f) . '"' . ($f === $x ? ' checked' : '') . '><img loading="lazy" width="120" height="75" src="../' . e(kucukFoto($f)) . '" alt="' . e(basename($f, '.jpg')) . '"></label>';
+                echo '<label><input type="radio" name="img" value="' . e($f) . '"' . ($f === $x ? ' checked' : '') . '><img loading="lazy" width="120" height="75" src="../' . e(kucukFoto($f)) . '" alt="' . e(pathinfo($f, PATHINFO_FILENAME)) . '"></label>';
             }
             echo '</div>' . ($zorunlu ? '' : '<label class="onay"><input type="radio" name="img" value=""' . ($x ? '' : ' checked') . '> Fotoğraf kullanma</label>') . '</details>';
         } elseif ($tip === 'pdf') {

@@ -95,7 +95,7 @@ function fotoListesi(): array
 {
     $l = [];
     foreach (['uploads', 'img'] as $k) {
-        $d = glob(KOK . "/$k/*.jpg") ?: [];
+        $d = glob(KOK . "/$k/*.{jpg,webp}", GLOB_BRACE) ?: [];
         $k === 'uploads' ? rsort($d) : sort($d);
         foreach (array_slice($d, 0, 120) as $y) {
             $l[] = "$k/" . basename($y);

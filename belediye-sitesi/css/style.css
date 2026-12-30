@@ -170,3 +170,4 @@ blockquote{font:italic 400 clamp(20px,2.500vw,40px)/1.350 Poppins;text-align:cen
 .kisiler img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto 8px;display:block}
 .portre.foto{object-fit:cover;object-position:50% 20%;border-radius:8px 8px 0 0;aspect-ratio:11/12}.yayin span img{width:100%;height:100%;object-fit:cover}
 .buyut iframe{display:block;border:0;width:min(1000px,94vw);aspect-ratio:16/9}
+img.portre{object-fit:contain;object-position:50% 100%}.oz img.portre{align-self:start}
